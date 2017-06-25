@@ -7,4 +7,5 @@
 * Read the paper and summarize beam search
   * [3.Understand Beam Search](Beam-Search-3.Understand-Beam-Search)
 * Read the implementation and confirm the understanding above is right
+  * [4.Visit seq2seq implmentation](Beam-Search-4.Visit-seq2seq-implmentation)
 * Revisit [Beam Search Discussion](https://github.com/tensorflow/tensorflow/issues/654) again.
