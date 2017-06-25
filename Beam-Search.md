@@ -3,7 +3,8 @@
 * Read the paper and summarize decoder implementation part
   * [1.Read the paper](Beam-Search-1.Read-the-paper)
 * Understand more about LSTM about how it outputs. Once I understand it, I think I can know where to implement beam search in decoder.
-  *  [2.LSTM decode detail](Beam-Search-1.LSTM-decode-detail)
+  * [2.LSTM decode detail](Beam-Search-1.LSTM-decode-detail)
 * Read the paper and summarize beam search
+  * [3.Understand Beam Search](Beam-Search-3.Understand-Beam-Search)
 * Read the implementation and confirm the understanding above is right
 * Revisit [Beam Search Discussion](https://github.com/tensorflow/tensorflow/issues/654) again.
