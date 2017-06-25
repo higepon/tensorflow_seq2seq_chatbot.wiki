@@ -11,6 +11,7 @@ Understand how decoder works. Especially how it handles y(t) and y(t + 1). Do th
   - seq2seq.outputs is first return value of tf.contrib.legacy_seq2seq.model_with_buckets
   - it's `seq2seq(encoder_inputs[:bucket[0]],
                                     decoder_inputs[:bucket[1]])` where seq2seq is passed into the model_with_buckets
+  - which is `tf.contrib.legacy_seq2seq.embedding_attention_seq2seq`
 - Who initiate outputs?
 - Who will outputs?
 - When outputs is filled?
