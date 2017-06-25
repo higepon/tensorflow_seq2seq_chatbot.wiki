@@ -4,4 +4,5 @@ I guess
 - The LSTM is trained
   - Input L length fixed vector
   - Output variable length vector
-  - Prediction is list of [0.1(apple), 0.0001(poop), 0.3(orange)]
+  - Prediction is list of y(t) [0.1(apple), 0.0001(poop), 0.3(orange)] for each t.
+- We can use x1, ..., xt, yt as input
