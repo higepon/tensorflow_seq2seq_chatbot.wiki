@@ -25,4 +25,5 @@ Understand how decoder works. Especially how it handles y(t) and y(t + 1). Do th
   - model initializer
 - When outputs are filled?
   - okay, so reading code is a bit difficult. Any documents can help?
+- I think it's better to check much simpler decoder which is rnn_decoder
 - How outputs are filed?
