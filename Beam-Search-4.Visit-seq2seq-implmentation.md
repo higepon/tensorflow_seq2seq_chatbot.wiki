@@ -28,4 +28,7 @@ Understand how decoder works. Especially how it handles y(t) and y(t + 1). Do th
 - I think it's better to check much simpler decoder which is rnn_decoder
   - outputs is list of output, where output is cell(...), so
   - what is cell(...)
+    - In BasicLSTMCell
+    - `def call(self, inputs, state):` is the one!
+    - return output (graph for calculate using c, h and etc) and state
 - How outputs are filed?
