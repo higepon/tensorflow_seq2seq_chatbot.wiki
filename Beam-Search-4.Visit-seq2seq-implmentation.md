@@ -14,6 +14,13 @@ Understand how decoder works. Especially how it handles y(t) and y(t + 1). Do th
   - which is `tf.contrib.legacy_seq2seq.embedding_attention_seq2seq`
   - which is `embedding_attention_decoder`
   - which is `attention_decoder `
+  - `        First, we run the cell on a combination of the input and previous
+        attention masks:
+          cell_output, new_state = cell(linear(input, prev_attn), prev_state).
+        Then, we calculate new attention masks:
+          new_attn = softmax(V^T * tanh(W * attention_states + U * new_state))
+        and then we calculate the output:
+          output = linear(cell_output, new_attn).`
 - Who initiate outputs?
 - Who will outputs?
 - When outputs is filled?
