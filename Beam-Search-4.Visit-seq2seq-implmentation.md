@@ -26,4 +26,6 @@ Understand how decoder works. Especially how it handles y(t) and y(t + 1). Do th
 - When outputs are filled?
   - okay, so reading code is a bit difficult. Any documents can help?
 - I think it's better to check much simpler decoder which is rnn_decoder
+  - outputs is list of output, where output is cell(...), so
+  - what is cell(...)
 - How outputs are filed?
