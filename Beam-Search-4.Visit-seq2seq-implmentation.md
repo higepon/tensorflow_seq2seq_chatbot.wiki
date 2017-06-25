@@ -33,3 +33,6 @@ Understand how decoder works. Especially how it handles y(t) and y(t + 1). Do th
     - return output (graph for calculate using c, h and etc) and state
 - How outputs are filed?
   - So my understanding is that wen we sess.run with encoder_inputs and outputs placeholders. It tries to compute placeholders. The outputs placeholders has dependencies where p[1] depends on p[0] and p[2] on p[1] and so on.
+  - Each y(t) corresponds to cell (whatever type it is)
+  - So I think y(t) is just made by y(t - 1) and some states.
+  - It might be a bit hard to hook when it happens? So as someone suggests do it in graph is better?
