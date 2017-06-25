@@ -24,4 +24,5 @@ Understand how decoder works. Especially how it handles y(t) and y(t + 1). Do th
 - Who initiate outputs?
   - model initializer
 - When outputs are filled?
+  - okay, so reading code is a bit difficult. Any documents can help?
 - How outputs are filed?
