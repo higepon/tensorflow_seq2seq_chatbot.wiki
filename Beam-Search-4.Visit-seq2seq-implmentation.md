@@ -22,5 +22,8 @@ Understand how decoder works. Especially how it handles y(t) and y(t + 1). Do th
         and then we calculate the output:
           output = linear(cell_output, new_attn).`
 - Who initiate outputs?
-- Who will outputs?
-- When outputs is filled?
+  - model initializer
+- When outputs are filled?
+  - 
+- How outputs are filed?
+  - 
