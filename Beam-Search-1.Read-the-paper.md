@@ -2,3 +2,5 @@
 - Basic idea variable length seq -> LSTM1 (encoder) -> fixed vector -> LSTM2 (decoder) -> variable seq (the output)
 
 ### 3.2 Decoding and Rescoring
+- Save log probability of every hypothesis with our LSTM
+- Use small B candidates and DFS and compute log probability
