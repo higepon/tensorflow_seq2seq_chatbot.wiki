@@ -1,1 +1,1 @@
-- [Beam Search](Beam Search)
+- [Beam Search](Beam-Search)
