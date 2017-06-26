@@ -70,8 +70,10 @@
             return tf.nn.embedding_lookup(embedding, symbols)
 
         # Setting up graph.
+        # inputs is a list of [None, num_symbols] which is [[0.1, 0.2 ,0.3], [0.01, 0.02, 0.4], [...]]
         inputs = [tf.placeholder(tf.float32, shape=[None, num_symbols])
                   for i in range(num_steps)]
+        # construct beam search graph node
         for i in range(num_steps):
             beam_search(inputs[i], i + 1)
 
