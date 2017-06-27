@@ -2,3 +2,4 @@ Implement Beam Search in graphs looks a bit hard for me to debug. Here I explore
 
 ## things to figure out
 - Can we easily access to decoder input?
+  - Yes, step method has decoder_inputs, we can also access self.decoder_inputs
