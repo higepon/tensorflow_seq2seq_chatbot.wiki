@@ -1,0 +1,4 @@
+Implement Beam Search in graphs looks a bit hard for me to debug. Here I explore if it's easier to implement on python land.
+
+## things to figure out
+- Can we easily access to decoder input?
