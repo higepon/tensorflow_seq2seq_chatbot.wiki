@@ -11,3 +11,4 @@
 * Revisit [Beam Search Discussion](https://github.com/tensorflow/tensorflow/issues/654) again.
   * [5.Revisit Beam Search Discussion](Beam-Search-5.Revisit-Beam-Search-Discussion)
 * How we get probabilities from each step of beam search?
+  * [6.How to get probabilities](Beam-Search-6.How-to-get-probablities)
