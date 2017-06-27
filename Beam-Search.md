@@ -10,3 +10,4 @@
   * [4.Visit seq2seq implmentation](Beam-Search-4.Visit-seq2seq-implmentation)
 * Revisit [Beam Search Discussion](https://github.com/tensorflow/tensorflow/issues/654) again.
   * [5.Revisit Beam Search Discussion](Beam-Search-5.Revisit-Beam-Search-Discussion)
+* How we get probabilities from each step of beam search?
