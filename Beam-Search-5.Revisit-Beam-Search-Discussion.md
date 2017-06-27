@@ -59,6 +59,7 @@
             # allows us to process each hypothesis independently.
             best_probs, indices = tf.nn.top_k(probs, beam_size)
             indices = tf.stop_gradient(tf.squeeze(tf.reshape(indices, [-1, 1])))
+            # stop_gradient == They are not taken into account for computing gradients.
             best_probs = tf.stop_gradient(tf.reshape(best_probs, [-1, 1]))
 
             symbols = indices % num_symbols # Which word in vocabulary.
