@@ -12,4 +12,4 @@ Implement Beam Search in graphs looks a bit hard for me to debug. Here I explore
   - c = encoder(encoder_input)
   - output = decoder(c)
 - So we don't have direct access to c
-- We can access some of information using [loop_function[(https://github.com/tensorflow/tensorflow/blob/r1.2/tensorflow/contrib/legacy_seq2seq/python/ops/seq2seq.py#L147)
+- We can access some of information using [loop_function](https://github.com/tensorflow/tensorflow/blob/r1.2/tensorflow/contrib/legacy_seq2seq/python/ops/seq2seq.py#L147)
