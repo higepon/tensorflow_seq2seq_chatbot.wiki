@@ -1,1 +1,1 @@
-hoge
+[The discussion](https://github.com/tensorflow/tensorflow/issues/654)
