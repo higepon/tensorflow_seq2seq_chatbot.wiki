@@ -1,1 +1,8 @@
 [The discussion](https://github.com/tensorflow/tensorflow/issues/654)
+
+I think we can reuse [my_seq2seq.py](https://github.com/pbhatia243/Neural_Conversation_Models/blob/master/my_seq2seq.py).
+
+## steps
+- Look close the discussion
+- see if it works for Python 3
+- easy to port it over to mine?
