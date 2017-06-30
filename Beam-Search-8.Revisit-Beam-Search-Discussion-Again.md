@@ -12,7 +12,7 @@ I think we can reuse [my_seq2seq.py](https://github.com/pbhatia243/Neural_Conver
   - But not tensorflow 1.1
 
 ## steps again :)
-- 1.Compare seq2seq_model.py (1.1) with [seq2seq_model.py](https://github.com/pbhatia243/Neural_Conversation_Models/blob/master/seq2seq_model.py) (??)
+- 1.Compare seq2seq_model.py (1.1) with [seq2seq_model.py](https://github.com/pbhatia243/Neural_Conversation_Models/blob/master/seq2seq_model_beam_orig.py) (??)
   - 1.Find matching seq2seq_odel.py (??)
   - 1.Take diff (human eyes diff)
   - 1.Find difference
