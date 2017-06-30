@@ -9,3 +9,15 @@ I think we can reuse [my_seq2seq.py](https://github.com/pbhatia243/Neural_Conver
 - This is working seq2seq. https://github.com/tensorflow/tensorflow/blob/r1.1/tensorflow/contrib/legacy_seq2seq/python/ops/seq2seq.py
 - And this should work with Python 3.
   - https://github.com/chocolates/Conversational-Agents/blob/5569acbf898181ea56f19f822c1f66f1ba7a4d2e/seq2seq.py
+  - But not tensorflow 1.1
+
+## steps again :)
+- 1.Compare seq2seq_model.py (1.1) with seq2seq_model_beam.py (??)
+  - 1.Find matching seq2seq_odel.py (??)
+  - 1.Take diff (human eyes diff)
+  - 1.Find difference
+  - 1.apply diff to seq2seq_model.py (1.1)
+- 1.Compare seq2seq.py and my_seq2seq.py
+  - 1.Find matching version
+  - 1.Take diff
+  - 1.Apply the diff to seq2seq.py for 1.1 and rename it to my_seq2seq.py 
