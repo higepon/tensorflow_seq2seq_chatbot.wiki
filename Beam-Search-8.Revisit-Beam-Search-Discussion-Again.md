@@ -17,7 +17,7 @@ I think we can reuse [my_seq2seq.py](https://github.com/pbhatia243/Neural_Conver
   - __done__ 1.Take diff (human eyes diff)
   - __done__ 1.Find difference
   - __done__ 1.apply diff to seq2seq_model.py (1.1)
-- 1.Compare seq2seq.py and my_seq2seq.py
+- 1.Compare [seq2seq.py at r1.1](https://github.com/tensorflow/tensorflow/blob/r1.1/tensorflow/contrib/legacy_seq2seq/python/ops/seq2seq.py) and my_seq2seq.py
   - 1.Find matching version
   - 1.Take diff
   - 1.Apply the diff to seq2seq.py for 1.1 and rename it to my_seq2seq.py 
