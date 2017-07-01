@@ -23,3 +23,4 @@ I think we can reuse [my_seq2seq.py](https://github.com/pbhatia243/Neural_Conver
   - __done__ 1.Apply the diff to seq2seq.py for 1.1 and rename it to my_seq2seq.py 
   - Connect seq2seq_r11.py with current implementation to see if it works
   - Connect it with beam search enabled to see if it works
+  - have credit to the original author.
