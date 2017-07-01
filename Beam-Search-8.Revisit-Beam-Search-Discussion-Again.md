@@ -13,10 +13,10 @@ I think we can reuse [my_seq2seq.py](https://github.com/pbhatia243/Neural_Conver
 
 ## steps again :)
 - 1.Compare seq2seq_model.py (1.1) with [seq2seq_model.py](https://github.com/pbhatia243/Neural_Conversation_Models/blob/master/seq2seq_model_beam_orig.py) (??)
-  - 1.Find matching seq2seq_odel.py (??)
-  - 1.Take diff (human eyes diff)
-  - 1.Find difference
-  - 1.apply diff to seq2seq_model.py (1.1)
+  - __done__ 1.Find matching seq2seq_odel.py (??)
+  - __done__ 1.Take diff (human eyes diff)
+  - __done__ 1.Find difference
+  - __done__ 1.apply diff to seq2seq_model.py (1.1)
 - 1.Compare seq2seq.py and my_seq2seq.py
   - 1.Find matching version
   - 1.Take diff
