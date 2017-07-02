@@ -43,3 +43,5 @@ I think we can reuse [my_seq2seq.py](https://github.com/pbhatia243/Neural_Conver
 Tensor("model_with_buckets/embedding_attention_seq2seq/embedding_attention_decoder/attention_decoder/ArgMax_1:0", shape=(10,), dtype=int64)
 - False
 01 = {Tensor} Tensor("model_with_buckets/embedding_attention_seq2seq/embedding_attention_decoder/attention_decoder/AttnOutputProjection_1/BiasAdd:0", shape=(?, 256), dtype=float32)
+- beam_attention_decoder is returning something different than attention_decoder
+- in my_seq2seq, what is difference between the two functions
