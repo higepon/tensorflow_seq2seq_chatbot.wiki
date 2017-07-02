@@ -31,3 +31,7 @@ I think we can reuse [my_seq2seq.py](https://github.com/pbhatia243/Neural_Conver
     - looks like inputs [?] is wrong because it says "inputs has shape [batch_size, dim]" .
   - Then where the inputs come from?
   - let's have a breakpoint in sampled_loss_function and see stacktrace.
+- beam_search=True
+  - Tensor("model_with_buckets/embedding_attention_seq2seq/embedding_attention_decoder/attention_decoder/ArgMax:0", shape=(?,), dtype=int64)
+- beam_search=False
+  - Tensor("model_with_buckets/embedding_attention_seq2seq/embedding_attention_decoder/attention_decoder/AttnOutputProjection/BiasAdd:0", shape=(?, 256), dtype=float32)
