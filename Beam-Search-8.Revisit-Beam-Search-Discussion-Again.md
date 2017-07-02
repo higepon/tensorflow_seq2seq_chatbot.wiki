@@ -30,3 +30,4 @@ I think we can reuse [my_seq2seq.py](https://github.com/pbhatia243/Neural_Conver
     - [?,256] comes from labels sampled
     - looks like inputs [?] is wrong because it says "inputs has shape [batch_size, dim]" .
   - Then where the inputs come from?
+  - let's have a breakpoint in sampled_loss_function and see stacktrace.
