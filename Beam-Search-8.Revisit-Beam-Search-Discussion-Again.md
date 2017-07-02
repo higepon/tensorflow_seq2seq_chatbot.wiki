@@ -45,3 +45,4 @@ Tensor("model_with_buckets/embedding_attention_seq2seq/embedding_attention_decod
 01 = {Tensor} Tensor("model_with_buckets/embedding_attention_seq2seq/embedding_attention_decoder/attention_decoder/AttnOutputProjection_1/BiasAdd:0", shape=(?, 256), dtype=float32)
 - beam_attention_decoder is returning something different than attention_decoder
 - in my_seq2seq, what is difference between the two functions
+- _extract_beam_search and _extract_argmax_and_embed
