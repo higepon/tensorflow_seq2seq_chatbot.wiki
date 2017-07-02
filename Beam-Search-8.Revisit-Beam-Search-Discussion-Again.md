@@ -24,3 +24,9 @@ I think we can reuse [my_seq2seq.py](https://github.com/pbhatia243/Neural_Conver
   - __done__ Connect seq2seq_r11.py with current implementation to see if it works. Commited.
   - Connect it with beam search enabled to see if it works
   - have credit to the original author.
+> ValueError: Shape must be rank 2 but is rank 1 for 'model_with_buckets/sequence_loss/sequence_loss_by_example/sampled_softmax_loss/MatMul_1' (op: 'MatMul') with input shapes: [?], [?,256].
+- mutmal error between inputs and sampled_w
+  - where the sample_w is coming from?
+    - [?,256] comes from labels sampled
+    - looks like inputs [?] is wrong because it says "inputs has shape [batch_size, dim]" .
+  - Then where the inputs come from?
