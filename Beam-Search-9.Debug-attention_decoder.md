@@ -12,3 +12,5 @@ We'll compare method param and return types to see expected types there.
     - False: (?, 768) float32
     - True: (10, 768), (?, 10), (?, 10)
 - Where (A) come from
+  - embedding_attention_decoder
+    - more info?
