@@ -13,4 +13,6 @@ We'll compare method param and return types to see expected types there.
     - True: (10, 768), (?, 10), (?, 10)
 - Where (A) come from
   - embedding_attention_decoder
-    - more info?
+    - beam_attention_decoder or attention_decoder
+    - or
+    - loop function difference
