@@ -14,3 +14,4 @@
   * [6.How to get probabilities](Beam-Search-6.How-to-get-probablities)
 * [7.Implement Beam Search on Python side](Beam-Search-7.Implement-Beam-Search-on-Python-side)
 * Revisit the discussion again and see if there's anything reusable
+  * [8.Revisit Beam Search Discussion Again](Beam-Search-8.Revisit-Beam-Search-Discussion-Again)
