@@ -15,4 +15,6 @@ We'll compare method param and return types to see expected types there.
   - embedding_attention_decoder
     - beam_attention_decoder or attention_decoder
     - or
-    - loop function difference
+    - loop function difference returns
+      - True: (10, 256)
+      - False: <imakoko>
