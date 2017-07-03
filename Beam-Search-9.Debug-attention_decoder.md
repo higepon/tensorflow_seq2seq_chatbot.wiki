@@ -1,3 +1,13 @@
 ## background
 beam_search=True is not working yet.
 We'll compare method param and return types to see expected types there.
+
+## seq2seq method
+- Input is exact the same
+- Output
+  - bucker_output is
+    - False: shape=(?, 256) float32
+    - True: (10,) int64'
+  - _ is
+    - False: (?, 768) float32
+    - True: (10, 768), (?, 10), (?, 10)
