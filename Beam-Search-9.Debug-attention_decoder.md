@@ -17,4 +17,4 @@ We'll compare method param and return types to see expected types there.
     - or
     - loop function difference returns
       - True: (10, 256)
-      - False: <imakoko>
+      - False: <imakoko>: loop_function=None when feed_previous=False
