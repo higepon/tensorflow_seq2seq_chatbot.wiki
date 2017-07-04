@@ -33,3 +33,4 @@ which is
   - __sampled_b__: (?, )
 - Is 256=sampled_num?
   - NO: debugger shows 512
+- To see if the comment above about the shape is right, let's run this with beam_search=False
