@@ -32,3 +32,4 @@ which is
   - __sampled_w__:  (?, 256)
   - __sampled_b__: (?, )
 - Is 256=sampled_num?
+  - NO: debugger shows 512
