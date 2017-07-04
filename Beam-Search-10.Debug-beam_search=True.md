@@ -16,3 +16,12 @@ which is
                 `num_sampled=num_samples,`
                 `num_classes=self.target_vocab_size),`
             `dtype)`
+
+which is
+
+>     # inputs has shape [batch_size, dim]
+>     # sampled_w has shape [num_sampled, dim]
+>     # sampled_b has shape [num_sampled]
+>     # Apply X*W'+B, which yields [batch_size, num_sampled]
+>     sampled_logits = math_ops.matmul(
+>         inputs, sampled_w, transpose_b=True) + sampled_b
