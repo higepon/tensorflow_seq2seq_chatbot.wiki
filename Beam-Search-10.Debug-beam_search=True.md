@@ -31,3 +31,4 @@ which is
   - __inputs__ <bound method Tensor.get_shape of <tf.Tensor 'model_with_buckets/sequence_loss/sequence_loss_by_example/Cast_2:0' shape=__(?,)__ dtype=float32>>
   - __sampled_w__:  (?, 256)
   - __sampled_b__: (?, )
+- Is 256=sampled_num?
