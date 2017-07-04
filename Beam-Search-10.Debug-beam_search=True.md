@@ -44,4 +44,5 @@ which is
   - (?, 256) for beam_search=False
   - (?, ) for beam_search=True
 - inputs comes from sampled_loss(labels, logits) in Seq2SeqModel as logits parameter
-- which comes fomr sequence_loss_by_example as logits parameter
+- which comes from sequence_loss_by_example as logits parameter
+- comes from sequence_loss as logits parameter
