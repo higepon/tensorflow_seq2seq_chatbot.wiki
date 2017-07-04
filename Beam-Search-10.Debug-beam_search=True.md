@@ -27,4 +27,5 @@ which is
 >         inputs, sampled_w, transpose_b=True) + sampled_b
 
 ## Debug
-### see inputs and sampled_w values in the function above
+- see inputs and sampled_w values in the function above
+  - __inputs__ <bound method Tensor.get_shape of <tf.Tensor 'model_with_buckets/sequence_loss/sequence_loss_by_example/Cast_2:0' shape=__(?,)__ dtype=float32>>
