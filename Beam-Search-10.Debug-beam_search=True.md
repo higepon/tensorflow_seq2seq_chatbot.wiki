@@ -37,3 +37,9 @@ which is
   - __inputs__: __(?, 256)__
   - __sampled_w__:  (?, 256)
   - __sampled_b__: (?, )
+- Fact: inputs parameter in _compute_sampled_logits is different
+
+## Debug 2
+- why _compute_sampled_logits is different
+  - (?, 256) for beam_search=False
+  - (?, ) for beam_search=True
