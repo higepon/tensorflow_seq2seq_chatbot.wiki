@@ -25,3 +25,6 @@ which is
 >     # Apply X*W'+B, which yields [batch_size, num_sampled]
 >     sampled_logits = math_ops.matmul(
 >         inputs, sampled_w, transpose_b=True) + sampled_b
+
+## Debug
+### see inputs and sampled_w values in the function above
