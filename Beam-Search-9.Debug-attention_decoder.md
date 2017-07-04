@@ -22,3 +22,4 @@ We'll compare method param and return types to see expected types there.
         loop_function = _extract_beam_search(
             embedding, beam_size, num_symbols, embedding_size, output_projection,
             update_embedding_for_previous) # if feed_previous else None
+- What happen if feed_previous = True
