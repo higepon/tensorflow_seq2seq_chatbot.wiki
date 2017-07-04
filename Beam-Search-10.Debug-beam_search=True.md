@@ -43,4 +43,4 @@ which is
 - why _compute_sampled_logits is different
   - (?, 256) for beam_search=False
   - (?, ) for beam_search=True
-- inputs comes from Seq2SeqModel as logits parameter
+- inputs comes from sampled_loss(labels, logits) in Seq2SeqModel as logits parameter
