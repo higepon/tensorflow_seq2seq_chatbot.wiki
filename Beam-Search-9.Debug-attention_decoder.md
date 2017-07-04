@@ -23,3 +23,4 @@ We'll compare method param and return types to see expected types there.
             embedding, beam_size, num_symbols, embedding_size, output_projection,
             update_embedding_for_previous) # if feed_previous else None
 - What happen if feed_previous = True
+  - I guess feed_previous should always be True for beam_search
