@@ -75,3 +75,4 @@ The outputs parameter above is coming as follows.
 Understand basic flow of attention_decoder (for beam_search=False)
 According to the doc.
 > Output is: A list of the same length as decoder_inputs of 2D Tensors of shape [batch_size x output_size].
+which totally makes sense. Because this is output!
