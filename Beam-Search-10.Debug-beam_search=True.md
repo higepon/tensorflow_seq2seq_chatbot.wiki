@@ -48,3 +48,9 @@ which is
 - comes from sequence_loss as logits parameter
 - (?, 256) right one is coming from model_with_buckets as outputs[-1] (where outputs length = 1)
 - (?, ) coming from same place and same length, but different shape.
+
+## Debug 4
+The outputs parameter above is coming as follows.
+> bucket_outputs, *_ = seq2seq(encoder_inputs[:bucket[0]],
+>                              decoder_inputs[:bucket[1]])
+
