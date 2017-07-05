@@ -55,3 +55,6 @@ The outputs parameter above is coming as follows.
 >                              decoder_inputs[:bucket[1]])
 - confirmed seq2seq_f is the function
 - confirmed decoder_input, encoder_input and dodecode are the same. (Input values are the same).
+
+## Debug 5
+- then function calls embedding_attention_seq2seq directory.
