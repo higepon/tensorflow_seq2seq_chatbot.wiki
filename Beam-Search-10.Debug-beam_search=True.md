@@ -58,3 +58,4 @@ The outputs parameter above is coming as follows.
 
 ## Debug 5
 - then function calls embedding_attention_seq2seq directory.
+- all the inputs of the function are the same.
