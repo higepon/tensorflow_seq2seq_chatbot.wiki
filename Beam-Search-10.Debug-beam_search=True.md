@@ -78,9 +78,12 @@ According to the doc.
 which totally makes sense. Because this is output!
 
 ### essential of how outputs are made
-    inp = decoder_input[i]
+    inp = decoder_input[i] # (?, 256)
     # Merge input and previous attentions into one vector of the right size.
-    x = linear([inp] + attns, input_size, True)
+    x = linear([inp] + attns, input_size, True) # (?, 256)
     # Run the RNN.
-    cell_output, state = cell(x, state)
-    output = linear([cell_output] + attns, output_size, True)
+    cell_output, state = cell(x, state) # (?, 256)
+    output = linear([cell_output] + attns, output_size, True) # (?, 256)
+
+## Debug 9
+Understand basic flow of beam_attention_decoder, and compare with Debug 8.
