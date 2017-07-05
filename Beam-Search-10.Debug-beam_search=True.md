@@ -71,3 +71,5 @@ The outputs parameter above is coming as follows.
 - ELSE
   - beam_attention_decoder
     - loop_function parameter is different. (= _extract_beam_search)
+## Debug 8
+Understand basic flow of attention_decoder (for beam_search=False)
