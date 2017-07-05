@@ -63,3 +63,9 @@ The outputs parameter above is coming as follows.
 ## Debug 6
 - The function calls embedding_attention_decoder
 - all the input of the function are the same.
+
+## Debug 7
+- IF beam_search = False
+  - attention_decoder
+- ELSE
+  - beam_attention_decoder
