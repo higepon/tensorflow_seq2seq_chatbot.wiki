@@ -67,5 +67,7 @@ The outputs parameter above is coming as follows.
 ## Debug 7
 - IF beam_search = False
   - attention_decoder
+    - loop_function is None
 - ELSE
   - beam_attention_decoder
+    - loop_function parameter is different. (= _extract_beam_search)
