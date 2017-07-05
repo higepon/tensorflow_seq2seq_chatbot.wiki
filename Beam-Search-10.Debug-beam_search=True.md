@@ -73,3 +73,5 @@ The outputs parameter above is coming as follows.
     - loop_function parameter is different. (= _extract_beam_search)
 ## Debug 8
 Understand basic flow of attention_decoder (for beam_search=False)
+According to the doc.
+> Output is: A list of the same length as decoder_inputs of 2D Tensors of shape [batch_size x output_size].
