@@ -88,10 +88,10 @@ which totally makes sense. Because this is output!
 ## Debug 9
 Understand basic flow of beam_attention_decoder, and compare with Debug 8.
 ### essential
-x = linear([inp] + attns, input_size, True) # (?, 256)
-cell_output, state = cell(x, state) # (?, 256)
-output = linear([cell_output] + attns, output_size, True) # (?, 256)
-tf.argmax(nn_ops.xw_plus_b(output, output_projection[0], output_projection[1]), dimension=1) # ??? this is it
+    x = linear([inp] + attns, input_size, True) # (?, 256)
+    cell_output, state = cell(x, state) # (?, 256)
+    output = linear([cell_output] + attns, output_size, True) # (?, 256)
+    tf.argmax(nn_ops.xw_plus_b(output, output_projection[0], output_projection[1]), dimension=1) # ??? this is it
 ### questions
 - where is coming from?
 - Is this necessary?
