@@ -53,4 +53,5 @@ which is
 The outputs parameter above is coming as follows.
 > bucket_outputs, *_ = seq2seq(encoder_inputs[:bucket[0]],
 >                              decoder_inputs[:bucket[1]])
-
+- confirmed seq2seq_f is the function
+- confirmed decoder_input, encoder_input and dodecode are the same. (Input values are the same).
