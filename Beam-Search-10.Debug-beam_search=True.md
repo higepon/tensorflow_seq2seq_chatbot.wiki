@@ -76,3 +76,12 @@ Understand basic flow of attention_decoder (for beam_search=False)
 According to the doc.
 > Output is: A list of the same length as decoder_inputs of 2D Tensors of shape [batch_size x output_size].
 which totally makes sense. Because this is output!
+
+### essential of how outputs are made
+inp = decoder_input[i]
+Merge input and previous attentions into one vector of the right size
+x = linear([inp] + attns, input_size, T>rue)
+Run the RNN.
+cell_output, state = cell(x, state)
+Run the RNN.
+cell_output, state = cell(x, state)
