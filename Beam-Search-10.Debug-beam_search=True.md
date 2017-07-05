@@ -95,3 +95,6 @@ Understand basic flow of beam_attention_decoder, and compare with Debug 8.
 ### questions
 - where is coming from?
 - Is this necessary?
+- Read this
+  - [INF8225_Project/my_seq2seq.py at 3c012471740ffdc068118690d014c7e590702055 · XefPatterson/INF8225_Project](https://github.com/XefPatterson/INF8225_Project/blob/3c012471740ffdc068118690d014c7e590702055/seq2seq_tensorflow/neural_conversion_models/my_seq2seq.py#L176) uses diffrent argmax
+  - [seq2seq/beam_search.py at 50bb833078af91c2e43b040f2dcf0a8f0c23f5a0 · jack-and-rozz/seq2seq](https://github.com/jack-and-rozz/seq2seq/blob/50bb833078af91c2e43b040f2dcf0a8f0c23f5a0/core/seq2seq/beam_search.py#L165) kind a make sense it's not using outputs
