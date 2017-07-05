@@ -62,3 +62,4 @@ The outputs parameter above is coming as follows.
 
 ## Debug 6
 - The function calls embedding_attention_decoder
+- all the input of the function are the same.
