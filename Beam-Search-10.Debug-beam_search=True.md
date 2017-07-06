@@ -114,6 +114,9 @@ Understand basic flow of beam_attention_decoder, and compare with Debug 8.
   - NO
 - Check if current caller of attention_deocder is using output_projection.
 - __IMA_KOKO__ attention_decoder has not output_projection param, but beam_attention_decoder has, what is the design decision behind this!
+- Hypothesis: we should not apply output_project before we calculate sampled_loss.
+  - How can I confrim this is true?
+    - check existing ones?
 - [History for tensorflow/contrib/legacy_seq2seq/python/ops/seq2seq.py - tensorflow/tensorflow](https://github.com/tensorflow/tensorflow/commits/master/tensorflow/contrib/legacy_seq2seq/python/ops/seq2seq.py)
 - who set output_projection
 - where output_projection is set
