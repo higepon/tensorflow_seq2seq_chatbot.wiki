@@ -106,6 +106,7 @@ Understand basic flow of beam_attention_decoder, and compare with Debug 8.
 - I think (?, 50000) doesn't make any sense, because it's totally different format.
 - what is output_projection
   - Oh wait 50000 is num symbols, so output_projectiong make ([num symbols probability], ...), if we argmax, we get most likely token_ids.
+  - it doesn't conflict with beam_attention_decoder doc "outputs: A list of the same length as decoder_inputs of 2D Tensors of shape [batch_size x output_size]. These represent the generated outputs."
 - who set output_projection
 - where output_projection is set
 - where is coming from?
