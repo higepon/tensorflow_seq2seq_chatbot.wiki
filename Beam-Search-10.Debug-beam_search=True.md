@@ -113,6 +113,7 @@ Understand basic flow of beam_attention_decoder, and compare with Debug 8.
 - Check if latest attention_decoder is output_projection based
   - NO
 - Check if current caller of attention_deocder is using output_projection.
+- __IMA_KOKO__ attention_decoder has not output_projection param, but beam_attention_decoder has, what is the design decision behind this!
 - [History for tensorflow/contrib/legacy_seq2seq/python/ops/seq2seq.py - tensorflow/tensorflow](https://github.com/tensorflow/tensorflow/commits/master/tensorflow/contrib/legacy_seq2seq/python/ops/seq2seq.py)
 - who set output_projection
 - where output_projection is set
