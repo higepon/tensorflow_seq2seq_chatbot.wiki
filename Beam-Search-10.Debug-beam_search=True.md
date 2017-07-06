@@ -103,6 +103,9 @@ Understand basic flow of beam_attention_decoder, and compare with Debug 8.
   - or
   - output_projection is broken
 - tf.argmax(above) is (?, ) which is expected, but appearlently wrong return type
+- I think (?, 50000) doesn't make any sense, because it's totally different format.
+- what is output_projection
+- who set output_projection
 - where output_projection is set
 - where is coming from?
 - Is this necessary?
