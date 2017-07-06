@@ -110,6 +110,8 @@ Understand basic flow of beam_attention_decoder, and compare with Debug 8.
 - Maybe attention_decoder and beam_attention_decoder expects different output? eg) call should do argmax and projection
   - Says "If we use sampled softmax, we need an output projection."
   - num_samples in Seq2Seq constructor is 512 as default which is less than vocab_size, so both beam_search=True and False should be using output_projections
+- Check if latest attention_decoder is output_projection based
+- Check if current caller of attention_deocder is using output_projection.
 - who set output_projection
 - where output_projection is set
 - where is coming from?
