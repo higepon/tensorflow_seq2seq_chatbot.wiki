@@ -109,6 +109,7 @@ Understand basic flow of beam_attention_decoder, and compare with Debug 8.
   - it doesn't conflict with beam_attention_decoder doc "outputs: A list of the same length as decoder_inputs of 2D Tensors of shape [batch_size x output_size]. These represent the generated outputs."
 - Maybe attention_decoder and beam_attention_decoder expects different output? eg) call should do argmax and projection
   - Says "If we use sampled softmax, we need an output projection."
+  - num_samples in Seq2Seq constructor is 512 as default which is less than vocab_size, so both beam_search=True and False should be using output_projections
 - who set output_projection
 - where output_projection is set
 - where is coming from?
