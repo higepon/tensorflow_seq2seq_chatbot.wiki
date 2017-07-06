@@ -94,6 +94,8 @@ Understand basic flow of beam_attention_decoder, and compare with Debug 8.
     tf.argmax(nn_ops.xw_plus_b(output, output_projection[0], output_projection[1]), dimension=1) # ??? this is it
 ### questions
 - output_projection value
+  - output_projection[0]: (256, 5000)
+  - output_projection[1]: (50000, )
 - where output_projection is set
 - where is coming from?
 - Is this necessary?
