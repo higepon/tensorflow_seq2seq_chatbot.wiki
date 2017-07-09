@@ -16,3 +16,4 @@
 * Revisit the discussion again and see if there's anything reusable
   * [8.Revisit Beam Search Discussion Again](Beam-Search-8.Revisit-Beam-Search-Discussion-Again)
 * [9.Debug attention_decoder](/Beam-Search-9.Debug-attention_decoder)
+* [10.Debug-beam_search=True](Beam-Search-10.Debug-beam_search=True)
