@@ -40,6 +40,7 @@ This is returning [beam_size, num_vocab]
   - __DONE__ first tine inp (?, 2), cell_output (?, 6)
   - __DONE__ second time inp (5, 2), cell_output (5, 6)
   - __DONE__ my guess is loop_function should return same size prev, but returning beam_size base.
-- identify loop_function
+- __DONE__ identify loop_function
+  - __DONE__ _extract_beam_search
 - is this bug in loop_function
 - Or we should use different code path?
