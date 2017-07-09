@@ -36,4 +36,5 @@ This is returning [beam_size, num_vocab]
 
 ## steps
 - check actual outputs logic
+  - cell_output is (?, 6) for the first time and (5, 6) 2nd time.
 - Compare original model by the author
