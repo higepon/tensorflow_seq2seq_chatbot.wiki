@@ -1,4 +1,10 @@
 ## Summary
+- for each this step, we choose best top k symbols
+- Questions
+  - who eventually choose the best?
+  - Is this necessary for training?
+  - emb_prev is returning [beam_size, emb_vec] as nature.
+    - __IMAKOKO__ but none beam_search one is returning only one, who abstract the difference
 
 ## Code with comments
     # Say beam_size = 2
