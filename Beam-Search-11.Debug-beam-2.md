@@ -38,4 +38,5 @@ This is returning [beam_size, num_vocab]
 - check actual outputs logic
   - cell_output is (?, 6) for the first time and (5, 6) 2nd time.
   - first tine inp (?, 2), cell_output (?, 6)
+  - second time inp (5, 2), cell_output (5, 6)
 - Compare original model by the author
