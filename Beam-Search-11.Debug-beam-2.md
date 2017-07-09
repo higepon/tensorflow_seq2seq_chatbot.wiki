@@ -5,11 +5,11 @@
 ## error
 > tensorflow.python.framework.errors_impl.InvalidArgumentError: Incompatible shapes: [5] vs. [2]
 - 5 is beam size
-> log_perps /= total_size
+> log_perp_list.append(crossent * weight)
 - this is the place
 
 ### questions
 - what is [2]
 - what is right shape of
-  - log_perps (5,)
-  - total_size (?, )
+  - crossent (5,)
+  - weight (?, )
