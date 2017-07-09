@@ -48,3 +48,4 @@ This is returning [beam_size, num_vocab]
 - __DONE__ let's check other loop_function?
   - not reshaping
 - Or we should use different code path?
+  - just found out [INF8225_Project/my_seq2seq.py at 3c012471740ffdc068118690d014c7e590702055 · XefPatterson/INF8225_Project](https://github.com/XefPatterson/INF8225_Project/blob/3c012471740ffdc068118690d014c7e590702055/seq2seq_tensorflow/neural_conversion_models/my_seq2seq.py#L176) is not reshaping.
