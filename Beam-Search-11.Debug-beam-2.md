@@ -19,3 +19,4 @@
 - How can I have debug point in this?
   - What is for loop size? = 10 beam_size?
   - wait I made beam_size=5?
+  - where is weights coming from
