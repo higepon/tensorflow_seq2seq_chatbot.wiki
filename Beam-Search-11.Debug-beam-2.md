@@ -12,11 +12,11 @@
 - happening after model creation
 
 ### questions
-- what is [2]
+- __DONE__ what is [2] => batch size
 - what is right shape of
   - crossent (5,)
   - weight (?, )
-- let's think and have expected shape of weight, logit and target.
+- __DONE__ let's think and have expected shape of weight, logit and target.
 - __DONE__ loop size is 10, length of target defined by bucket, which is 10
 - __DONE__ How can I have debug point in this?
   - __DONE__ What is for loop size? = 10 beam_size?
