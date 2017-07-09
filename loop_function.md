@@ -5,6 +5,7 @@
   - Is this necessary for training?
   - emb_prev is returning [beam_size, emb_vec] as nature.
     - __IMAKOKO__ but none beam_search one is returning only one, who abstract the difference
+__TRY__THIS__
 
 ## Code with comments
     # Say beam_size = 2
