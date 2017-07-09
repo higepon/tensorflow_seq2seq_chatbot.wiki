@@ -17,4 +17,5 @@
   - crossent (5,)
   - weight (?, )
 - How can I have debug point in this?
-  - What is for loop size?
+  - What is for loop size? = 10 beam_size?
+  - wait I made beam_size=5?
