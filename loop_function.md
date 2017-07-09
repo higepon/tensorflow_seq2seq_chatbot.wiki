@@ -1,28 +1,62 @@
 ## Summary
 
 ## Code with comments
-# Say beam_size = 2
-# i = 1
-#     probs = [0.4, 0.2, 0.3, ..., 0.11] shape=(1, num_symbols)
-#     best_probs = [0.4, 0.3] shape=(1, beam_size)
-#     indices = [0, 2] shape=(1, beam_size)
-#     indices = [0; 2] shape=(2, 1)
-#     best_probs = [0.4; 0.3] shape=(2, 1)
-#     log_beam_probs = [[0.4; 0.3]] list of shape(2, 1)
-#
-# i = 2
-#     probs = [0.01, 0.9, 0.4, ..., 0.11] shape=(1, num_symbols)
-#     probs = [probs + log_beam_probs[-1]]
-#       probs = [[0.01, 0.9, 0.4, ..., 0.11] + [0.4; 0.3]]
-#       probs = [[0.01 + 0.4, 0.9 + 0.4 , 0.4 + 0.4, ..., 0.11 + 0.4];
-#                [0.01 + 0.3, 0.9 + 0.3 , 0.3 + 0.3, ..., 0.11 + 0.3]]
-#       reshape
-#       probs = [0.01 + 0.4, 0.9 + 0.4 , 0.4 + 0.4, ..., 0.11 + 0.4, 0.01 + 0.3, 0.9 + 0.3 , 0.3 + 0.3, ..., 0.11 + 0.3]
-#             = [0.41, 1.3, 0.8, ..., 0.51, 0.31, 1.2, 0.6, ..., 0.41] shape=(1, num_symbols * beam_size)
-#     best_probs = [1.3, 1,2]
-#       reshape = [1.3; 1.2]
-#     indices = [1, 102]
-#       
+    # Say beam_size = 2
+    # i = 1
+    #     probs = [0.4, 0.2, 0.3, ..., 0.11] shape=(1, num_symbols)
+    #     best_probs = [0.4, 0.3] shape=(1, beam_size)
+    #     indices = [0, 2] shape=(1, beam_size)
+    #     indices = [0; 2] shape=(2, 1)
+    #     best_probs = [0.4; 0.3] shape=(2, 1)
+    #     log_beam_probs = [[0.4; 0.3]] list of shape(2, 1)
+    #
+    # i = 2
+    #     probs = [0.01, 0.9, 0.4, ..., 0.11] shape=(1, num_symbols)
+    #     probs = [probs + log_beam_probs[-1]]
+    #       probs = [[0.01, 0.9, 0.4, ..., 0.11] + [0.4; 0.3]]
+    #       probs = [[0.01 + 0.4, 0.9 + 0.4 , 0.4 + 0.4, ..., 0.11 + 0.4];
+    #                [0.01 + 0.3, 0.9 + 0.3 , 0.3 + 0.3, ..., 0.11 + 0.3]]
+    #       reshape
+    #       probs = [0.01 + 0.4, 0.9 + 0.4 , 0.4 + 0.4, ..., 0.11 + 0.4, 0.01 + 0.3, 0.9 + 0.3 , 0.3 + 0.3, ..., 0.11 + 0.3]
+    #             = [0.41, 1.3, 0.8, ..., 0.51, 0.31, 1.2, 0.6, ..., 0.41] shape=(1, num_symbols * beam_size)
+    #     best_probs = [1.3, 1,2]
+    #       reshape = [1.3; 1.2]
+    #     indices = [1, 102]
+    #       
+    def loop_function(prev, i, log_beam_probs, beam_path, beam_symbols):
+        if output_projection is not None:
+            prev = nn_ops.xw_plus_b(
+                prev, output_projection[0], output_projection[1])
+
+        probs  = tf.log(tf.nn.softmax(prev))
+
+        if i > 1:
+
+            probs = tf.reshape(probs + log_beam_probs[-1],
+                               [-1, beam_size * num_symbols])
+
+        best_probs, indices = tf.nn.top_k(probs, beam_size)
+        indices = tf.stop_gradient(tf.squeeze(tf.reshape(indices, [-1, 1])))
+        best_probs = tf.stop_gradient(tf.reshape(best_probs, [-1, 1]))
+
+        symbols = indices % num_symbols # Which word in vocabulary.
+        beam_parent = indices // num_symbols # Which hypothesis it came from.
+
+
+        beam_symbols.append(symbols)
+        beam_path.append(beam_parent)
+        log_beam_probs.append(best_probs)
+
+        # Note that gradients will not propagate through the second parameter of
+        # embedding_lookup.
+
+        emb_prev = embedding_ops.embedding_lookup(embedding, symbols)
+        emb_prev  = tf.reshape(emb_prev ,[beam_size ,embedding_size])
+        # emb_prev = embedding_ops.embedding_lookup(embedding, symbols)
+        if not update_embedding:
+            emb_prev = array_ops.stop_gradient(emb_prev)
+        return emb_prev
+
 def loop_function(prev, i, log_beam_probs, beam_path, beam_symbols):
     if output_projection is not None:
         prev = nn_ops.xw_plus_b(
