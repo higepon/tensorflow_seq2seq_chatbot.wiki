@@ -33,3 +33,7 @@
 >        bucket_outputs, *_ = seq2seq(encoder_inputs[:bucket[0]],
 >                                    decoder_inputs[:bucket[1]])
 This is returning [beam_size, num_vocab]
+
+## steps
+- check actual outputs logic
+- Compare original model by the author
