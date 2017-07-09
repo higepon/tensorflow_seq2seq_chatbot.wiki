@@ -35,9 +35,11 @@
 This is returning [beam_size, num_vocab]
 
 ## steps
-- check actual outputs logic
-  - cell_output is (?, 6) for the first time and (5, 6) 2nd time.
-  - first tine inp (?, 2), cell_output (?, 6)
-  - second time inp (5, 2), cell_output (5, 6)
-  - my guess is loop_function should return same size prev, but returning beam_size base.
-- Compare original model by the author
+- __DONE__ check actual outputs logic
+  - __DONE__ cell_output is (?, 6) for the first time and (5, 6) 2nd time.
+  - __DONE__ first tine inp (?, 2), cell_output (?, 6)
+  - __DONE__ second time inp (5, 2), cell_output (5, 6)
+  - __DONE__ my guess is loop_function should return same size prev, but returning beam_size base.
+- identify loop_function
+- is this bug in loop_function
+- Or we should use different code path?
