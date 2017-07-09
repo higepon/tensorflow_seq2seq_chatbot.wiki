@@ -1,4 +1,8 @@
 ## Summary
+Difference is 
+- output format this has been fixed
+- some states treatment
+- loop_functio
 
 ## Code with comment
     --- /Users/higepon/Desktop/a.py	2017-07-09 14:47:58.000000000 +0900
