@@ -29,3 +29,7 @@
   - beam_search=True: (5, 6) OR (?, 6)
      - batch_size=3 in config, __so this is wrong.__
      - let's check it's stacktrace
+
+>        bucket_outputs, *_ = seq2seq(encoder_inputs[:bucket[0]],
+>                                    decoder_inputs[:bucket[1]])
+This is returning [beam_size, num_vocab]
