@@ -23,3 +23,5 @@
   - __DONE__ wait I made beam_size=5?
   - __DONE__ where is weights coming from
   - __DONE__ This is coming from (5, 10) one of bucket
+- the function comment says weights = "[batch_size x num_decoder_symbols]"
+  - but we see [beam_size * num_decoder_symbols]
