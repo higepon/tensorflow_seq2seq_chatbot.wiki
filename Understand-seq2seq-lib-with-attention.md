@@ -1,6 +1,6 @@
 ## Basic flow
 - Seq2SeqModel
-  - init
+  - [Seq2SeqModel](init)
     - model_with_buckets
       - embedding_attention_seq2seq
         - embedding_attention_decoder
