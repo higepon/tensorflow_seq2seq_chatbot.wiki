@@ -39,4 +39,5 @@ This is returning [beam_size, num_vocab]
   - cell_output is (?, 6) for the first time and (5, 6) 2nd time.
   - first tine inp (?, 2), cell_output (?, 6)
   - second time inp (5, 2), cell_output (5, 6)
+  - my guess is loop_function should return same size prev, but returning beam_size base.
 - Compare original model by the author
