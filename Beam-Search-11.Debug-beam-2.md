@@ -16,7 +16,8 @@
 - what is right shape of
   - crossent (5,)
   - weight (?, )
-- How can I have debug point in this?
-  - What is for loop size? = 10 beam_size?
-  - wait I made beam_size=5?
-  - where is weights coming from
+- __DONE__ How can I have debug point in this?
+  - __DONE__ What is for loop size? = 10 beam_size?
+  - __DONE__ wait I made beam_size=5?
+  - __DONE__ where is weights coming from
+  - -_DONE__ This is coming from (5, 10) one of bucket
