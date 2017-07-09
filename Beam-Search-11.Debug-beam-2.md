@@ -11,5 +11,5 @@
 ### questions
 - what is [2]
 - what is right shape of
-  - log_perps
-  - total_size
+  - log_perps (5,)
+  - total_size (?, )
