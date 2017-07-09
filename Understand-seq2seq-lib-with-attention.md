@@ -4,7 +4,7 @@
     - model_with_buckets
       - embedding_attention_seq2seq
         - embedding_attention_decoder
-          - attention_decoder
+          - [attention_decoder](attention_decoder)
             - in
             - out
   - step
