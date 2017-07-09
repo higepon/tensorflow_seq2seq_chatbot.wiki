@@ -1,9 +1,9 @@
 ## Summary
 Create seq2seq model with buckets and attention.
-
-## Notes
-- output_projection = (w, b)
-  - w [size, target_vocab_size]
-  - b [target_vocam_size]
+setup folowings
+- self.encoder_inputs
+- self.decoder_inputs
+- self.target_weights (what is this?)
+- self.outputs and self.losses by model_with_buckets
 
 ## Code with comments
