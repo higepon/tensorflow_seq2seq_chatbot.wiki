@@ -25,3 +25,4 @@
   - __DONE__ This is coming from (5, 10) one of bucket
 - the function comment says weights = "[batch_size x num_decoder_symbols]"
   - but we see [beam_size * num_decoder_symbols]
+  - let's try beam_search = False
