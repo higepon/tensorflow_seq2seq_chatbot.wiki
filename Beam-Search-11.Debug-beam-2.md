@@ -42,8 +42,9 @@ This is returning [beam_size, num_vocab]
   - __DONE__ my guess is loop_function should return same size prev, but returning beam_size base.
 - __DONE__ identify loop_function
   - __DONE__ _extract_beam_search
-- is this bug in loop_function
+- __DONE__ is this bug in loop_function
   - emb_prev  = tf.reshape(emb_prev ,[beam_size ,embedding_size])
   - so this is intentional
-- let's check other loop)function?
+- __DONE__ let's check other loop_function?
+  - not reshaping
 - Or we should use different code path?
