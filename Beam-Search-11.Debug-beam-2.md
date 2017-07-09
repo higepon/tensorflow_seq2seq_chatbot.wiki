@@ -8,6 +8,9 @@
 > log_perp_list.append(crossent * weight)
 - this is the place
 
+### facts
+- happening after model creation
+
 ### questions
 - what is [2]
 - what is right shape of
