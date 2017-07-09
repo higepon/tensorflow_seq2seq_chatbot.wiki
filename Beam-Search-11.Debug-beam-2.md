@@ -16,3 +16,5 @@
 - what is right shape of
   - crossent (5,)
   - weight (?, )
+- How can I have debug point in this?
+  - What is for loop size?
