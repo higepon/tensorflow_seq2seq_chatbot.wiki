@@ -26,3 +26,5 @@
 - the function comment says weights = "[batch_size x num_decoder_symbols]"
   - but we see [beam_size * num_decoder_symbols]
   - let's try beam_search = False: (?, 6) ? = batch_size and 6 is num_vocab
+  - beam_search=True: (5, 6) OR (?, 6)
+     - batch_size=3 in config, __so this is wrong.__
