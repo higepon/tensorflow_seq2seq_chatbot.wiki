@@ -1,0 +1,5 @@
+- 6/17 http://qiita.com/taroc/items/b9afd914432da08dafc8
+- 6/17 Run it with old seq2seq model
+- 6/17 Run it with new seq2seq model
+- 6/17 train with very small data
+- 6/17 predict
