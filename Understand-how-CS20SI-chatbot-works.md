@@ -1,0 +1,8 @@
+- 6/11 read her documents
+- 6/11 train
+- 6/11 chat
+- 6/11 draw its model structure
+  - didn't draw, but here is pretty similar one
+- 6/11 Post it to my blog
+- 6/11 Read improvement section of her document
+- 6/11 Make improvement plan here
