@@ -20,6 +20,7 @@
   - download source
     - python setup.py build
     - RuntimeError: Running cythonize failed!
+    - pip3 install Cython
 
 - install tensorflow from source
   - on mac
