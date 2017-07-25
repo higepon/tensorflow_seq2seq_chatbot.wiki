@@ -23,7 +23,7 @@
     - pip3 install Cython
   - pip3 install numpy==1.7.1 worked!
 - tensorflow required bazel
- 
+- bazel requires java
 - install tensorflow from source
   - on mac
 > .   git clone https://github.com/tensorflow/tensorflow.git
