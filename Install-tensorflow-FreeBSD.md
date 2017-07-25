@@ -22,6 +22,7 @@
     - RuntimeError: Running cythonize failed!
     - pip3 install Cython
   - pip3 install numpy==1.7.1 worked!
+- tensorflow required bazel
  
 - install tensorflow from source
   - on mac
