@@ -14,6 +14,10 @@
 > .  export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$HOME/local/python/lib
 > .  which pip3 /home/monaos/local/python/bin/pip3
 
+- numpy
+  - $ pip3 install numpy
+
+
 - install tensorflow from source
   - on mac
 > .   git clone https://github.com/tensorflow/tensorflow.git
