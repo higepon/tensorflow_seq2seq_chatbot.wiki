@@ -15,3 +15,8 @@
 > .  which pip3 /home/monaos/local/python/bin/pip3
 
 - install tensorflow from source
+  - on mac
+> .   git clone https://github.com/tensorflow/tensorflow.git
+> .   cd tensorflow
+> .   git checkout v1.1.0
+  - scp it to freebsd
