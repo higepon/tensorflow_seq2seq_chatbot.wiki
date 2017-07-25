@@ -7,3 +7,8 @@
 
 >    ./configure --prefix=$HOME/local/python
 >    gmake -j8 && gmake -j8 install
+
+- .bashrc
+> .  export PYTHON=$HOME/local/python/bin/python3
+> .  export PATH=$HOME/local/python/bin:$PATH
+> .  export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$HOME/local/python/lib
