@@ -17,7 +17,9 @@
 - numpy
   - $ pip3 install numpy
 >    Command "/home/monaos/local/python/bin/python3.6 -u -c "import setuptools, tokenize;__file__='/var/tmp/pip-build-6l02_753/numpy/setup.py';f=getattr(tokenize, 'open', open)(__file__);code=f.read().replace('\r\n', '\n');f.close();exec(compile(code, __file__, 'exec'))" install --record /tmp/pip-nsh01p6t-record/install-record.txt --single-version-externally-managed --compile" failed with error code 1 in /var/tmp/pip-build-6l02_753/numpy/
-
+  - download source
+    - python setup.py build
+    - RuntimeError: Running cythonize failed!
 
 - install tensorflow from source
   - on mac
