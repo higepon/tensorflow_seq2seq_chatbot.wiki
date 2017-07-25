@@ -4,6 +4,6 @@
   - [さくらのレンタルサーバ（スタンダード）でportsとpkgngを使って超簡単インストールツールを作ってみた - Qiita](http://qiita.com/bellflower2015/items/4aa2f388a29b1702dc0e)
   - didn't work with bsd.port.mk", line 1042: Unknown directiv when pspkg --install lang/python36
 - Install Python 3.6.1 from source
-    ./configure --prefix=$HOME/local/python
-    make
-    make install
+
+>    ./configure --prefix=$HOME/local/python
+>    gmake -j8 && gmake -j8 install
