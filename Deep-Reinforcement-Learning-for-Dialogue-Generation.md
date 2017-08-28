@@ -38,3 +38,7 @@ Neural reinforcement learning (RL) というものを導入する。これによ
 - 首尾一貫としている（coherent)
 
 でこれらをヒューリスティックにおおよそ定義する。
+ちなみに MLE は最尤推定な。
+
+## Related Work
+略
