@@ -42,3 +42,25 @@ Neural reinforcement learning (RL) というものを導入する。これによ
 
 ## Related Work
 略
+
+## 3.Reinforcement Learning for Open-Domain Dialogue
+RL のコンポーネントについて説明する。提案する学習システムは2人の agent から構成される。1つめのagentから生成された文を p、2つめのagentからのものをqとする。agent は順番にお互いに話しかける。全体の会話は p1, q1, p2, q2, ... のように2人の agent から生成された文の sequence として表現できる。agent たちが seq2seq model によって定義された policy に沿ってとったactionが文のsequenceを生成したという見方もできる。seq2seq のパラメータは 4.3 で詳しく説明される policy search を利用して future reward を maximize されるように最適化される。Q-learning (todo) を使うよりも policy graident を利用するほうが適切である。そうすることによって seq2seq を MLE で最適化したパラーメタ（もっともらしい返事をするもの）で初期化してから、long term reward に最適化するように policy を変更することができるようになる。
+
+### 3.1 Action
+Action a とは生成しようとしている発話のことである。会話の sequence の長さは任意なのでaction空間はinfiniteである。
+
+### 3.2 State
+State は一つ前の会話を指し [pi, qi] とする。pi と qi を文字列連結したものを LSTM encoder にfeedすることで会話のヒストリーはvector形式の内部表現に変換される。
+
+### 3.3 Policy
+Policy はP(pi+1|pi, qi) のように LSTM encoder decoder の形式で表される。一つ前の会話 pi, qi が与えらたときに pi + 1 が生成される条件付き確率。Policy は確率論的な(stochastic)な表現を使う。deterministic policy は諸々の理由により使わない。
+
+### 3.4 Reward
+Reward r はそれぞれのactionに対して得られる。（つまり発話ごとに）。
+
+#### Ease of answering
+機械によって生成される文は返事がしやすいものであるべきだ。本論文では「返事のしやすさ」を「つまらない返答」が発話される確率の -log として定義することを提案する。我々は手作業で「つまらない返答」Sのリストを作った。リストは8つの "I don't know" など seq2seq でよく起こりがちな見られるものからなる。
+
+ここに数式画像 with attribution
+
+他にもたくさん「つまらない返答」は生成されるが vector 空間でSと似たような領域にいるので大丈夫。pseq2seq と P(p i+1|pi, qi) は違うものだ。前者はMLE objective で最適化されたもの、後者はRLセッティングによってlong-term future に最適化された policy だ。
