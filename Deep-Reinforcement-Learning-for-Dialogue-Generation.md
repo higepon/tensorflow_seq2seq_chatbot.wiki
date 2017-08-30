@@ -85,3 +85,6 @@ p_backward は Seq2Seq で source と target をひっくり返して学習さ�
 ![](http://cdn-ak.f.st-hatena.com/images/fotolife/h/higepon/20170830/20170830205849.png?1504094339)
 
 である。
+
+## Simulation
+2つのagentが順々にお互いに話すプロセスをシミュレートすることで、state-action空間をexploreして、rewardを最適化するポリシー pRL(Pi+pi, qi)を学習できるようにするというのがここでのメインアイデアである。AlphaGo-styleの戦略をとった、それはRLシステムをgeneral response generation policy (ただ seq2seq で学ばせたもの？）で初期化することだ。
