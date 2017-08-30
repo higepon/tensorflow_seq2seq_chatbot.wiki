@@ -61,6 +61,6 @@ Reward r はそれぞれのactionに対して得られる。（つまり発話�
 #### Ease of answering
 機械によって生成される文は返事がしやすいものであるべきだ。本論文では「返事のしやすさ」を「つまらない返答」が発話される確率の -log として定義することを提案する。我々は手作業で「つまらない返答」Sのリストを作った。リストは8つの "I don't know" など seq2seq でよく起こりがちな見られるものからなる。
 
-ここに数式画像 with attribution
+![](http://cdn-ak.f.st-hatena.com/images/fotolife/h/higepon/20170830/20170830180235.png?1504083804)
 
 他にもたくさん「つまらない返答」は生成されるが vector 空間でSと似たような領域にいるので大丈夫。pseq2seq と P(p i+1|pi, qi) は違うものだ。前者はMLE objective で最適化されたもの、後者はRLセッティングによってlong-term future に最適化された policy だ。
