@@ -75,5 +75,13 @@ Agent 達は各会話ターンで対話を先にすすめて繰り返しを防�
 
 ![](http://cdn-ak.f.st-hatena.com/images/fotolife/h/higepon/20170830/20170830204625.png?1504093599)
 
+p_backward は Seq2Seq で source と target をひっくり返して学習させたものである。target の length の影響をコントロールするためにそれぞれ 1/N してある。
+（higepon:注）これは a と qi が関連が高いほうが reward が高くなるということかな。
 
 注：相互情報量（そうごじょうほうりょう、英: Mutual information）または伝達情報量（でんたつじょうほうりょう、英: Transinformation）は、確率論および情報理論において、2つの確率変数の相互依存の尺度を表す量である。最も典型的な相互情報量の物理単位はビットであり、2 を底とする対数が使われることが多い。
+
+最終的な total の reward は
+
+![](http://cdn-ak.f.st-hatena.com/images/fotolife/h/higepon/20170830/20170830205849.png?1504094339)
+
+である。
