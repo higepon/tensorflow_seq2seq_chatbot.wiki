@@ -129,6 +129,12 @@ encoder-decoder の中のそれらのパラメータは stochastic gradient desc
 
 上の式も詳細は論文読め。
 
-#### Curriculum Learning
+### 4.4 Curriculum Learning
 対話を2ターンでシミュレートするところから初めて、徐々にシミュレーションのターンを増やすことで curriculum learning strategy を採用している。我々は多くて5ターンまで生成する。それ以上は exponential に増えるので大変。
 
+## 5.Experimental Results
+### 5.1 Dataset
+対話のシミュレーションでは agent に初期投入するデータは高品質であることが必要だ。例えば why? はふさわしくない、なぜならその後会話がどう進むべきなのか分からないからだ。OpenSubtitles dataset から一部の10 million を取り出して、そこから I don't know のような結果が出てくる可能性が低い 0.8 million の sequence を取り出した。
+
+## 5.2 Automatic Evaluation
+対話のシステムの評価は難しい。BLEU や perplexity が広く使われているが、我々は採用しなかった。long-term の　reward を目標としているからだ。
