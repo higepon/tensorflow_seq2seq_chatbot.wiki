@@ -116,3 +116,15 @@ encoder-decoder の中のそれらのパラメータは stochastic gradient desc
 
 ### 4.3 Dialogue Simulation between Two Agents
 2つのagentのプロセスは以下のとおりだ。最初のステップでは training set からメッセージが1つ、1つめのagent に渡される。そのagentはそのメッセージをencodeしてvector表現にする。そしてdecodeプロセスを開始する。いま出力(decode)したものを会話ヒストリとくっつけて、それをsecond agent に渡す。second agent はそれを vector 表現に encode して decode する。これを first agent にわたしてそれを繰り返す。
+
+#### 最適化
+前項で述べたように相互情報量モデルを使用して policy model pRL を初期化する。その後、予想されるもっと大きな reward を獲得するようなパラメータを見つけるために policy gradient methods を使う。
+未来の reward を最大化するための objective function は
+
+式
+
+である。ここで R(ai, [pi, qi]) は ai から生じる reward を指す。gradient の更新には likelihood ratio tric を使う。（詳しくは論文読め）
+
+式
+
+上の式も詳細は論文読め。
