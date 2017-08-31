@@ -91,3 +91,6 @@ p_backward は Seq2Seq で source と target をひっくり返して学習さ�
 
 ### 4.1 Supervised Learning
 まずは Seq2Seq model with attention で80 million (source, target) pair をトレーニングする。対話データのすべてをそれぞれ target として、その前の2つをconcatしたものを source とした。
+
+### 4.2 Mutual Information (相互情報量）
+Li et al. (2016a) にあるように式3から direct decode するのは無理である。2項目が完全に生成された target string を必要とするからだ。我々は相互情報量が最大なresponseを生成する問題を、reinforcement learning 問題として考える。そこでは相互情報量 reward はmodelがsequenceの終端に到達したときに観察される。
