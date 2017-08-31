@@ -94,3 +94,14 @@ p_backward は Seq2Seq で source と target をひっくり返して学習さ�
 
 ### 4.2 Mutual Information (相互情報量）
 Li et al. (2016a) にあるように式3から direct decode するのは無理である。2項目が完全に生成された target string を必要とするからだ。我々は相互情報量が最大なresponseを生成する問題を、reinforcement learning 問題として考える。そこでは相互情報量 reward はmodelがsequenceの終端に到達したときに観察される。
+
+Ranzato e al. (2015) と同様に最適化には policy gradient methods を利用している。我々は、policy model pRL を予めトレーニングされた pseq2seq(pi, qi) を利用して初期化する。Input source [pi, qi] が与えられたときに、候補リスト 
+
+式ここに
+
+を生成する。生成された各候補 a^ にたいして、事前トレーニング済みのp_seq2seq(a|pi, qi) と p_backward(qi|a)から相互情報量m(a^,[pi, qi]) を計算する。相互情報量スコアは reward として使われて、encode-decoder model に back-propage される。そうすることでそれが高い reward のものをせいせいするように。詳細は Zaremb and Sutskever (2015) and Wiliams (1992)を見て欲しい。
+sequence に対する　reward は以下の通り。
+
+gradient は "the likelihood ratio trick" を利用して見積もりされる。
+
+式
