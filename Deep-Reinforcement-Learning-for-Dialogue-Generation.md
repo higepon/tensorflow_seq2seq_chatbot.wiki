@@ -97,11 +97,13 @@ Li et al. (2016a) にあるように式3から direct decode するのは無理�
 
 Ranzato e al. (2015) と同様に最適化には policy gradient methods を利用している。我々は、policy model pRL を予めトレーニングされた pseq2seq(pi, qi) を利用して初期化する。Input source [pi, qi] が与えられたときに、候補リスト 
 
-式ここに
+![](http://cdn-ak.f.st-hatena.com/images/fotolife/h/higepon/20170831/20170831092859.png?1504139351)
 
 を生成する。生成された各候補 a^ にたいして、事前トレーニング済みのp_seq2seq(a|pi, qi) と p_backward(qi|a)から相互情報量m(a^,[pi, qi]) を計算する。相互情報量スコアは reward として使われて、encode-decoder model に back-propage される。そうすることでそれが高い reward のものをせいせいするように。詳細は Zaremb and Sutskever (2015) and Wiliams (1992)を見て欲しい。
 sequence に対する　reward は以下の通り。
 
+![](http://cdn-ak.f.st-hatena.com/images/fotolife/h/higepon/20170831/20170831092856.png?1504139354)
+
 gradient は "the likelihood ratio trick" を利用して見積もりされる。
 
-式
+![](http://cdn-ak.f.st-hatena.com/images/fotolife/h/higepon/20170831/20170831092853.png?1504139357)
