@@ -128,3 +128,7 @@ encoder-decoder の中のそれらのパラメータは stochastic gradient desc
 ![](http://cdn-ak.f.st-hatena.com/images/fotolife/h/higepon/20170901/20170901081011.png?1504221045)
 
 上の式も詳細は論文読め。
+
+#### Curriculum Learning
+対話を2ターンでシミュレートするところから初めて、徐々にシミュレーションのターンを増やすことで curriculum learning strategy を採用している。我々は多くて5ターンまで生成する。それ以上は exponential に増えるので大変。
+
