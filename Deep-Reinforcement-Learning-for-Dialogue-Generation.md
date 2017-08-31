@@ -107,3 +107,7 @@ sequence に対する　reward は以下の通り。
 gradient は "the likelihood ratio trick" を利用して見積もりされる。
 
 ![](http://cdn-ak.f.st-hatena.com/images/fotolife/h/higepon/20170831/20170831092853.png?1504139357)
+
+encoder-decoder の中のそれらのパラメータは stochastic gradient descent を使って更新される。Ranzato et al. (2015) と Bengio etal., 2009 にあるようにカリキュラム learning strategy を利用している。それは長ささが T の各シーケンスに対して最初の L 個のトークンに MLE loss を使用する。残りの T - L トークンには前述の reinforcement algorithmを使う。われわれはゆっくりと L をゼロに近づけて強化する。Learning の分散をちいさくするために baseline strategy を使う（？）。つまりもう一つの neural model (seq2seqのこと？）が生成された target と最初の source を input としてとり、baseline value を出力する。Zaremba and Sutskever (2015) と同様の strategy である。
+
+最終的な gradient は
