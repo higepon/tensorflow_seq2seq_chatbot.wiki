@@ -136,5 +136,8 @@ encoder-decoder の中のそれらのパラメータは stochastic gradient desc
 ### 5.1 Dataset
 対話のシミュレーションでは agent に初期投入するデータは高品質であることが必要だ。例えば why? はふさわしくない、なぜならその後会話がどう進むべきなのか分からないからだ。OpenSubtitles dataset から一部の10 million を取り出して、そこから I don't know のような結果が出てくる可能性が低い 0.8 million の sequence を取り出した。
 
-## 5.2 Automatic Evaluation
+### 5.2 Automatic Evaluation
 対話のシステムの評価は難しい。BLEU や perplexity が広く使われているが、我々は採用しなかった。long-term の　reward を目標としているからだ。
+
+#### Length of the dialogue
+最初に提案するmetricはシミュレーションでの対話の長さである。テストセットは1000の入力メッセージ。circular 対話を防ぐためにシミュレーションの turn を 8 よりも小さくすることにした。Table 2にあるように相互情報量がある方が会話が持続する。
