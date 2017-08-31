@@ -121,10 +121,10 @@ encoder-decoder の中のそれらのパラメータは stochastic gradient desc
 前項で述べたように相互情報量モデルを使用して policy model pRL を初期化する。その後、予想されるもっと大きな reward を獲得するようなパラメータを見つけるために policy gradient methods を使う。
 未来の reward を最大化するための objective function は
 
-式
+![](http://cdn-ak.f.st-hatena.com/images/fotolife/h/higepon/20170901/20170901081015.png?1504221043)
 
 である。ここで R(ai, [pi, qi]) は ai から生じる reward を指す。gradient の更新には likelihood ratio tric を使う。（詳しくは論文読め）
 
-式
+![](http://cdn-ak.f.st-hatena.com/images/fotolife/h/higepon/20170901/20170901081011.png?1504221045)
 
 上の式も詳細は論文読め。
