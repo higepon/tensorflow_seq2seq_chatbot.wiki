@@ -145,3 +145,6 @@ encoder-decoder の中のそれらのパラメータは stochastic gradient desc
 #### Diversity
 我々は diversity の度合いを生成されたレスポンスに含まれるユニークな unigram と bigram の数をレポートしている。ただ長いだけの文が好まれるのを避けるためにそれらの値は # of generated tokens でスケールされている。standard な Seq2Seq と提案している RL model 両方共、beam search （beam_size=10) を使用している。mutual information model に関しては、まず最初に p_seq2seq(t|s) を利用して n-best lists を生成し、p_seq2seq(s|t) を利用してリニアにそのリストを rerank する。結果は Table 4 にあるように RL が一番 diverse な結果を generate する。
 
+#### Human Evaluation
+long term の会話に関して RL はスコア良かったよ。略。
+
