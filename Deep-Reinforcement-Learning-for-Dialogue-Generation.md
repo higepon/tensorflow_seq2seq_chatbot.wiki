@@ -148,3 +148,10 @@ encoder-decoder の中のそれらのパラメータは stochastic gradient desc
 #### Human Evaluation
 long term の会話に関して RL はスコア良かったよ。略。
 
+#### Qualitative Analysis and Discussion
+略
+
+## 6. Conclusion
+改善したぜ！
+
+
