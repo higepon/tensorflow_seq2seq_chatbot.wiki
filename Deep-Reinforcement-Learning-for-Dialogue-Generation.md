@@ -174,3 +174,4 @@ Policy: $\pi(s)$ -> a
 ````
 # Policy Gradient 解説
 [方策勾配法 - Qiita](http://qiita.com/skitaoka/items/a86a35a35f51a99608be)
+[強化学習その3](https://www.slideshare.net/nishio/3-71708970)
