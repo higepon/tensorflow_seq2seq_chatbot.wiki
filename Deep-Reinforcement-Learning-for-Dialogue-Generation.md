@@ -61,19 +61,19 @@ Reward r はそれぞれのactionに対して得られる。（つまり発話�
 #### Ease of answering
 機械によって生成される文は返事がしやすいものであるべきだ。本論文では「返事のしやすさ」を「つまらない返答」が発話される確率の -log として定義することを提案する。我々は手作業で「つまらない返答」Sのリストを作った。リストは8つの "I don't know" など seq2seq でよく起こりがちな見られるものからなる。
 
-![](http://cdn-ak.f.st-hatena.com/images/fotolife/h/higepon/20170830/20170830180235.png?1504083804)
+![](http://cdn-ak.f.st-hatena.com/images/fotolife/h/higepon/20170904/20170904213951.png?1504528809)
 
 他にもたくさん「つまらない返答」は生成されるが vector 空間でSと似たような領域にいるので大丈夫。pseq2seq と P(p i+1|pi, qi) は違うものだ。前者はMLE objective で最適化されたもの、後者はRLセッティングによってlong-term future に最適化された policy だ。
 
 #### Information Flow
 Agent 達は各会話ターンで対話を先にすすめて繰り返しを防ぐために新しい情報を提供するべきだと考える。そのため同じ agent は連続したターンで似たような文を生成した場合 penalty 受けるべきだと提案する。下記 hpi と hpi+1 の cosine similarity を使ってこの reward を表現する。
 
-![](http://cdn-ak.f.st-hatena.com/images/fotolife/h/higepon/20170830/20170830203324.png?1504092819)
+![](http://cdn-ak.f.st-hatena.com/images/fotolife/h/higepon/20170904/20170904213947.png?1504528811)
 
 #### Semantic Coherence （意味的な整合性）
 生成された文が reward が高いが、文法がおかしかったり整合性が取れていないような状況を避けるために、文の適切性も量る必要がある。そのため action a と過去のターンの相互情報量を使い、それらが保証されるようにした。
 
-![](http://cdn-ak.f.st-hatena.com/images/fotolife/h/higepon/20170830/20170830204625.png?1504093599)
+![](http://cdn-ak.f.st-hatena.com/images/fotolife/h/higepon/20170904/20170904213937.png?1504528836)
 
 p_backward は Seq2Seq で source と target をひっくり返して学習させたものである。target の length の影響をコントロールするためにそれぞれ 1/N してある。
 （higepon:注）これは a と qi が関連が高いほうが reward が高くなるということかな。
