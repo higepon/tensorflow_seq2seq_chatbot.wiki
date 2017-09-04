@@ -82,7 +82,7 @@ p_backward は Seq2Seq で source と target をひっくり返して学習さ�
 
 最終的な total の reward は
 
-![](http://cdn-ak.f.st-hatena.com/images/fotolife/h/higepon/20170830/20170830205849.png?1504094339)
+![](http://cdn-ak.f.st-hatena.com/images/fotolife/h/higepon/20170905/20170905075949.png?1504566006)
 
 である。
 
