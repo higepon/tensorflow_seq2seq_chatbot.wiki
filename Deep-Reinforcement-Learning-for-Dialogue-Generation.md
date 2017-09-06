@@ -112,7 +112,7 @@ encoder-decoder の中のそれらのパラメータは stochastic gradient desc
 
 最終的な gradient は
 
-![](http://cdn-ak.f.st-hatena.com/images/fotolife/h/higepon/20170831/20170831162718.png?1504164448)
+![](http://cdn-ak.f.st-hatena.com/images/fotolife/h/higepon/20170906/20170906203939.png?1504697994)
 
 ### 4.3 Dialogue Simulation between Two Agents
 2つのagentのプロセスは以下のとおりだ。最初のステップでは training set からメッセージが1つ、1つめのagent に渡される。そのagentはそのメッセージをencodeしてvector表現にする。そしてdecodeプロセスを開始する。いま出力(decode)したものを会話ヒストリとくっつけて、それをsecond agent に渡す。second agent はそれを vector 表現に encode して decode する。これを first agent にわたしてそれを繰り返す。
