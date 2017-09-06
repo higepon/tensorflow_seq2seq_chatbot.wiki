@@ -3,25 +3,22 @@
 * [参考実装](https://github.com/liuyuemaicha/Deep-Reinforcement-Learning-for-Dialogue-Generation-in-tensorflow)
 
 ### あらすじ
-[papers/deep-reinforcement-learning-for-dialogue-generation.md at master · abhshkdz/papers](https://github.com/abhshkdz/papers/blob/master/reviews/deep-reinforcement-learning-for-dialogue-generation.md) の和訳。
+[papers/deep-reinforcement-learning-for-dialogue-generation.md](https://github.com/abhshkdz/papers/blob/master/reviews/deep-reinforcement-learning-for-dialogue-generation.md) の和訳。
 
 この論文は、generic や繰り返しループになってしまう response をコントロールするために neural conversational agents をつくるためのいくつかのアイデアを組み合わせている。
-
-
 モデルは seq2seq + attention でまず MLE loss で学習する。その後特定の conversational properties のために最適化されるように policy gradients で微調整される。具体的には3種類のrewardを定義している。
 
--返事のしやすさ: 手動で集めた返事のしづらいつまらないレスポンスのリストにあるレスポンスを返してしまう確率ではかる。確率が小さいほうrewardが高い。
--情報の流れ: 同じ人からでる連続したレスポンスには異なる情報があるべき。cosine similarity が小さいほど良い
--意味的結束性: source と target の相互情報量。問いかけに対して response は make sense でないといけない。q: question, a: answer のとき P(a|q) + P(q|a)
 
+* 返事のしやすさ: 手動で集めた返事のしづらいつまらないレスポンスのリストにあるレスポンスを返してしまう確率ではかる。確率が小さいほうrewardが高い。
+* 情報の流れ: 同じ人からでる連続したレスポンスには異なる情報があるべき。cosine similarity が小さいほど良い
+* 意味的結束性: source と target の相互情報量。問いかけに対して response は make sense でないといけない。q: question, a: answer のとき P(a|q) + P(q|a)
 
-The model is pre-trained with the usual supervised objective function, taking source as concatenation of two previous utterances. Then they have two stages of policy gradient training, first with just a mutual information reward and then with a combination of all three. The policy network (sequence-to-sequence model) produces a probability distribution over actions (responses) given state (previous utterances). To estimate the gradient in an iteration, the network is frozen and responses are sampled from the model, the rewards for which are then averaged and gradients are computed for first L tokens of response using MLE and remaining T-L tokens with policy gradients, with L being gradually annealed to zero (moving towards just the long-term reward).
+モデルはいつもの supervised objective function で事前学習される。source は直前2つの発話をつなげたものだ。そしてそれから2段階の policy gradient 学習をする。1つ目は相互情報量だけをrewardとしたもの、そし2つめは先述の3つを組み合わせたものだ。その policy network (= seq2seq model) は state（1つ前の発話）が与えられたときに各レスポンスごとの確率分布を生成する。
 
-Evaluation is done based on length of dialogue, diversity (distinct unigram, bigrams) and human studies on
+ひとつのiterationで gradient を概算するために、seq2seq model はfrozen されて複数のレスポンスをモデルから生成する。レスポンスごとのrewardはその後平均を取る。gradientはレスポンスに現れる最初のL個のtokenから MLE を利用して、残りの T - Lはpolicy graidient を利用して計算される。その際に L は徐々に0に近づける。(= longterm reward に近づける）
 
-Which of two outputs has better quality (single turn)
-Which of two outputs is easier to respond to, and
-Which of two conversations have better quality (multi turn).
+結果の評価は会話の続いた長さ、現れた unigram, bigrams のユニーク数とhとの評価。
+
 
 ## Abstract
 seq2seq は良いのだけど未来の会話の方向性を無視した近視眼的な output を出しがち。future reward をモデル化することで良いゴールを達成するよ。提案するモデルでは2人の virtual agent をシミュレートする。vitual agents は policy gradient mothods を使って良い sequence がでるように reward を与えられる。
