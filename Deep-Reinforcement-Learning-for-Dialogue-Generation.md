@@ -10,9 +10,11 @@
 
 モデルは seq2seq + attention でまず MLE loss で学習する。その後特定の conversational properties のために最適化されるように policy gradients で微調整される。具体的には3種類のrewardを定義している。
 
-Ease of answering — Measured as the likelihood of responding to a query with a list of hand-picked dull responses (more negative log likelihood is higher reward).
-Information flow — Consecutive responses from the same agent (person) should have different information, measured as negative of log cosine distance (more negative is better).
-Semantic coherence — Mutual information between source and target (the response should make sense wrt query). P(a|q) + P(q|a) where a is answer, q is question.
+-返事のしやすさ: 手動で集めた返事のしづらいつまらないレスポンスのリストにあるレスポンスを返してしまう確率ではかる。確率が小さいほうrewardが高い。
+-情報の流れ: 同じ人からでる連続したレスポンスには異なる情報があるべき。cosine similarity が小さいほど良い
+-意味的結束性: source と target の相互情報量。問いかけに対して response は make sense でないといけない。q: question, a: answer のとき P(a|q) + P(q|a)
+
+
 The model is pre-trained with the usual supervised objective function, taking source as concatenation of two previous utterances. Then they have two stages of policy gradient training, first with just a mutual information reward and then with a combination of all three. The policy network (sequence-to-sequence model) produces a probability distribution over actions (responses) given state (previous utterances). To estimate the gradient in an iteration, the network is frozen and responses are sampled from the model, the rewards for which are then averaged and gradients are computed for first L tokens of response using MLE and remaining T-L tokens with policy gradients, with L being gradually annealed to zero (moving towards just the long-term reward).
 
 Evaluation is done based on length of dialogue, diversity (distinct unigram, bigrams) and human studies on
