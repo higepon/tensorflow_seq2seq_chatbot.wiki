@@ -196,3 +196,6 @@ Policy: $\pi(s)$ -> a
 
 ![](http://cdn-ak.f.st-hatena.com/images/fotolife/h/higepon/20170910/20170910092719.png?1505003262)
 ![](http://cdn-ak.f.st-hatena.com/images/fotolife/h/higepon/20170910/20170910092713.png?1505003290)
+![](http://cdn-ak.f.st-hatena.com/images/fotolife/h/higepon/20170912/20170912205244.png?1505217188)
+![](http://cdn-ak.f.st-hatena.com/images/fotolife/h/higepon/20170912/20170912205237.png?1505217191)
+![](http://cdn-ak.f.st-hatena.com/images/fotolife/h/higepon/20170912/20170912205230.png?1505217205)
