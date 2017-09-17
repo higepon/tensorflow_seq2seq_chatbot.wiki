@@ -199,3 +199,7 @@ Policy: $\pi(s)$ -> a
 ![](http://cdn-ak.f.st-hatena.com/images/fotolife/h/higepon/20170912/20170912205244.png?1505217188)
 ![](http://cdn-ak.f.st-hatena.com/images/fotolife/h/higepon/20170912/20170912205237.png?1505217191)
 ![](http://cdn-ak.f.st-hatena.com/images/fotolife/h/higepon/20170912/20170912205230.png?1505217205)
+## コードの理解
+![](http://cdn-ak.f.st-hatena.com/images/fotolife/h/higepon/20170917/20170917132240.png?1505622217)
+![](http://cdn-ak.f.st-hatena.com/images/fotolife/h/higepon/20170917/20170917132233.png?1505622220)
+![](http://cdn-ak.f.st-hatena.com/images/fotolife/h/higepon/20170917/20170917132227.png?1505622263)
