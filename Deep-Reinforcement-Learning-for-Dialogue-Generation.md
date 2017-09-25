@@ -211,3 +211,8 @@ Policy: $\pi(s)$ -> a
 ![](http://cdn-ak.f.st-hatena.com/images/fotolife/h/higepon/20170920/20170920204925.png?1505908248)
 
 https://twitter.com/HigeponJa/status/910469321523994625
+
+## Policy gradient 本格理解への道
+- [Training a Neural Network ATARI Pong agent with Policy Gradients from raw pixels](https://gist.github.com/karpathy/a4166c7fe253700972fcbc77e4ea32c5) を tensorflow に移植することを通して理解を深める
+- loss function さえ定義してしまえれば backprop しなくていいので楽かも
+- [Policy gradients for reinforcement learning in TensorFlow (OpenAI gym CartPole environment)](https://gist.github.com/shanest/535acf4c62ee2a71da498281c2dfc4f4) も大変参考になる。クラス構造や初期化など。
