@@ -216,3 +216,4 @@ https://twitter.com/HigeponJa/status/910469321523994625
 - [Training a Neural Network ATARI Pong agent with Policy Gradients from raw pixels](https://gist.github.com/karpathy/a4166c7fe253700972fcbc77e4ea32c5) を tensorflow に移植することを通して理解を深める
 - loss function さえ定義してしまえれば backprop しなくていいので楽かも
 - [Policy gradients for reinforcement learning in TensorFlow (OpenAI gym CartPole environment)](https://gist.github.com/shanest/535acf4c62ee2a71da498281c2dfc4f4) も大変参考になる。クラス構造や初期化など。
+- [Policy Gradient](https://gist.github.com/kenzotakahashi/fb780b6c1c8e868573b7fbed0a3ebdca)
