@@ -217,3 +217,9 @@ https://twitter.com/HigeponJa/status/910469321523994625
 - loss function さえ定義してしまえれば backprop しなくていいので楽かも
 - [Policy gradients for reinforcement learning in TensorFlow (OpenAI gym CartPole environment)](https://gist.github.com/shanest/535acf4c62ee2a71da498281c2dfc4f4) も大変参考になる。クラス構造や初期化など。
 - [Policy Gradient](https://gist.github.com/kenzotakahashi/fb780b6c1c8e868573b7fbed0a3ebdca)
+
+## loss が nan になる debug メモ
+### 事実
+- loss = nan
+- hoge shape(1, 1000) の min = -inf max=inf になっている
+- logprob min=-inf max=0.0
