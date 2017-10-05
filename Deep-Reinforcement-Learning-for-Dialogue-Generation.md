@@ -226,3 +226,4 @@ https://twitter.com/HigeponJa/status/910469321523994625
 - hoge = logprobs * self.advantages
 - self.advantages は正常な値
 ## 方針1: logprob を見直す
+- A2=self.probs の値はどうか？
