@@ -223,3 +223,6 @@ https://twitter.com/HigeponJa/status/910469321523994625
 - loss = nan
 - hoge shape(1, 1000) の min = -inf max=inf になっている
 - logprob min=-inf max=0.0
+- hoge = logprobs * self.advantages
+- self.advantages は正常な値
+## 方針1: logprob を見直す
