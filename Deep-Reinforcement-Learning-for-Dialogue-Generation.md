@@ -218,7 +218,7 @@ https://twitter.com/HigeponJa/status/910469321523994625
 - [Policy gradients for reinforcement learning in TensorFlow (OpenAI gym CartPole environment)](https://gist.github.com/shanest/535acf4c62ee2a71da498281c2dfc4f4) も大変参考になる。クラス構造や初期化など。
 - [Policy Gradient](https://gist.github.com/kenzotakahashi/fb780b6c1c8e868573b7fbed0a3ebdca)
 
-## loss が nan になる debug メモ
+## 解決済み loss が nan になる debug メモ
 ### 事実
 - loss = nan
 - hoge shape(1, 1000) の min = -inf max=inf になっている
@@ -227,3 +227,8 @@ https://twitter.com/HigeponJa/status/910469321523994625
 - self.advantages は正常な値
 ## 方針1: logprob を見直す
 - A2=self.probs の値はどうか？ max 1.0 min 0.0
+
+## Policy Gradient + seq2seq 理解への道
+- pre-trained な seq2seq は P(reply|tweet) tweet を入れたときの replyの確率分布。これは cost function が MLE で train されている。
+- さて agent で train するときは、agent の random な発話が良いかどうかわからない（train データない）のでとりあえず、もうひとりの agent に reply させる。reply を使って reward をゲットした後に。reward を考慮した cost function で再 training する。
+- tensorflow 的には cell たちを cost_origin と　cost_ri が共有する感じかな。
