@@ -232,3 +232,7 @@ https://twitter.com/HigeponJa/status/910469321523994625
 - pre-trained な seq2seq は P(reply|tweet) tweet を入れたときの replyの確率分布。これは cost function が MLE で train されている。
 - さて agent で train するときは、agent の random な発話が良いかどうかわからない（train データない）のでとりあえず、もうひとりの agent に reply させる。reply を使って reward をゲットした後に。reward を考慮した cost function で再 training する。
 - tensorflow 的には cell たちを cost_origin と　cost_ri が共有する感じかな。
+
+## Steps
+- model_with_buckets で loss が帰るので placeholder (like forward_only) で loss を切り替えるのはどうか
+- 
