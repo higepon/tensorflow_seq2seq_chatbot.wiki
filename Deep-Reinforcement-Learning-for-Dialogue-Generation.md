@@ -235,4 +235,4 @@ https://twitter.com/HigeponJa/status/910469321523994625
 
 ## Steps
 - model_with_buckets で loss が帰るので placeholder (like forward_only) で loss を切り替えるのはどうか
-- 
+- model_with_buckets の中で output sequence とれるので rewards は中でも外でもできる（output は policy_roll_out でとれるようね）
