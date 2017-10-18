@@ -239,4 +239,4 @@ https://twitter.com/HigeponJa/status/910469321523994625
 - RL のモデル [grl_rnn_model.py](https://github.com/liuyuemaicha/Deep-Reinforcement-Learning-for-Dialogue-Generation-in-tensorflow/blob/master/grl_rnn_model.py)
 - RL モデルのトレーニング　[grl_rnn_model.py:197](https://github.com/liuyuemaicha/Deep-Reinforcement-Learning-for-Dialogue-Generation-in-tensorflow/blob/master/grl_rnn_model.py#L197)
 - sampling の場所 [grl_rnn_model.py:209](https://github.com/liuyuemaicha/Deep-Reinforcement-Learning-for-Dialogue-Generation-in-tensorflow/blob/master/grl_rnn_model.py#L209)
-- policy rollout
+- policy rollout [grl_rnn_model.py:209](https://github.com/liuyuemaicha/Deep-Reinforcement-Learning-for-Dialogue-Generation-in-tensorflow/blob/master/grl_rnn_model.py#L209)
