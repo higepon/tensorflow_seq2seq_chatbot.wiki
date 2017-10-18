@@ -234,7 +234,7 @@ https://twitter.com/HigeponJa/status/910469321523994625
 - tensorflow 的には cell たちを cost_origin と　cost_ri が共有する感じかな。
 
 ## Reading[Deep-Reinforcement-Learning-for-Dialogue-Generation-in-tensorflow](https://github.com/liuyuemaicha/Deep-Reinforcement-Learning-for-Dialogue-Generation-in-tensorflow) 
-- reward の設定している場所
+- reward の設定している場所　[grl_rnn_model.py](https://github.com/liuyuemaicha/Deep-Reinforcement-Learning-for-Dialogue-Generation-in-tensorflow/blob/master/grl_rnn_model.py#L238)
 - pre-train のモデル
 - RL のモデル
 - RL モデルのトレーニング
