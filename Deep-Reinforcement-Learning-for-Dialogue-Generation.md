@@ -240,3 +240,37 @@ https://twitter.com/HigeponJa/status/910469321523994625
 - RL モデルのトレーニング　[grl_rnn_model.py:197](https://github.com/liuyuemaicha/Deep-Reinforcement-Learning-for-Dialogue-Generation-in-tensorflow/blob/master/grl_rnn_model.py#L197)
 - sampling の場所 [grl_rnn_model.py:209](https://github.com/liuyuemaicha/Deep-Reinforcement-Learning-for-Dialogue-Generation-in-tensorflow/blob/master/grl_rnn_model.py#L209)
 - policy rollout [grl_rnn_model.py:209](https://github.com/liuyuemaicha/Deep-Reinforcement-Learning-for-Dialogue-Generation-in-tensorflow/blob/master/grl_rnn_model.py#L209)
+
+````
+    def step_rl(self, session, st_model, cc_model, bk_model, encoder_inputs, decoder_inputs, target_weights,
+                      batch_source_encoder, bucket_id):
+        // 何故これがいるのかいまいち謎
+        init_inputs = [encoder_inputs, decoder_inputs, target_weights, bucket_id]
+
+        batch_mask = [1 for _ in xrange(self.batch_size)]
+
+        ep_rewards, ep_step_loss, enc_states = [], [], []
+        ep_encoder_inputs, ep_target_weights, ep_bucket_id = [], [], []
+        episode, dialog = 0, []
+
+        while True:
+            # batch_source_encoder をとっておく
+            ep_encoder_inputs.append(batch_source_encoder)
+            # 現在のモデルと入力から出力を得る self.step 呼んでるだけ
+            step_loss, encoder_states, output_logits = self.step(session, encoder_inputs, decoder_inputs, target_weights,
+                                                                 reward=1, bucket_id=bucket_id, forward_only=True)
+            ep_target_weights.append(target_weights)
+            ep_bucket_id.append(bucket_id)
+            ep_step_loss.append(step_loss)
+
+            # encoder state の reshape
+            state_tran = np.transpose(encoder_states, axes=(1, 0, 2))
+            print("state_tran: ", np.shape(state_tran))
+            state_vec = np.reshape(state_tran, (self.batch_size, -1))
+            print("state_vec: ", np.shape(state_vec))
+            enc_states.append(state_vec)
+
+            # logits to token_id (名前が悪い)
+            resp_tokens = self.remove_type(output_logits, self.buckets[bucket_id], type=1)
+
+````
