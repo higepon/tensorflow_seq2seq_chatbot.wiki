@@ -243,3 +243,9 @@ https://twitter.com/HigeponJa/status/910469321523994625
 
 ![](http://cdn-ak.f.st-hatena.com/images/fotolife/h/higepon/20171021/20171021141909.png?1508563175)
 ![](http://cdn-ak.f.st-hatena.com/images/fotolife/h/higepon/20171021/20171021141903.png?1508563204)
+
+## seq2seq の logProb の求め方
+- [logProb](https://github.com/liuyuemaicha/Deep-Reinforcement-Learning-for-Dialogue-Generation-in-tensorflow/blob/master/grl_rnn_model.py#L317)
+  - tweet, reply の pair を forward すると logits が求まる。logits は softmax に入れると確率になるようなものだよね。
+  - logits は各 answer token(?) ごとに求まる。
+　- あれ forward only のときは token_b はきっと使ってないよね？
