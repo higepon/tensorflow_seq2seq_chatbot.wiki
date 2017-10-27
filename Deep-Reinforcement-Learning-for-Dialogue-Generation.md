@@ -245,7 +245,8 @@ https://twitter.com/HigeponJa/status/910469321523994625
 ![](http://cdn-ak.f.st-hatena.com/images/fotolife/h/higepon/20171021/20171021141903.png?1508563204)
 
 ## seq2seq の logProb の求め方
+- 動機: p(reply|tweet) は RL で重要。なぜならば、それを利用してp(つまらないreply|tweet) などを求めて reward に使うから。
+- p(reply|tweet) は step の logits として返されている。each logit が各 token にマッチしていて logit は　(vocab1_prob, vocab2_prob, ...) みたいな形になっている。つまり reply の先頭が You なのか I なのかその確率を知りたければ logits[0][You_id] と logits[1][I_id] を使えば良い。
+- つまり　prediction のときは map(argmax(logit), logits) 的にすれば良い。
+- dull response 例えば thank you が出現する確率は logits[0][thank_id] * logits[1][you_id] となる logprob なら足し算。
 - [logProb](https://github.com/liuyuemaicha/Deep-Reinforcement-Learning-for-Dialogue-Generation-in-tensorflow/blob/master/grl_rnn_model.py#L317)
-  - tweet, reply の pair を forward すると logits が求まる。logits は softmax に入れると確率になるようなものだよね。
-  - logits は各 answer token(?) ごとに求まる。
-　- あれ forward only のときは token_b はきっと使ってないよね？
