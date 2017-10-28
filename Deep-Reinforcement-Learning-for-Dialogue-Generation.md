@@ -250,3 +250,8 @@ https://twitter.com/HigeponJa/status/910469321523994625
 - つまり　prediction のときは map(argmax(logit), logits) 的にすれば良い。
 - dull response 例えば thank you が出現する確率は logits[0][thank_id] * logits[1][you_id] となる logprob なら足し算。
 - [logProb](https://github.com/liuyuemaicha/Deep-Reinforcement-Learning-for-Dialogue-Generation-in-tensorflow/blob/master/grl_rnn_model.py#L317)
+
+### logprob の計算を debug しながらやりたい
+- すぐに起動する軽量モデル
+- コマンドラインフラグ
+- できれば動くものを
