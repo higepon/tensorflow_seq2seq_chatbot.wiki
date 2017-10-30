@@ -256,3 +256,5 @@ https://twitter.com/HigeponJa/status/910469321523994625
 - コマンドラインフラグ
 - できれば動くものを
 - 小さな学習セットで
+## logProb の次
+- これは rewards の期待値の最大化問題。かずかずの入力 tweets に対して 確率 p から replies を生成してそのときの reward を算出。その reward * reply の出る確率の総和が期待値なのでそれが最大化するようにネットワークを最大化する
