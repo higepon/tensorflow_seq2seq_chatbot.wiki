@@ -263,6 +263,7 @@ https://twitter.com/HigeponJa/status/910469321523994625
   - done: tweet に対して間違ってもいいから reply をかえすもの
   - reward を計算するもの
   - reward * reply を入力するグラフとそれを最大化するもの
+  - 学習
 
 
 ## 次の1週間の目標
