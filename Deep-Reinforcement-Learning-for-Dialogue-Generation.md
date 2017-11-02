@@ -263,3 +263,7 @@ https://twitter.com/HigeponJa/status/910469321523994625
   - tweet に対して間違ってもいいから reply をかえすもの
   - reward を計算するもの
   - reward * reply を入力するグラフとそれを最大化するもの
+
+
+## 次の1週間の目標
+- policy gradient の最初の結果を得る
