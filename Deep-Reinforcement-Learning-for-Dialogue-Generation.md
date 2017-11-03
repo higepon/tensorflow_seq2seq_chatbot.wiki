@@ -264,6 +264,7 @@ https://twitter.com/HigeponJa/status/910469321523994625
   - reward を計算するもの
     - mutual information を計算するには reply|tweet を swap した確率も必要
     - (1) model を seq2seq MLE で最適化 -> (2) Mutual Information だけで最適化 -> (3) すべての reward で最適化
+  - なので 簡単な reward で学習できる仕組みを作る -> Mutual information で学習 -> Total rewards で学習 -> 結果を見る
   - reward * reply を入力するグラフとそれを最大化するもの
   - 学習
 
