@@ -262,6 +262,7 @@ https://twitter.com/HigeponJa/status/910469321523994625
   - done: 小さなデータセットの実験 
   - done: tweet に対して間違ってもいいから reply をかえすもの
   - reward を計算するもの
+    - mutual information を計算するには reply|tweet を swap した確率も必要
   - reward * reply を入力するグラフとそれを最大化するもの
   - 学習
 
