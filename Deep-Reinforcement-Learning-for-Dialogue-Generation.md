@@ -263,6 +263,7 @@ https://twitter.com/HigeponJa/status/910469321523994625
   - done: tweet に対して間違ってもいいから reply をかえすもの
   - reward を計算するもの
     - mutual information を計算するには reply|tweet を swap した確率も必要
+    - (1) model を seq2seq MLE で最適化 -> (2) Mutual Information だけで最適化 -> (3) すべての reward で最適化
   - reward * reply を入力するグラフとそれを最大化するもの
   - 学習
 
