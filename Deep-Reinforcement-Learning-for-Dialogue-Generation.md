@@ -272,5 +272,5 @@ https://twitter.com/HigeponJa/status/910469321523994625
 ## reward の仕組みが意図通り動いているかを簡単に確かめる方法
 - 前提となるデータフロー
 -- トレーニングデータ: tweet = "もう月曜だわー" reply="働きたくないでござる"
--- seq2seq_model: reply　
+-- seq2seq_model: tweet にたいして reply_seq2seq = "おはようー"
 
