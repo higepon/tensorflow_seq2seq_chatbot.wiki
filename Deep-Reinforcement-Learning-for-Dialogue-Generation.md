@@ -272,5 +272,10 @@ https://twitter.com/HigeponJa/status/910469321523994625
 ## reward の仕組みが意図通り動いているかを簡単に確かめる方法
 - 前提となるデータフロー
 -- トレーニングデータ: tweet = "もう月曜だわー" reply="働きたくないでござる"
--- seq2seq_model: tweet にたいして reply_seq2seq = "おはようー"
+-- rl_model: tweet にたいして rl_reply = "おはようー"
+-- seq2seq.reward_ease_of_answering(rl_reply="おはようー", dull_response=["おはよう", "笑"])
+--- todo これあってる？
+--- todo loss の部分あってる？
+--- rl_reply を seq2seq_model に入れると高い確率で　dull_response が返るので reward　は小さい -5 とか
+--- reward × loss で loss が調整される
 
