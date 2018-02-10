@@ -269,5 +269,8 @@ https://twitter.com/HigeponJa/status/910469321523994625
   - 学習
 
 
-## 次の1週間の目標
-- policy gradient の最初の結果を得る
+## reward の仕組みが意図通り動いているかを簡単に確かめる方法
+- 前提となるデータフロー
+-- トレーニングデータ: tweet = "もう月曜だわー" reply="働きたくないでござる"
+-- seq2seq_model: reply　
+
