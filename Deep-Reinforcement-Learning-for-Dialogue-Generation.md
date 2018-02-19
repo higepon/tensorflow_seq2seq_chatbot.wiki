@@ -286,3 +286,6 @@ seq2seq の response は I don't know のような安全で何にでも適用可
 
 #### Introduction
 abstract と同じ内容。
+
+#### 2. Related work
+略
