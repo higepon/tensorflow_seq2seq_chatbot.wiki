@@ -292,3 +292,11 @@ abstract と同じ内容。
 
 #### 3. Seq2Seq 
 略
+
+#### 4. MMI Models
+#### 4.1 Noation
+- S (Source): 入力のメッセージ Sequence S = {s1, s2, ..., sNs}
+- Ns: S にある words の数
+- T (Target): レスポンス正ーケンス T= {t1, t2, ..., tNt, EOS}
+- Nt: レスポンスの長さ EOSは含まず
+- D: D次元の embeddings
