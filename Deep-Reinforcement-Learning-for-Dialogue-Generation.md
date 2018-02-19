@@ -279,3 +279,8 @@ https://twitter.com/HigeponJa/status/910469321523994625
 --- rl_reply を seq2seq_model に入れると高い確率で　dull_response が返るので reward　は小さい -5 とか
 --- reward × loss で loss が調整される
 
+
+### A Diversity-Promoting Objective Function for Neural Conversation Models
+#### abstract
+seq2seq の response は I don't know のような安全で何にでも適用可能なものになりがちである。output likelyhood を objective function にするのはこういう用途には合わない。その代わりに Maximum Mutual Information を objective-function として使うことを提案する。これを使うと diverse で　interesting で apropriate response になるよ。
+
