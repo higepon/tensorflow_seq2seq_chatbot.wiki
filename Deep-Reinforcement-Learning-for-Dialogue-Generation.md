@@ -294,9 +294,13 @@ abstract と同じ内容。
 略
 
 #### 4. MMI Models
-#### 4.1 Noation
+#### 4.1 Notaion
 - S (Source): 入力のメッセージ Sequence S = {s1, s2, ..., sNs}
 - Ns: S にある words の数
 - T (Target): レスポンス正ーケンス T= {t1, t2, ..., tNt, EOS}
 - Nt: レスポンスの長さ EOSは含まず
 - D: D次元の embeddings
+
+#### 4.2 MMI Criterion
+Standard な seq2seq の objective function は S に対していくつもの T が考えられる中で argmax { log(p(T|S)) } となる。我々はこれが generic response を返す要因となっていると考える。なぜならば source から target を選んでいて、逆はしてないからだ。これを改善するために、MMIで置き換えることを提案する。MMIでは source S と target T のペアとしての mutual information を最大化するパラメータを選ぶ。
+mutual information は　log p(S, T) / p(S)p(T) と表せる。これにより response が高確率のものにいくのではなくて、source に bias するようなものが選ばれる。
