@@ -307,3 +307,7 @@ mutual information は　log p(S, T) / p(S)p(T) と表せる。これにより r
 MMI objective function は
 argmax { log(p(T|S) - log(p(T)) } ともかける。（注）これはつまり、source S によらず出現している T を差し引いていることに相当する。
 われわれは　-log(p(T)) のペナルティの割合をλというハイパーパラメータで制御する。training のたびにλを変えて色々試すのは大変だったので　train 時は maximum likelihood で。test 時に NMI criterion を使った。
+
+#### 4.3 Practical Consideration
+responses は式9(MMI-antiLM) と式10(NMI-bidi)どちらからでも出力できる。しかしながら文法がおかしいものがでたり(antiLM)、decoder が扱いづらくなる（bidi) 。残りのセクションではこれらについて議論する
+
