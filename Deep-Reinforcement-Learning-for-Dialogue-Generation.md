@@ -309,5 +309,8 @@ argmax { log(p(T|S) - log(p(T)) } ともかける。（注）これはつまり�
 われわれは　-log(p(T)) のペナルティの割合をλというハイパーパラメータで制御する。training のたびにλを変えて色々試すのは大変だったので　train 時は maximum likelihood で。test 時に NMI criterion を使った。
 
 #### 4.3 Practical Consideration
-responses は式9(MMI-antiLM) と式10(NMI-bidi)どちらからでも出力できる。しかしながら文法がおかしいものがでたり(antiLM)、decoder が扱いづらくなる（bidi) 。残りのセクションではこれらについて議論する
+responses は式9(MMI-antiLM) と式10(NMI-bidi)どちらからでも出力できる。しかしながら文法がおかしいものがでたり(antiLM)、decoder が扱いづらくなる（bidi) 。残りのセクションではこれらについて議論する。
+
+##### 4.3.1 MMI-antiLM
+log(p(T|S)) - λlog(p(T)) の第二項は高頻度で、generic な返事ばかりか、fluent な返事にすらペナルティを課してしまう。そのため返事が文法的におかしくなる。このためこれは anti-language model と呼ばれる。
 
