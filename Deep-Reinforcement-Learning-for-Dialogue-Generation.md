@@ -306,4 +306,4 @@ Standard な seq2seq の objective function は S に対していくつもの T 
 mutual information は　log p(S, T) / p(S)p(T) と表せる。これにより response が高確率のものにいくのではなくて、source に bias するようなものが選ばれる。
 MMI objective function は
 argmax { log(p(T|S) - log(p(T)) } ともかける。（注）これはつまり、source S によらず出現している T を差し引いていることに相当する。
-われわれは　-log(p(T)) のペナルティの割合をλというハイパーパラメータで制御する。
+われわれは　-log(p(T)) のペナルティの割合をλというハイパーパラメータで制御する。training のたびにλを変えて色々試すのは大変だったので　train 時は maximum likelihood で。test 時に NMI criterion を使った。
