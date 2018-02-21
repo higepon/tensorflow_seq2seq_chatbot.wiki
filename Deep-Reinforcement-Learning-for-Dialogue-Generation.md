@@ -323,3 +323,13 @@ log(p(T|S)) - λlog(p(T)) の第二項は高頻度で、generic な返事ばか�
 例の式から decode するのは難しい。なぜならば第２項 log(p(S|T)) は T の生成が全て終わっていないといけない。全ての T を生成するのは現実的ではない。そのためまずは Seq2Seq の p(T|S) から best N result を生成してその後例の第二項で rerank する。seq2seq の best N result は文法的におかしくないことが多いので、その後のプロセスでも文法的に正しくなりがちである。この reranking は明らかな欠点がある。 global optimal solution ではない。しかも diverse N best results をとるためには長いリストになる。
 
 とはいえ bidi も antiLM　も良い結果を返す。
+
+#### 4.4 Training
+最近の研究で single LSTM よりも deep LSTM のほうが良い結果を出すことが分かってきた。われわれは 4 layer encoder and 4 layer decoderを使っている。それぞれの layer が違うパラメータで成り立っている。LSTM layer は 1000 hidden units 。word embedding の dimension は 1000 である。
+
+- LSTM / embedding parameters は -0.08 〜 0.08 の uniform distribution
+- stochastic gradient decent is implemented using a fixed learning rate of 0.1
+- batch size 256
+- gradient clipping は norm が 1 を超えたら適用
+- Tesla K40 で　600-1200 tokens
+- P(S|T) は　P(T|S) の T と S を交換したものとしてトレーニング
