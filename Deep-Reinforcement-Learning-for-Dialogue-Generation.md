@@ -333,3 +333,16 @@ log(p(T|S)) - λlog(p(T)) の第二項は高頻度で、generic な返事ばか�
 - gradient clipping は norm が 1 を超えたら適用
 - Tesla K40 で　600-1200 tokens
 - P(S|T) は　P(T|S) の T と S を交換したものとしてトレーニング
+
+#### 4.5 decodding
+##### 4.5.1 MMI-antiLM
+4.3.1 で述べたように log(p(T|S)) - lambda * U(T)を使った decode は each time-step で生成される token を使って用意に実装できる。また decode 時に response の長さを考慮することも重要であるとうことに気づいた。loss function で長さのペナルティを追加した。
+
+##### 4.5.2 MMI-bidi
+略」
+
+#### 5. Experiments
+##### 5.1 Datasets
+
+結論は
+MMI-bidi が良いということ
