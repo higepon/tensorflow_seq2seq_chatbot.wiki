@@ -319,3 +319,5 @@ log(p(T|S)) - λlog(p(T)) の第二項は高頻度で、generic な返事ばか�
 うまくいく理由。
 まず neural decoding は一つ前に作られたRNN state と一つ前に predict された word の両方を使って行われる。decode が進むにつれて、 decoding の最初の input（つまり source を encode した結果）の影響が小さくなる。言い換えるならば、最初に predict されたワードが response sentence がどうなるかに多大な影響を持ってしまう。最初に predict されたワードの影響にペナルティをもたせるとより良い結果が得られる。次に、decode の入力の影響が減るに連れて、language model の影響が支配的になる。われわれは文法間違いが文の後半によく現れることを見つけた。 g(k) は最も簡単な形で定義した。
 
+##### 4.3.2 MMI-bidi
+例の式から decode するのは難しい。なぜならば第２項 log(p(S|T)) は T の生成が全て終わっていないといけない。全ての T を生成するのは現実的ではない。そのためまずは Seq2Seq の p(T|S) から best N result を生成してその後例の第二項で rerank する。
