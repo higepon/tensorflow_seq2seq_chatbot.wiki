@@ -7,6 +7,7 @@
 - crowd source と実際のユーザーとのやりとりで、複数のモデルから適切な　response を選ぶように reinforcement learning で train した。
 
 ### 1.Introduction
+略
 
 ### 2 System Overview
 
