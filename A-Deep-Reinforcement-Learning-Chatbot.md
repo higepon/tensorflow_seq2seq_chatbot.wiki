@@ -10,6 +10,12 @@
 略
 
 ### 2 System Overview
+- rule base は限界があるのでほぼ全て Statistical machine learning にした。
+- 全てのコンポーネントが独立して大量データを使って ML で training された
+- dialogue manager
+  - モデルたちから reponse 候補をもらう
+  - priority response があったら即返す (what's your name?)
+  - なかったら selection policy で選ぶ
 
 ### 3 Response Models
 
