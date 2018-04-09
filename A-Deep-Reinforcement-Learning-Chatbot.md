@@ -25,11 +25,26 @@
 - template base
 
 #### 3.1 Template-based Models
-##### Alicebot
+##### [1]. Alicebot
 - AIML テンプレートに記述されたレスポンス（会話履歴）からレスポンスを出す
 - www.alicebot.org
 - priority response ではない
 - トレーニング
+
+##### [2]. Elizabot
+- string match base template bot
+- Rogerian psychotherapis システムをまねしたもの
+
+##### [3]. Initiatorbot
+- 会話を始める starter として使う
+- 40個のopen questions を用意
+- 例: What did you do today?
+- interesting fact で会話を始めることも
+- 過去2ターンですでに起動しているかも確認
+
+##### [4]. Storybot
+- ユーザーが say/tell というとトリガーされる
+- 唯一の会話形ではないボット 
 
 #### 3.2 Knowledge Base-based Question Answering
 
