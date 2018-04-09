@@ -47,6 +47,17 @@
 - 唯一の会話形ではないボット 
 
 #### 3.2 Knowledge Base-based Question Answering
+##### [5].Evibot
+- www.evi.com
+- Amazon の Q/A web service
+- direct question に関しては priority response となる
+- evibot に投げる。失敗したら NLTK named entity processor を使ってサブクエリがあるか調べる
+
+##### [6]. BoWMovies
+- template-based
+- movie bot: あらすじ。公開年などのデータ持ってる
+- string matching で映画タイトルなどをユーザーのクエリの中で探す
+- matching に word embeddingも使ってる
 
 
 #### 3.3 Retrieval-based Neural Networks
