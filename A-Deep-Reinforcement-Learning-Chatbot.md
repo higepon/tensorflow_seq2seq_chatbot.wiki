@@ -18,8 +18,18 @@
   - なかったら selection policy で選ぶ
 
 ### 3 Response Models
+- 22 個のレスポンスモデルを内包している
+- retrieval-based
+- generation
+- knowledge base
+- template base
 
 #### 3.1 Template-based Models
+##### Alicebot
+- AIML テンプレートに記述されたレスポンス（会話履歴）からレスポンスを出す
+- www.alicebot.org
+- priority response ではない
+- トレーニング
 
 #### 3.2 Knowledge Base-based Question Answering
 
