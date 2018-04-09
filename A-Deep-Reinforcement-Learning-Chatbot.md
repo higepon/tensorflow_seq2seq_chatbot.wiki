@@ -61,6 +61,12 @@
 
 
 #### 3.3 Retrieval-based Neural Networks
+##### [7, 8, 9, 10]. VHRED models
+- いくつかの VHRED model がある。VHRED は seq2seq with Gaussian latent variables (論文あり)
+- レスポンス生成の方法
+  - K個のレスポンス候補が、「現時点の会話ヒストリ」と「dataset にある会話ヒストリ」の cosine similarity で得られる。（bag-of-words TF-IDF Glove word embeddingsを使う）
+  - その 20（K?)個のレスポンスの log-likelifood を VHRED で計算して一番高いやつを return する
+- 4つの VHRD モデルが有る。reddit から scrape してる
 
 #### 3.4 Retrieval-based Logistic Regression
 
