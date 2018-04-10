@@ -68,6 +68,17 @@
   - その 20（K?)個のレスポンスの log-likelifood を VHRED で計算して一番高いやつを return する
 - 4つの VHRD モデルが有る。reddit から scrape してる
 
+##### 11. SkipThought Vector Models
+- BookCorpus でトレーニングしたSkipThought Vector model
+- amazon prize の rule で宗教や政治のトピックに関して意見を言ってはいけないというものがあった
+- それに対応するもの
+
+##### [12, 13] Dual Encoder Models
+- DualEncoderRedditPolitics and DualEncoderRedditNews
+- ENC_Q と ENC_R の２つのEncoder で dialogue history と学習して response を返す。
+- candidate response の score は bilinear mapping of the dialogue history embedding and the candidate response embedding.
+- top K results が TFIDF と　Glove word embeddings cosine similarity
+
 #### 3.4 Retrieval-based Logistic Regression
 
 #### 3.5 Search Engine-based Neural Networks
