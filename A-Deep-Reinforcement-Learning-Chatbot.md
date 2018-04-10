@@ -79,6 +79,10 @@
 - candidate response の score は bilinear mapping of the dialogue history embedding and the candidate response embedding.
 - top K results が TFIDF と　Glove word embeddings cosine similarity
 
+##### 14. Bag-of-words Retrieval Models
+- TF-IDF Glove word embeddings と word2vec embeddings に基づいたモデル
+- highest cosine similarity で retrieve する
+
 #### 3.4 Retrieval-based Logistic Regression
 
 #### 3.5 Search Engine-based Neural Networks
