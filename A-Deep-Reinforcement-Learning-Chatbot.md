@@ -85,7 +85,15 @@
 
 #### 3.4 Retrieval-based Logistic Regression
 
+##### 15. BoWEscapePlan
+- topic-independnet, generic pre-defined response を返すモデル
+- I don't know, could you repeat that? など。
+- logisc regression を classifier として使っている
+
 #### 3.5 Search Engine-based Neural Networks
+- LSTMClassifierMSMarco
+- user の最後の発話をクエリとして web search 使って 10個の search の snippets をゲットする
+- 
 
 #### 3.6 Generation-based Neural Networks
 
