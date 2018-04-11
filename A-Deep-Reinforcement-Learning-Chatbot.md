@@ -91,11 +91,14 @@
 - logisc regression を classifier として使っている
 
 #### 3.5 Search Engine-based Neural Networks
-- LSTMClassifierMSMarco
+##### 16. LSTMClassifierMSMarco
 - user の最後の発話をクエリとして web search 使って 10個の search の snippets をゲットする
-- 
+- user の最後の発話と snippet をつなげて 0-1 のスコア（どれだけ適切か）を MLP で作る
 
 #### 3.6 Generation-based Neural Networks
+- GRUQuestion-Generator という Generative RNN Language モデル使ってる
+- dialogue history に応じて follow up questions を生成できる
+- 
 
 ### 4 Model Selection Policy
 
