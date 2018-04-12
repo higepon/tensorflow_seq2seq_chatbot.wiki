@@ -98,9 +98,13 @@
 #### 3.6 Generation-based Neural Networks
 - GRUQuestion-Generator という Generative RNN Language モデル使ってる
 - dialogue history に応じて follow up questions を生成できる
-- 
 
 ### 4 Model Selection Policy
+- response candidates が生成されたあとはdialogue manager が selection policy を使う
+- ユーザーの満足度 immediate と long term のトレードオフが必要
+- RL でやる。dialogue manager は agent。step t=1, 2, ..., T 。 dialogue history h_t を受け取る
+- K このアクションから1つ選ばないといけない at1, ..., atK の中から。
+- action を選んだあとに 報酬 rt を受け取り。 next state ht+1 を受け取る
 
 #### 4.1 Input Features
 
