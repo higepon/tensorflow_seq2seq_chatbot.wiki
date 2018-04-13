@@ -107,6 +107,8 @@
 - action を選んだあとに 報酬 rt を受け取り。 next state ht+1 を受け取る
 
 #### 4.1 Input Features
+- dialogue history と candidate response を入力して 1548 features を計算してそれを scoring model への input とする
+- input features は　word embeddings, dialogue acts, part-of-speech tags, unigram word overlap, bigram word overlap and model-specific features
 
 #### 4.2 Model Architecture
 
