@@ -111,8 +111,21 @@
 - input features は　word embeddings, dialogue acts, part-of-speech tags, unigram word overlap, bigram word overlap and model-specific features
 
 #### 4.2 Model Architecture
+- scoring model は 5 layer NN
+- layer 1: 1458 features を input とするレイヤ
+- layer 2: 500 hidden units. layer 1 を linear transformation.
+- layer 3: 20 hidden units. layer 2 を linear transformation.
+- layer 4: 5 outputs units as 確率. layer3 の softmax
+  - 後述に Amazon Mecahnical Turk labels に一致
+- layer 5: final layer
 
 #### 4.3 Supervised AMT: Learning with Crowdsourced Labels
+- crowdsourced な label で supervised learningした action value function を estimate。
+- Crowdsourcing
+  - dialogue と 4 つの candidate response を人に見せた
+  - それぞれの candidate がどれだけ適切かを 1-5で flag してもらった
+
+...
 
 #### 4.4 Supervised Learned Reward: Learning with a Learned Reward Function
 
