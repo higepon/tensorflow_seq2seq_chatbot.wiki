@@ -18,7 +18,7 @@
     - save ipynb
     - save hparams as text
 - Log 4: results of runs (TensorBoard graphs, any other significant observations), separated by type of run (e.g. by environment the agent is being trained in)
-
+  - store it in https://mega.nz/.
 
 ### ideas
 - log the RL value
