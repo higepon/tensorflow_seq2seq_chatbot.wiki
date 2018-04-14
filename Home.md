@@ -39,3 +39,4 @@ Above didn't work. I think here [ImportError: libcublas.so.9.0: cannot open shar
 ````
 !apt-get install cuda-9.0
 ````
+Failed with tons-of dependencies and [error](https://gist.github.com/higepon/f12d4a9b774e8516d66eb2329618ab4e).
