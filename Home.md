@@ -32,6 +32,10 @@
     - log average length
     - start RL
 - Log 3: record of currently ongoing runs along with a short reminder of what question each run is supposed to answer
+  - if avg_len goes up eventually this is good sign.
+  - reward also should go up
+  - loss should converge
+  - if avg_len don't go up, there's something wrong :(
 - Log 4: results of runs (TensorBoard graphs, any other significant observations), separated by type of run (e.g. by environment the agent is being trained in)
 
 ### ideas
