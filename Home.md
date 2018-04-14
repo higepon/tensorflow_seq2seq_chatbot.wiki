@@ -46,3 +46,5 @@ After colab VM was destroyed the following worked. Don't use gpu option, that br
 !pip install git+https://github.com/mrahtz/easy-tf-log#egg=easy-tf-log[tf]
 from easy_tf_log import tflog
 ````
+
+tflog(key, value), value is supposed to float. But not tensor or operator.
