@@ -33,3 +33,4 @@ ImportError                               Traceback (most recent call last)
      26 
      27 
 ````
+Seeing [easy-tf-log/easy_tf_log.py at master · mrahtz/easy-tf-log](https://github.com/mrahtz/easy-tf-log/blob/master/easy_tf_log.py), and realize specifying gpu maybe bad idea.
