@@ -64,7 +64,7 @@ tflog(key, value), value is supposed to float. But not tensor or operator.
   - Wait. Found [python - Automating pydrive verification process - Stack Overflow](https://stackoverflow.com/questions/24419188/automating-pydrive-verification-process). I just realized that even if we store auth info as file. There's no way to download, because we'd need drive access lol!
   - Instead, I'll move the process in the beginning so that I can get one early.
 - Log 4: results of runs (TensorBoard graphs, any other significant observations), separated by type of run (e.g. by environment the agent is being trained in)
-
+  - Moved auth logic on the top.
 ### log template
 
 - Log 1: what specific output am I working on right now?
