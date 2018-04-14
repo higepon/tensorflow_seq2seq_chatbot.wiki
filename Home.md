@@ -19,3 +19,17 @@ Install
 ````
 pip install git+https://github.com/mrahtz/easy-tf-log#egg=easy-tf-log[tf_gpu]
 ````
+When Import, see this error
+````
+ImportError: libcublas.so.9.0: cannot open shared object file: No such file or directory
+
+During handling of the above exception, another exception occurred:
+
+ImportError                               Traceback (most recent call last)
+<ipython-input-3-87a60aa5407f> in <module>()
+     23 import shutil
+     24 from pathlib import Path
+---> 25 from easy_tf_log import tflog
+     26 
+     27 
+````
