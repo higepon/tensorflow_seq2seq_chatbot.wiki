@@ -23,4 +23,4 @@
 
 ## History
 - [[logs0:old]]
-- [[log1:Use easy tf log]]
+- [[logs1:Use easy tf log]]
