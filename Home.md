@@ -9,6 +9,9 @@
     - ipynb
     - other train files
     - hparams as summary
+  - Where to store?
+    - dropbox/dont_remove_models/20180414seq2seq/README.md
+  - naming rule
 - Log 3: record of currently ongoing runs along with a short reminder of what question each run is supposed to answer
 - Log 4: results of runs (TensorBoard graphs, any other significant observations), separated by type of run (e.g. by environment the agent is being trained in)
 
