@@ -105,12 +105,9 @@
 - RL でやる。dialogue manager は agent。step t=1, 2, ..., T 。 dialogue history h_t を受け取る
 - K このアクションから1つ選ばないといけない at1, ..., atK の中から。
 - action を選んだあとに 報酬 rt を受け取り。 next state ht+1 を受け取る
-
-#### 4.1 Input Features
 - dialogue history と candidate response を入力して 1548 features を計算してそれを scoring model への input とする
 - input features は　word embeddings, dialogue acts, part-of-speech tags, unigram word overlap, bigram word overlap and model-specific features
 
-#### 4.2 Model Architecture
 - scoring model は 5 layer NN
 - layer 1: 1458 features を input とするレイヤ
 - layer 2: 500 hidden units. layer 1 を linear transformation.
@@ -118,17 +115,27 @@
 - layer 4: 5 outputs units as 確率. layer3 の softmax
   - 後述に Amazon Mecahnical Turk labels に一致
 - layer 5: final layer
+##### Stochastic Policy Parametrization
+h_t の a_t_k に対して score を返す f_theta。
+#### 4.1 Input Features
+
+- response モデルが生成するものはたとえ h_t (status)が同じでも、違う response が変わる。ので普通の RL と違う。
+- agent の policy は２つの異なる方法で parameterize された
+##### Action-value Parametrization
+- 1つめ： 式2 で定義される　action-value function。h_t　に対して a_t_k action をとったときの return の期待値
+
+#### 4.2 Model Architecture
 
 #### 4.3 Supervised AMT: Learning with Crowdsourced Labels
 - crowdsourced な label で supervised learningした action value function を estimate。
 - Crowdsourcing
   - dialogue と 4 つの candidate response を人に見せた
   - それぞれの candidate がどれだけ適切かを 1-5で flag してもらった
+- 上記のラベルと x でトレーニングした
 
-...
 
 #### 4.4 Supervised Learned Reward: Learning with a Learned Reward Function
-
+いまここ
 #### 4.5 Off-policy REINFORCE
 
 #### 4.6 Off-policy REINFORCE with Learned Reward Function
