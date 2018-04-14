@@ -135,7 +135,12 @@ h_t の a_t_k に対して score を返す f_theta。
 
 
 #### 4.4 Supervised Learned Reward: Learning with a Learned Reward Function
-いまここ
+##### Learned Reward Function
+- h_t (dialogue history)
+- a_t (action taken)
+- score を regression model で学習させる (1-5のスコア)
+- R_d dialogue d に対して　Alexa userが返したスコア。上記のスコアのラベルデータ。
+
 #### 4.5 Off-policy REINFORCE
 
 #### 4.6 Off-policy REINFORCE with Learned Reward Function
