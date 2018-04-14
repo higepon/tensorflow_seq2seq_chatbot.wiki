@@ -20,6 +20,10 @@
 - Log 4: results of runs (TensorBoard graphs, any other significant observations), separated by type of run (e.g. by environment the agent is being trained in)
 
 
+### ideas
+- log the RL value
+- limit iteration to see if the learning works.
+
 ### log template
 
 - Log 1: what specific output am I working on right now?
