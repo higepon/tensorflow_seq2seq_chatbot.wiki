@@ -34,3 +34,8 @@ ImportError                               Traceback (most recent call last)
      27 
 ````
 Seeing [easy-tf-log/easy_tf_log.py at master · mrahtz/easy-tf-log](https://github.com/mrahtz/easy-tf-log/blob/master/easy_tf_log.py), and realize specifying gpu maybe bad idea.
+Above didn't work. I think here [ImportError: libcublas.so.9.0: cannot open shared object file: No such file or directory · Issue #17629 · tensorflow/tensorflow](https://github.com/tensorflow/tensorflow/issues/17629) is solution.
+
+````
+!apt-get install cuda-9.0
+````
