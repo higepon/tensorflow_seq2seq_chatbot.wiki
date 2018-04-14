@@ -10,6 +10,7 @@
   - log
   - upload to drive
   - see it in tensorboard
+  - commit
 - Log 3: record of currently ongoing runs along with a short reminder of what question each run is supposed to answer
   - N/A
 - Log 4: results of runs (TensorBoard graphs, any other significant observations), separated by type of run (e.g. by environment the agent is being trained in)
