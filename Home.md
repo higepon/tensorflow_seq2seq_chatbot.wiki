@@ -38,6 +38,7 @@
   - if avg_len don't go up, there's something wrong :(
 - Log 4: results of runs (TensorBoard graphs, any other significant observations), separated by type of run (e.g. by environment the agent is being trained in)
   - TODO. This should be logged carefully.
+  - TODO model/README + ipnyb
 
 ### ideas
 - log the RL value
