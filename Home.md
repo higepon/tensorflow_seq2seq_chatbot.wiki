@@ -39,6 +39,7 @@
 - Log 4: results of runs (TensorBoard graphs, any other significant observations), separated by type of run (e.g. by environment the agent is being trained in)
   - TODO. This should be logged carefully.
   - TODO model/README + ipnyb
+  - models20180414ReinforcementLearningLengthReward
 
 ### ideas
 - log the RL value
