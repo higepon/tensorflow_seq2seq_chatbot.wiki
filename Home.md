@@ -50,3 +50,4 @@ from easy_tf_log import tflog
 tflog(key, value), value is supposed to float. But not tensor or operator.
 - log written, but can't download it.
 - Need to write utility to upload logs with probably zip?
+- from google.colab import files files.download('hoge.txt') doesn't work on Safari, but chrome.
