@@ -36,6 +36,7 @@
   - reward also should go up
   - loss should converge
   - if avg_len don't go up, there's something wrong :(
+  - Someone taught me reward should be averaged, because it has high variance.
 - Log 4: results of runs (TensorBoard graphs, any other significant observations), separated by type of run (e.g. by environment the agent is being trained in)
   - TODO. This should be logged carefully.
   - TODO model/README + ipnyb
