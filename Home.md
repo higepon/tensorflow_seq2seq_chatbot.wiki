@@ -39,6 +39,8 @@
   - Reading [tf.summary.FileWriter  |  TensorFlow](https://www.tensorflow.org/api_docs/python/tf/summary/FileWriter)
   - Reading[tensorflow/tensorboard: TensorFlow's Visualization Toolkit](https://github.com/tensorflow/tensorboard)
     - __important__ Why does it read the whole directory, rather than an individual file? You might have been using supervisor.py to run your model, in which case if TensorFlow crashes, the supervisor will restart it from a checkpoint. When it restarts, it will start writing to a new events file, and TensorBoard will stitch the various event files together to produce a consistent history of what happened.
+  - [tensorflow/event_file_writer.py at r1.7 · tensorflow/tensorflow](https://github.com/tensorflow/tensorflow/blob/r1.7/tensorflow/python/summary/writer/event_file_writer.py)
+    - filename naming rules is written in C++
   - We should check how tensorflow name the file
   - then check conflicts
 
