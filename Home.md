@@ -36,6 +36,7 @@
   - try all the log files to see if there's actually the most recent one? or download?
 - Log 3: record of currently ongoing runs along with a short reminder of what question each run is supposed to answer
   - Reading [TensorBoard: Visualizing Learning  |  TensorFlow](https://www.tensorflow.org/programmers_guide/summaries_and_tensorboard)
+  - Reading [tf.summary.FileWriter  |  TensorFlow](https://www.tensorflow.org/api_docs/python/tf/summary/FileWriter)
 - Log 4: results of runs (TensorBoard graphs, any other significant observations), separated by type of run (e.g. by environment the agent is being trained in)
 
 
