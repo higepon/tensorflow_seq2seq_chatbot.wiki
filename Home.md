@@ -41,6 +41,13 @@
     - __important__ Why does it read the whole directory, rather than an individual file? You might have been using supervisor.py to run your model, in which case if TensorFlow crashes, the supervisor will restart it from a checkpoint. When it restarts, it will start writing to a new events file, and TensorBoard will stitch the various event files together to produce a consistent history of what happened.
   - [tensorflow/event_file_writer.py at r1.7 · tensorflow/tensorflow](https://github.com/tensorflow/tensorflow/blob/r1.7/tensorflow/python/summary/writer/event_file_writer.py)
     - filename naming rules is written in C++
+      - [tensorflow/events_writer.cc at master · tensorflow/tensorflow](https://github.com/tensorflow/tensorflow/blob/master/tensorflow/core/util/events_writer.cc)
+````
+  filename_ =
+      strings::Printf("%s.out.tfevents.%010lld.%s%s", file_prefix_.c_str(),
+                      static_cast<int64>(time_in_seconds),
+                      port::Hostname().c_str(), file_suffix_.c_str());
+````
   - We should check how tensorflow name the file
   - then check conflicts
 
