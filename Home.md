@@ -25,10 +25,14 @@
   - TODO model/README + ipnyb
   - models20180414ReinforcementLearningLengthReward
 
-### consolidate logs
+### Consolidate logs
 - Log 1: what specific output am I working on right now?
-
+  - Current log system has some issues
+    - Can't see whole log and too many log files generated
+    - easy_tf_log and normal log co-exists
 - Log 2: thinking out loud - e.g. hypotheses about the current problem, what to work on next
+  - Read the document first
+  - hostname might be the issue
 - Log 3: record of currently ongoing runs along with a short reminder of what question each run is supposed to answer
 - Log 4: results of runs (TensorBoard graphs, any other significant observations), separated by type of run (e.g. by environment the agent is being trained in)
 
