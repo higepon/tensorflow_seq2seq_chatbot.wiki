@@ -38,6 +38,9 @@
   - Reading [TensorBoard: Visualizing Learning  |  TensorFlow](https://www.tensorflow.org/programmers_guide/summaries_and_tensorboard)
   - Reading [tf.summary.FileWriter  |  TensorFlow](https://www.tensorflow.org/api_docs/python/tf/summary/FileWriter)
   - Reading[tensorflow/tensorboard: TensorFlow's Visualization Toolkit](https://github.com/tensorflow/tensorboard)
+````
+Why does it read the whole directory, rather than an individual file? You might have been using supervisor.py to run your model, in which case if TensorFlow crashes, the supervisor will restart it from a checkpoint. When it restarts, it will start writing to a new events file, and TensorBoard will stitch the various event files together to produce a consistent history of what happened.
+````
 - Log 4: results of runs (TensorBoard graphs, any other significant observations), separated by type of run (e.g. by environment the agent is being trained in)
 
 
