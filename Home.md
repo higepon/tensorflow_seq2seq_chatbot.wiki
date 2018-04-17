@@ -58,6 +58,7 @@
       - Okay I think loss and reward graph look very similar and which is not good at all.
       - I'm taking a look at reward implementation.
         - If I remember we should normalize reward. Let's do it.
+        - let's divide by max_len.
     - would be great if we could match steps, somehow
 - Log 4: results of runs (TensorBoard graphs, any other significant observations), separated by type of run (e.g. by environment the agent is being trained in)
 
