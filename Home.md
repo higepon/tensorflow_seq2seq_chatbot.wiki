@@ -45,17 +45,16 @@
                       static_cast<int64>(time_in_seconds),
                       port::Hostname().c_str(), file_suffix_.c_str());
 ````
-  - We should check how tensorflow name the file
-　　　- run and observe how the log files are populated
-  - then check conflicts
+  - We should check how tensorflow name the file-> See above.
+  - Turns out tflog and normal log have different event log and they work fine together with tensorboard if they are in a same directory. See the graphs below.
+    - <img src="wiki/images/rl_test/avg_reply_len.png" width="250">
+    - <img src="wiki/images/rl_test/msec.png" width="250">
+    - <img src="wiki/images/rl_test/reward_average.png" width="250">
+    - <img src="wiki/images/rl_test/reward.png" width="250">
+    - <img src="wiki/images/rl_test/root_validation_loss.png" width="250">
+    - <img src="wiki/images/rl_test/validation_loss.png" width="250">
 
 - Log 4: results of runs (TensorBoard graphs, any other significant observations), separated by type of run (e.g. by environment the agent is being trained in)
-<img src="wiki/images/rl_test/avg_reply_len.png" width="250">
-<img src="wiki/images/rl_test/msec.png" width="250">
-<img src="wiki/images/rl_test/reward_average.png" width="250">
-<img src="wiki/images/rl_test/reward.png" width="250">
-<img src="wiki/images/rl_test/root_validation_loss.png" width="250">
-<img src="wiki/images/rl_test/validation_loss.png" width="250">
 
 
 ### ideas & concerns
