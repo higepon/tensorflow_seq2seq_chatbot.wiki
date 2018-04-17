@@ -1,8 +1,5 @@
 ## Seq2Seq RL Chatbot implementation notes
 
-
-
-
 ### See if RL framework is working 201804/15 (paused)
 - Log 1: what specific output am I working on right now?
   - Before we go with complex RL, we should confirm if RL framework is working.
@@ -53,7 +50,12 @@
   - then check conflicts
 
 - Log 4: results of runs (TensorBoard graphs, any other significant observations), separated by type of run (e.g. by environment the agent is being trained in)
+<img src="wiki/images/rl_test/avg_reply_len.png" width="250">
+<img src="wiki/images/rl_test/msec.png" width="250">
+<img src="wiki/images/rl_test/reward_average.png" width="250">
+<img src="wiki/images/rl_test/reward.png" width="250">
 <img src="wiki/images/rl_test/root_validation_loss.png" width="250">
+<img src="wiki/images/rl_test/validation_loss.png" width="250">
 
 
 ### ideas & concerns
