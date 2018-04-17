@@ -49,7 +49,11 @@
   - Turns out tflog and normal log have different event log and they work fine together with tensorboard if they are in a same directory. See the graphs below.
     - <img src="wiki/images/rl_test/avg_reply_len.png" width="250"> <img src="wiki/images/rl_test/msec.png" width="250"><img src="wiki/images/rl_test/reward_average.png" width="250">
     - <img src="wiki/images/rl_test/reward.png" width="250"><img src="wiki/images/rl_test/root_validation_loss.png" width="250"><img src="wiki/images/rl_test/validation_loss.png" width="250">
-
+  - Observations.
+    - msec data looks wrong. We should check.
+    - avg_len goes up which maybe good
+    - reward didn't go up much.
+    - would be great if we could match steps, somehow
 - Log 4: results of runs (TensorBoard graphs, any other significant observations), separated by type of run (e.g. by environment the agent is being trained in)
 
 
