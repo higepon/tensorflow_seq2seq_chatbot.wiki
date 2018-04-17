@@ -51,6 +51,8 @@
     - <img src="wiki/images/rl_test/reward.png" width="250"><img src="wiki/images/rl_test/root_validation_loss.png" width="250"><img src="wiki/images/rl_test/validation_loss.png" width="250">
   - Observations.
     - msec data looks wrong. We should check.
+      - Actually it makes sense. The peaks are when saving model files.
+      - It's going up because average len goes up (more computation when doing beam search)
     - avg_len goes up which maybe good
     - reward didn't go up much.
     - would be great if we could match steps, somehow
