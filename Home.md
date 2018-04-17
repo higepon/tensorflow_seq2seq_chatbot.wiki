@@ -53,6 +53,7 @@
   - then check conflicts
 
 - Log 4: results of runs (TensorBoard graphs, any other significant observations), separated by type of run (e.g. by environment the agent is being trained in)
+![hoge](wiki/images/rl_test/root_validation_loss.png)
 
 
 ### ideas & concerns
