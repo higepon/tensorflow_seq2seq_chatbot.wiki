@@ -9,7 +9,7 @@
 - Log 3: record of currently ongoing runs along with a short reminder of what question each run is supposed to answer
   - should commit the change first
   - Should have graphs here and think about next steps.
-  -  <img src="wiki/images/rl_test_small/reward_avarage.png" width="250">
+  -  <img src="wiki/images/rl_test_small/reward_average.png" width="250">
   -  <img src="wiki/images/rl_test_small/avg_reply_len.png" width="250">
   -  <img src="wiki/images/rl_test_small/validation_loss.png" width="250">
 - Log 4: results of runs (TensorBoard graphs, any other significant observations), separated by type of run (e.g. by environment the agent is being trained in)
