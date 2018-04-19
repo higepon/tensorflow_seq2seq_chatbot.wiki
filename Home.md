@@ -15,6 +15,7 @@
 
 
 ### ideas & concerns
+- msec / data is still wrong. we should fix.
 - log policy entropy
 - limit iteration to see if the learning works.
 
