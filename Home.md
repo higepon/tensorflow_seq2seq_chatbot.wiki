@@ -17,8 +17,21 @@
     - reward and reply_len don't change
       - for each input, model is returning exact same reward.
   - Things to do
-    - Check if we can reproduce.
-    - And think.
+    - Check if we can reproduce -> Yes we could.
+  - Observations
+    - reward doesn't change.
+      - what does it mean?
+      - replies from seq2seq are same length? let's confirm -> YES
+```
+replies[[ 6  7  5 20  1 27 28 29  4  1]
+ [23 24 25  4 26 27 28 29  4  1]
+ [30 31  9 32 33  5  4  1  1  1]
+ [ 6  7  5 20  1 27 28 29  4  1]
+ [23 24 25  4 26 27 28 29  4  1]
+ [30 31  9 32 33  5  4  1  1  1]]
+length = [5, 10, 8, 5, 10, 8]
+reward= 0.19166666666666668
+```
 - Log 3: record of currently ongoing runs along with a short reminder of what question each run is supposed to answer
 - Log 4: results of runs (TensorBoard graphs, any other significant observations), separated by type of run (e.g. by environment the agent is being trained in)
 
