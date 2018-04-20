@@ -36,6 +36,10 @@ reward= 0.19166666666666668
    - My hypothesis is the seq2seq model is already converged and it's too late to move it from local optimum.
      - How to confirm. Stop the seq2seq traing at 120 steps then compare with previous result.
        - previous result: avg len 19.0, validation loss 0.0037353924, reward= 0.19166666666666668
+       - result: avg len 18.5, validation loss 0.016834794 reward= 0.19166666666666668
+<img src="wiki/images/rl_test_small2/a.png" width="250">   
+<img src="wiki/images/rl_test_small2/b.png" width="250">   
+<img src="wiki/images/rl_test_small2/c.png" width="250">   
 - Log 3: record of currently ongoing runs along with a short reminder of what question each run is supposed to answer
 
 - Log 4: results of runs (TensorBoard graphs, any other significant observations), separated by type of run (e.g. by environment the agent is being trained in)
