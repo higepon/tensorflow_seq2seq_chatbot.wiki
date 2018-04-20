@@ -10,7 +10,34 @@
   - Run and observe graph
   - <img src="wiki/images/rl_test_small/validation_loss.png" width="250">
   - The loss begin with 20, oops forgot to copy the learned model.
+  - Here are the results from small data RL initialized from normal seq2seq.
+    - <img src="wiki/images/rl_test_small2/validation_loss.png" width="250"><img src="wiki/images/rl_test_small2/avg_reply_len.png" width="250"><img src="wiki/images/rl_test_small2/reward_average.png" width="250">
+  - Observations
+    - valid_loss seems okay, it started from almost zero and goes down.
+    - reward and reply_len don't change
+      - for each input, model is returning exact same reward.
+  - Things to do
+    - Check if we can reproduce -> Yes we could.
+  - Observations
+    - reward doesn't change.
+      - what does it mean?
+      - replies from seq2seq are same length? let's confirm -> YES
+```
+replies[[ 6  7  5 20  1 27 28 29  4  1]
+ [23 24 25  4 26 27 28 29  4  1]
+ [30 31  9 32 33  5  4  1  1  1]
+ [ 6  7  5 20  1 27 28 29  4  1]
+ [23 24 25  4 26 27 28 29  4  1]
+ [30 31  9 32 33  5  4  1  1  1]]
+length = [5, 10, 8, 5, 10, 8]
+reward= 0.19166666666666668
+```
+  
+   - My hypothesis is the seq2seq model is already converged and it's too late to move it from local optimum.
+     - How to confirm. Stop the seq2seq traing at 120 steps then compare with previous result.
+       - previous result: avg len 19.0, validation loss 0.0037353924, reward= 0.19166666666666668
 - Log 3: record of currently ongoing runs along with a short reminder of what question each run is supposed to answer
+
 - Log 4: results of runs (TensorBoard graphs, any other significant observations), separated by type of run (e.g. by environment the agent is being trained in)
 
 
