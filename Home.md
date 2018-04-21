@@ -17,7 +17,9 @@
    - Understand what entropy is in this context.
      - entropy in action space. Action space = reply space. If the model can have a more diverse reply, entropy is higher.
      - Start thinking of the very basic example, Pong game. Action space is to move either left or right.
-       - if p(left) = 0.4 and p(right) = 0.6 then entropy = -0.4log0.4 -0.6log0.6
+       - if p(left) = 0.4 and p(right) = 0.6 then entropy
+         - > -0.4 * log2(0.4) - 0.6 * log2(0.6) = 0.9709505944546686
+         - > -0.1 * log2(0.1) - 0.9 * log2(0.9) = 0.4689955935892812
       
    - Find a way to calculate it. 
 - Log 3: a record of currently ongoing runs along with a short reminder of what question each run is supposed to answer
