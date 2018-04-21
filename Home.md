@@ -9,6 +9,8 @@
     - > I’ve found policy entropy in particular to be a good indicator of whether training is going anywhere - much more sensitive than per-episode rewards.
     - > Examples of unhealthy and healthy policy entropy graphs. Failure mode 1 (left): convergence to constant entropy (random choice among a subset of actions). Failure mode 2 (centre): convergence to zero entropy (choosing the same action every time). Right: policy entropy from a successful Pong training run.
   - Read [williamFalcon/DeepRLHacks: Hacks for training RL systems from John Schulman's lecture at Deep RL Bootcamp (Aug 2017)](https://github.com/williamFalcon/DeepRLHacks)
+    - > Entropy in ACTION space Care more about entropy in state space, but don't have good methods for calculating that. If going down too fast, then policy becoming deterministic and will not explore. If NOT going down, then policy won't be good because it is really random. Can fix by: KL penalty Keep entropy from decreasing too quickly.Add entropy bonus.
+    - > How to measure entropy. For most policies can compute entropy analytically. If continuous, it's usually a Gaussian, so can compute differential entropy.
 - Log 3: record of currently ongoing runs along with a short reminder of what question each run is supposed to answer
 - Log 4: results of runs (TensorBoard graphs, any other significant observations), separated by type of run (e.g. by environment the agent is being trained in)
 
