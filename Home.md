@@ -6,6 +6,8 @@
   - Actionable steps for log and implement policy entropy
 - Log 2: thinking out loud - e.g. hypotheses about the current problem, what to work on next
   - Read [Lessons Learned Reproducing a Deep Reinforcement Learning Paper](http://amid.fish/reproducing-deep-rl)
+    - > I’ve found policy entropy in particular to be a good indicator of whether training is going anywhere - much more sensitive than per-episode rewards.
+    - > Examples of unhealthy and healthy policy entropy graphs. Failure mode 1 (left): convergence to constant entropy (random choice among a subset of actions). Failure mode 2 (centre): convergence to zero entropy (choosing the same action every time). Right: policy entropy from a successful Pong training run.
   - Read [williamFalcon/DeepRLHacks: Hacks for training RL systems from John Schulman's lecture at Deep RL Bootcamp (Aug 2017)](https://github.com/williamFalcon/DeepRLHacks)
 - Log 3: record of currently ongoing runs along with a short reminder of what question each run is supposed to answer
 - Log 4: results of runs (TensorBoard graphs, any other significant observations), separated by type of run (e.g. by environment the agent is being trained in)
