@@ -1,6 +1,12 @@
 ## Seq2Seq RL Chatbot implementation notes
 
-
+### See if RL works with medium model 2018/04/21
+- Log 1: what specific output am I working on right now?
+  - Training result graphs with medium sized model and dataset.
+  - The model should not become deterministic.
+- Log 2: thinking out loud - e.g. hypotheses about the current problem, what to work on next
+- Log 3: a record of currently ongoing runs along with a short reminder of what question each run is supposed to answer
+- Log 4: results of runs (TensorBoard graphs, any other significant observations), separated by type of run (e.g. by the environment the agent is being trained in)
 
 ### ideas & concerns
 - msec/data is still wrong. we should fix.
