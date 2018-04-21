@@ -20,7 +20,7 @@
        - if p(left) = 0.4 and p(right) = 0.6 then entropy
          - > -0.4 * log2(0.4) - 0.6 * log2(0.6) = 0.9709505944546686
          - > -0.1 * log2(0.1) - 0.9 * log2(0.9) = 0.4689955935892812
-      
+     - Asking in Quora: http://qr.ae/TU13dz 
    - Find a way to calculate it. 
 - Log 3: a record of currently ongoing runs along with a short reminder of what question each run is supposed to answer
 - Log 4: results of runs (TensorBoard graphs, any other significant observations), separated by type of run (e.g. by the environment the agent is being trained in)
