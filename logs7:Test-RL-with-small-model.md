@@ -4,7 +4,7 @@
   - If avg_len goes up and it's reproducible, it's working
 - Log 2: thinking out loud - e.g. hypotheses about the current problem, what to work on next
   - Run and observe graph
-  - <img src="wiki/images/rl_test_small/validation_loss.png" width="250">
+  - <img src="https://github.com/higepon/tensorflow_seq2seq_chatbot/wiki/images/rl_test_small/validation_loss.png" width="250">
   - The loss begin with 20, oops forgot to copy the learned model.
   - Here are the results from small data RL initialized from normal seq2seq.
     - <img src="wiki/images/rl_test_small2/validation_loss.png" width="250"><img src="wiki/images/rl_test_small2/avg_reply_len.png" width="250"><img src="wiki/images/rl_test_small2/reward_average.png" width="250">
