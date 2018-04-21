@@ -1,11 +1,9 @@
 ## Seq2Seq RL Chatbot implementation notes
 
-
-
 #### Test RL with small model 2018/04/19
 - Log 1: what specific output am I working on right now?
   - I try to verify the RL framework is working.
-  - If avg_len goes up and it's reproducable, it's working
+  - If avg_len goes up and it's reproducible, it's working
 - Log 2: thinking out loud - e.g. hypotheses about the current problem, what to work on next
   - Run and observe graph
   - <img src="wiki/images/rl_test_small/validation_loss.png" width="250">
@@ -19,7 +17,7 @@
   - Things to do
     - Check if we can reproduce -> Yes we could.
   - Observations
-    - reward doesn't change.
+    - the reward doesn't change.
       - what does it mean?
       - replies from seq2seq are same length? let's confirm -> YES
 ```
@@ -34,12 +32,12 @@ reward= 0.19166666666666668
 ```
   
    - My hypothesis is the seq2seq model is already converged and it's too late to move it from local optimum.
-     - How to confirm. Stop the seq2seq traing at 120 steps then compare with previous result.
+     - How to confirm. Stop the seq2seq traing at 120 steps then compare with the previous result.
        - previous result: avg len 19.0, validation loss 0.0037353924, reward= 0.19166666666666668
        - result: avg len 18.5, validation loss 0.016834794 reward= 0.19166666666666668
-<img src="wiki/images/rl_test_small2/a.png" width="250">   
-<img src="wiki/images/rl_test_small2/b.png" width="250">   
-<img src="wiki/images/rl_test_small2/c.png" width="250">   
+<img src="wiki/images/rl_test_small3/a.png" width="250">   
+<img src="wiki/images/rl_test_small3/b.png" width="250">   
+<img src="wiki/images/rl_test_small3/c.png" width="250">   
 - Log 3: record of currently ongoing runs along with a short reminder of what question each run is supposed to answer
 
 - Log 4: results of runs (TensorBoard graphs, any other significant observations), separated by type of run (e.g. by environment the agent is being trained in)
