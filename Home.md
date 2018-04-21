@@ -6,7 +6,7 @@
   - Actionable steps for log and implement policy entropy
 - Log 2: thinking out loud - e.g. hypotheses about the current problem, what to work on next
   - Read [Lessons Learned Reproducing a Deep Reinforcement Learning Paper](http://amid.fish/reproducing-deep-rl)
-  - Read the blog
+  - Read [williamFalcon/DeepRLHacks: Hacks for training RL systems from John Schulman's lecture at Deep RL Bootcamp (Aug 2017)](https://github.com/williamFalcon/DeepRLHacks)
 - Log 3: record of currently ongoing runs along with a short reminder of what question each run is supposed to answer
 - Log 4: results of runs (TensorBoard graphs, any other significant observations), separated by type of run (e.g. by environment the agent is being trained in)
 
