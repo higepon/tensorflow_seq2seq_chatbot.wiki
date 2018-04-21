@@ -5,6 +5,11 @@
   - Training result graphs with medium sized model and dataset.
   - The model should not become deterministic.
 - Log 2: thinking out loud - e.g. hypotheses about the current problem, what to work on next
+  - Refactoring
+    - Make RL function work with other models.
+    - Refactor cleanup method.
+    - Rename RL function
+    - Make test_tweets_small work with other datasets.
 - Log 3: a record of currently ongoing runs along with a short reminder of what question each run is supposed to answer
 - Log 4: results of runs (TensorBoard graphs, any other significant observations), separated by type of run (e.g. by the environment the agent is being trained in)
 
