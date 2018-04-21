@@ -40,7 +40,7 @@ reward= 0.19166666666666668
          -<img src="wiki/images/rl_test_small3/c.png" width="250">   
      - The results tell almost nothing.
        - We don't surely know if RL worked because it eventually converges to loss=0. (Model is too big).
-
+   - Conclusion: Just testing small model and data didn't work. We should explore the entropy method described in the blog.
 - Log 3: record of currently ongoing runs along with a short reminder of what question each run is supposed to answer
 
 - Log 4: results of runs (TensorBoard graphs, any other significant observations), separated by type of run (e.g. by the environment the agent is being trained in)
