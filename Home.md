@@ -23,6 +23,7 @@
      - Asking in Quora: http://qr.ae/TU13dz 
      - One answer by Sam: https://twitter.com/samuelmaskell/status/987594631943684097
    - Find a way to calculate it. 
+   - One more thoughts, appearntly graphs [[logs7:Test RL with small model]] indicates entropy is going down quickly, where model is deterministic.
 - Log 3: a record of currently ongoing runs along with a short reminder of what question each run is supposed to answer
 - Log 4: results of runs (TensorBoard graphs, any other significant observations), separated by type of run (e.g. by the environment the agent is being trained in)
 
