@@ -1,7 +1,14 @@
 ## Seq2Seq RL Chatbot implementation notes
 
-
-
+### Understand policy entropy
+- Log 1: what specific output am I working on right now?
+  - Understand policy entropy
+  - Actionable steps for log and implement policy entropy
+- Log 2: thinking out loud - e.g. hypotheses about the current problem, what to work on next
+  - Read the book
+  - Read the blog
+- Log 3: record of currently ongoing runs along with a short reminder of what question each run is supposed to answer
+- Log 4: results of runs (TensorBoard graphs, any other significant observations), separated by type of run (e.g. by environment the agent is being trained in)
 
 ### ideas & concerns
 - msec / data is still wrong. we should fix.
