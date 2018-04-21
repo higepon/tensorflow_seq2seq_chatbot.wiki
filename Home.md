@@ -1,6 +1,6 @@
 ## Seq2Seq RL Chatbot implementation notes
 
-### Understand policy entropy
+### Understand policy entropy 2018/04/21
 - Log 1: what specific output am I working on right now?
   - Understand policy entropy
   - Actionable steps for log and implement policy entropy
