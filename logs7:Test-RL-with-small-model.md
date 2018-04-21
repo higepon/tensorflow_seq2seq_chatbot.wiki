@@ -7,7 +7,7 @@
   - <img src="https://github.com/higepon/tensorflow_seq2seq_chatbot/wiki/images/rl_test_small/validation_loss.png" width="250">
   - The loss begin with 20, oops forgot to copy the learned model.
   - Here are the results from small data RL initialized from normal seq2seq.
-    - <img src="wiki/images/rl_test_small2/validation_loss.png" width="250"><img src="wiki/images/rl_test_small2/avg_reply_len.png" width="250"><img src="wiki/images/rl_test_small2/reward_average.png" width="250">
+    - <img src="https://github.com/higepon/tensorflow_seq2seq_chatbot/wiki/images/rl_test_small2/validation_loss.png" width="250"><img src="https://github.com/higepon/tensorflow_seq2seq_chatbot/wiki/images/rl_test_small2/avg_reply_len.png" width="250"><img src="wiki/images/rl_test_small2/reward_average.png" width="250">
   - Observations
     - valid_loss seems okay, it started from almost zero and goes down.
     - reward and reply_len don't change
@@ -33,9 +33,9 @@ reward= 0.19166666666666668
      - How to confirm. Stop the seq2seq traing at 120 steps then compare with the previous result.
        - previous result: avg len 19.0, validation loss 0.0037353924, reward= 0.19166666666666668
        - result: avg len 18.5, validation loss 0.016834794 reward= 0.19166666666666668
-         - <img src="wiki/images/rl_test_small3/a.png" width="250">   
-         - <img src="wiki/images/rl_test_small3/b.png" width="250">   
-         -<img src="wiki/images/rl_test_small3/c.png" width="250">   
+         - <img src="https://github.com/higepon/tensorflow_seq2seq_chatbot/wiki/images/rl_test_small3/a.png" width="250">   
+         - <img src="https://github.com/higepon/tensorflow_seq2seq_chatbot/wiki/images/rl_test_small3/b.png" width="250">   
+         -<img src="https://github.com/higepon/tensorflow_seq2seq_chatbot/wiki/images/rl_test_small3/c.png" width="250">   
      - The results tell almost nothing.
        - We don't surely know if RL worked because it eventually converges to loss=0. (Model is too big).
    - Conclusion: Just testing small model and data didn't work. We should explore the entropy method described in the blog.
