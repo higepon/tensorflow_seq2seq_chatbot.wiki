@@ -1,6 +1,6 @@
 ## Seq2Seq RL Chatbot implementation notes
 
-### Understand policy entropy 2018/04/21
+### Understand policy entropy TO REVISIT 2018/04/21
 - Log 1: what specific output am I working on right now?
   - Understand policy entropy
   - Actionable steps for log and implement policy entropy
@@ -23,7 +23,8 @@
      - Asking in Quora: http://qr.ae/TU13dz 
      - One answer by Sam: https://twitter.com/samuelmaskell/status/987594631943684097
    - Find a way to calculate it. 
-   - One more thoughts, appearntly graphs [[logs7:Test RL with small model]] indicates entropy is going down quickly, where model is deterministic.
+ - One more thoughts, appearntly graphs [[logs7:Test RL with small model]] indicates entropy is going down quickly, where model is deterministic.
+ - Maybe good to do with medium size model.
 - Log 3: a record of currently ongoing runs along with a short reminder of what question each run is supposed to answer
 - Log 4: results of runs (TensorBoard graphs, any other significant observations), separated by type of run (e.g. by the environment the agent is being trained in)
 
