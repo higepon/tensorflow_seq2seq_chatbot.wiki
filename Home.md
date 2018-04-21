@@ -16,7 +16,9 @@
      - [Shannon Entropy and Information Gain - YouTube](https://www.youtube.com/watch?v=9r7FIXEAGvs)
    - Understand what entropy is in this context.
      - entropy in action space. Action space = reply space. If the model can have a more diverse reply, entropy is higher.
-     - 
+     - Start thinking of the very basic example, Pong game. Action space is to move either left or right.
+       - if p(left) = 0.4 and p(right) = 0.6 then entropy = -0.4log0.4 -0.6log0.6
+      
    - Find a way to calculate it. 
 - Log 3: a record of currently ongoing runs along with a short reminder of what question each run is supposed to answer
 - Log 4: results of runs (TensorBoard graphs, any other significant observations), separated by type of run (e.g. by the environment the agent is being trained in)
