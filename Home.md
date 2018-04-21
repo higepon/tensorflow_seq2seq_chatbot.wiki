@@ -15,20 +15,21 @@
    - Understand what entropy is in general.
      - [Shannon Entropy and Information Gain - YouTube](https://www.youtube.com/watch?v=9r7FIXEAGvs)
    - Understand what entropy is in this context.
+     - entropy in action space. Action space = reply space.
    - Find a way to calculate it. 
-- Log 3: record of currently ongoing runs along with a short reminder of what question each run is supposed to answer
-- Log 4: results of runs (TensorBoard graphs, any other significant observations), separated by type of run (e.g. by environment the agent is being trained in)
+- Log 3: a record of currently ongoing runs along with a short reminder of what question each run is supposed to answer
+- Log 4: results of runs (TensorBoard graphs, any other significant observations), separated by type of run (e.g. by the environment the agent is being trained in)
 
 ### ideas & concerns
-- msec / data is still wrong. we should fix.
+- msec/data is still wrong. we should fix.
 - log policy entropy
 - limit iteration to see if the learning works.
 
 ### log template
 - Log 1: what specific output am I working on right now?
 - Log 2: thinking out loud - e.g. hypotheses about the current problem, what to work on next
-- Log 3: record of currently ongoing runs along with a short reminder of what question each run is supposed to answer
-- Log 4: results of runs (TensorBoard graphs, any other significant observations), separated by type of run (e.g. by environment the agent is being trained in)
+- Log 3: a record of currently ongoing runs along with a short reminder of what question each run is supposed to answer
+- Log 4: results of runs (TensorBoard graphs, any other significant observations), separated by type of run (e.g. by the environment the agent is being trained in)
 
 
 ## History
