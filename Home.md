@@ -11,6 +11,8 @@
     - Rename RL function
     - Make test_tweets_small work with other datasets.
 - Log 3: a record of currently ongoing runs along with a short reminder of what question each run is supposed to answer
+  - tested with the following parameter, the model was probably too large. It was slow to converge.
+    > [('batch_size', 64), ('beam_width', 0), ('debug_verbose', False), ('decoder_length', 30), ('embedding_size', 1024), ('encoder_length', 30), ('eos_id', 1), ('eos_token', '[EOS]'), ('learning_rate', 0.1), ('learning_rate_decay', 0.99), ('machine', 'master'), ('max_gradient_norm', 5.0), ('model_folder_in_drive', '1pHnOuT_7JjD1TS8VQ4KN9oUiblBIABXJ'), ('model_path', 'model/tweet_large_rl'), ('num_layers', 3), ('num_train_steps', 3000), ('num_units', 1024), ('pad_id', 2), ('pad_token', '[PAD]'), ('sos_id', 0), ('sos_token', '[SOS]'), ('unk_id', 3), ('unk_token', '[UNK]'), ('use_attention', True), ('vocab_size', 100000)]
 - Log 4: results of runs (TensorBoard graphs, any other significant observations), separated by type of run (e.g. by the environment the agent is being trained in)
 
 ### ideas & concerns
