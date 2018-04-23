@@ -1,60 +1,30 @@
 ## Seq2Seq RL Chatbot implementation notes
 
-
-
-#### Test RL with small model 2018/04/19
+### See if RL works with medium model 2018/04/21
 - Log 1: what specific output am I working on right now?
-  - I try to verify the RL framework is working.
-  - If avg_len goes up and it's reproducable, it's working
+  - Training result graphs with medium sized model and dataset.
+  - The model should not become deterministic.
 - Log 2: thinking out loud - e.g. hypotheses about the current problem, what to work on next
-  - Run and observe graph
-  - <img src="wiki/images/rl_test_small/validation_loss.png" width="250">
-  - The loss begin with 20, oops forgot to copy the learned model.
-  - Here are the results from small data RL initialized from normal seq2seq.
-    - <img src="wiki/images/rl_test_small2/validation_loss.png" width="250"><img src="wiki/images/rl_test_small2/avg_reply_len.png" width="250"><img src="wiki/images/rl_test_small2/reward_average.png" width="250">
-  - Observations
-    - valid_loss seems okay, it started from almost zero and goes down.
-    - reward and reply_len don't change
-      - for each input, model is returning exact same reward.
-  - Things to do
-    - Check if we can reproduce -> Yes we could.
-  - Observations
-    - reward doesn't change.
-      - what does it mean?
-      - replies from seq2seq are same length? let's confirm -> YES
-```
-replies[[ 6  7  5 20  1 27 28 29  4  1]
- [23 24 25  4 26 27 28 29  4  1]
- [30 31  9 32 33  5  4  1  1  1]
- [ 6  7  5 20  1 27 28 29  4  1]
- [23 24 25  4 26 27 28 29  4  1]
- [30 31  9 32 33  5  4  1  1  1]]
-length = [5, 10, 8, 5, 10, 8]
-reward= 0.19166666666666668
-```
-  
-   - My hypothesis is the seq2seq model is already converged and it's too late to move it from local optimum.
-     - How to confirm. Stop the seq2seq traing at 120 steps then compare with previous result.
-       - previous result: avg len 19.0, validation loss 0.0037353924, reward= 0.19166666666666668
-       - result: avg len 18.5, validation loss 0.016834794 reward= 0.19166666666666668
-<img src="wiki/images/rl_test_small2/a.png" width="250">   
-<img src="wiki/images/rl_test_small2/b.png" width="250">   
-<img src="wiki/images/rl_test_small2/c.png" width="250">   
-- Log 3: record of currently ongoing runs along with a short reminder of what question each run is supposed to answer
-
-- Log 4: results of runs (TensorBoard graphs, any other significant observations), separated by type of run (e.g. by environment the agent is being trained in)
-
+  - Refactoring
+    - Make RL function work with other models.
+    - Refactor cleanup method.
+    - Rename RL function
+    - Make test_tweets_small work with other datasets.
+- Log 3: a record of currently ongoing runs along with a short reminder of what question each run is supposed to answer
+  - tested with the following parameter, the model was probably too large. It was slow to converge.
+    > [('batch_size', 64), ('beam_width', 0), ('debug_verbose', False), ('decoder_length', 30), ('embedding_size', 1024), ('encoder_length', 30), ('eos_id', 1), ('eos_token', '[EOS]'), ('learning_rate', 0.1), ('learning_rate_decay', 0.99), ('machine', 'master'), ('max_gradient_norm', 5.0), ('model_folder_in_drive', '1pHnOuT_7JjD1TS8VQ4KN9oUiblBIABXJ'), ('model_path', 'model/tweet_large_rl'), ('num_layers', 3), ('num_train_steps', 3000), ('num_units', 1024), ('pad_id', 2), ('pad_token', '[PAD]'), ('sos_id', 0), ('sos_token', '[SOS]'), ('unk_id', 3), ('unk_token', '[UNK]'), ('use_attention', True), ('vocab_size', 100000)]
+- Log 4: results of runs (TensorBoard graphs, any other significant observations), separated by type of run (e.g. by the environment the agent is being trained in)
 
 ### ideas & concerns
-- msec / data is still wrong. we should fix.
+- msec/data is still wrong. we should fix.
 - log policy entropy
 - limit iteration to see if the learning works.
 
 ### log template
 - Log 1: what specific output am I working on right now?
 - Log 2: thinking out loud - e.g. hypotheses about the current problem, what to work on next
-- Log 3: record of currently ongoing runs along with a short reminder of what question each run is supposed to answer
-- Log 4: results of runs (TensorBoard graphs, any other significant observations), separated by type of run (e.g. by environment the agent is being trained in)
+- Log 3: a record of currently ongoing runs along with a short reminder of what question each run is supposed to answer
+- Log 4: results of runs (TensorBoard graphs, any other significant observations), separated by type of run (e.g. by the environment the agent is being trained in)
 
 
 ## History
@@ -65,3 +35,5 @@ reward= 0.19166666666666668
 - [[logs4:See if RL framework is working]]
 - [[logs5:Consolidate logs]]
 - [[logs6:Make RL model work with small model]]
+- [[logs7:Test RL with small model]]
+- [[logs8:Understand policy entropy TO REVISIT]]
