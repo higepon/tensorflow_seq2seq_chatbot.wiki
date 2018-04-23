@@ -1,4 +1,6 @@
 ## Seq2Seq RL Chatbot implementation notes
+### Links
+- [[Algorithm for Reinforcement Learning]]
 
 ### See if RL works with medium model 2018/04/21
 - Log 1: what specific output am I working on right now?
