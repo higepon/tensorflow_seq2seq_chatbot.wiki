@@ -30,6 +30,7 @@
   - msec/data graphs increase on every iteration, there's a chance it's a bug. So we have to investigate.
 - Log 2: thinking out loud - e.g. hypotheses about the current problem, what to work on next
   - Run small loop of RL and check.
+  - log more what's increasing
 - Log 3: a record of currently ongoing runs along with a short reminder of what question each run is supposed to answer
 - Log 4: results of runs (TensorBoard graphs, any other significant observations), separated by type of run (e.g. by the environment the agent is being trained in)
 
