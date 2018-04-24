@@ -23,6 +23,9 @@
     - still looks good
     - <img src="https://github.com/higepon/tensorflow_seq2seq_chatbot/wiki/images/rl_test_small4/a.png" width="250">
   - __HERE__ Running more iterations and compare it with normal case
+    - RL case
+      - > [('batch_size', 64), ('beam_width', 0), ('debug_verbose', False), ('decoder_length', 30), ('embedding_size', 256), ('encoder_length', 30), ('eos_id', 1), ('eos_token', '[EOS]'), ('learning_rate', 0.1), ('learning_rate_decay', 0.99), ('machine', 'master'), ('max_gradient_norm', 5.0), ('model_folder_in_drive', '1pHnOuT_7JjD1TS8VQ4KN9oUiblBIABXJ'), ('model_path', 'model/tweet_large_rl'), ('num_layers', 2), ('num_train_steps', 6240), ('num_units', 512), ('pad_id', 2), ('pad_token', '[PAD]'), ('sos_id', 0), ('sos_token', '[SOS]'), ('unk_id', 3), ('unk_token', '[UNK]'), ('use_attention', True), ('vocab_size', 5000)]
+      - <img src="https://github.com/higepon/tensorflow_seq2seq_chatbot/wiki/images/rl_test_medium2/a.png" width="250"><img src="https://github.com/higepon/tensorflow_seq2seq_chatbot/wiki/images/rl_test_medium2/b.png" width="250"><img src="https://github.com/higepon/tensorflow_seq2seq_chatbot/wiki/images/rl_test_medium2/c.png" width="250">
   - __TODO__ compare above with normal training.
 
 ### Fix msec/data issue 2018/04/24
