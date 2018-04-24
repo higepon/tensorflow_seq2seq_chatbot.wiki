@@ -22,6 +22,9 @@
   - with more iterations on RL
     - still looks good
     - <img src="https://github.com/higepon/tensorflow_seq2seq_chatbot/wiki/images/rl_test_small4/a.png" width="250">
+  - __HERE__ Running more iterations and compare it with normal case
+  - __TODO__ compare above with normal training.
+
 
 ### ideas & concerns
 - msec/data is still wrong. we should fix.
