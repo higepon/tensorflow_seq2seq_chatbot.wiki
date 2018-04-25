@@ -40,6 +40,8 @@
 - Log 3: a record of currently ongoing runs along with a short reminder of what question each run is supposed to answer
 - Log 4: results of runs (TensorBoard graphs, any other significant observations), separated by type of run (e.g. by the environment the agent is being trained in)
 
+#### Fix iterator.get_next issue
+
 ### ideas & concerns
 - msec/data is still wrong. we should fix.
 - log policy entropy
