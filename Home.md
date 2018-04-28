@@ -37,7 +37,10 @@
       - <img src="https://github.com/higepon/tensorflow_seq2seq_chatbot/wiki/images/rl_test_medium4/a.png" width="250"><img src="https://github.com/higepon/tensorflow_seq2seq_chatbot/wiki/images/rl_test_medium4/b.png" width="250"><img src="https://github.com/higepon/tensorflow_seq2seq_chatbot/wiki/images/rl_test_medium4/c.png" width="250">
     - I think we lost some parameters, so adding it.
     - Experimen link [Before test. · higepon/tensorflow_seq2seq_chatbot@72c56b4](https://github.com/higepon/tensorflow_seq2seq_chatbot/commit/72c56b49c237db052d2dbc7918ccc570c278f748)
-    - __should__ save the model and paramters.
+      - > ===== Train RL tweets_medium.txt ====
+src: [('batch_size', 64), ('beam_width', 0), ('debug_verbose', False), ('decoder_length', 30), ('embedding_size', 256), ('encoder_length', 30), ('eos_id', 1), ('eos_token', '[EOS]'), ('learning_rate', 0.5), ('learning_rate_decay', 0.99), ('machine', 'master'), ('max_gradient_norm', 5.0), ('model_folder_in_drive', '18lYBgKvX3AG1zhwJqP1tRYJU688U1N95'), ('model_path', 'model/tweet_large'), ('num_layers', 2), ('num_train_steps', 1560), ('num_units', 512), ('pad_id', 2), ('pad_token', '[PAD]'), ('sos_id', 0), ('sos_token', '[SOS]'), ('unk_id', 3), ('unk_token', '[UNK]'), ('use_attention', True), ('vocab_size', 5000)]
+dst: [('batch_size', 64), ('beam_width', 0), ('debug_verbose', False), ('decoder_length', 30), ('embedding_size', 256), ('encoder_length', 30), ('eos_id', 1), ('eos_token', '[EOS]'), ('learning_rate', 0.1), ('learning_rate_decay', 0.99), ('machine', 'master'), ('max_gradient_norm', 5.0), ('model_folder_in_drive', '1pHnOuT_7JjD1TS8VQ4KN9oUiblBIABXJ'), ('model_path', 'model/tweet_large_rl'), ('num_layers', 2), ('num_train_steps', 3120), ('num_units', 512), ('pad_id', 2), ('pad_token', '[PAD]'), ('sos_id', 0), ('sos_token', '[SOS]'), ('unk_id', 3), ('unk_token', '[UNK]'), ('use_attention', True), ('vocab_size', 5000)]
+
 
 
 
