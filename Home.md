@@ -41,6 +41,7 @@
 - plot reward should be good.
 - log policy entropy
 - limit iteration to see if the learning works.
+- save iterator state
 
 ### log template
 - Log 1: what specific output am I working on right now?
