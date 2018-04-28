@@ -36,6 +36,7 @@
       - > rl: dst_hparams: [('batch_size', 64), ('beam_width', 0), ('debug_verbose', False), ('decoder_length', 30), ('embedding_size', 256), ('encoder_length', 30), ('eos_id', 1), ('eos_token', '[EOS]'), ('learning_rate', 0.1), ('learning_rate_decay', 0.99), ('machine', 'slave'), ('max_gradient_norm', 5.0), ('model_folder_in_drive', '161ler0gTpsvFUPAvc4x1__jyClJ_8IyB'), ('model_path', 'model/tweet_large_rl'), ('num_layers', 2), ('num_train_steps', 6240), ('num_units', 512), ('pad_id', 2), ('pad_token', '[PAD]'), ('sos_id', 0), ('sos_token', '[SOS]'), ('unk_id', 3), ('unk_token', '[UNK]'), ('use_attention', True), ('vocab_size', 5000)]
       - <img src="https://github.com/higepon/tensorflow_seq2seq_chatbot/wiki/images/rl_test_medium4/a.png" width="250"><img src="https://github.com/higepon/tensorflow_seq2seq_chatbot/wiki/images/rl_test_medium4/b.png" width="250"><img src="https://github.com/higepon/tensorflow_seq2seq_chatbot/wiki/images/rl_test_medium4/c.png" width="250">
     - I think we lost some parameters, so adding it.
+    - Experimen link [Before test. · higepon/tensorflow_seq2seq_chatbot@72c56b4](https://github.com/higepon/tensorflow_seq2seq_chatbot/commit/72c56b49c237db052d2dbc7918ccc570c278f748)
     - __should__ save the model and paramters.
 
 
