@@ -11,8 +11,8 @@
 - Note that we increase num_steps for base seq2seq, so that we know it converged.
 
 #### 3: A record of currently ongoing runs along with a short reminder of what question each run is supposed to answer
-- run1:Trial 1
-  - Put answer here once it's done
+- run1: Trial 1
+  - Looks promising, but there are some future work. 1. seq2seq should be trained longer until it coverges. 2.RL also should be trained longer, sot that actual avg_len goes up.
 - run2: xxx
 - What to save. the hparams for comparison, and ipynb and related files.
 #### 4: Results of runs (TensorBoard graphs, any other significant observations), separated by type of run (e.g. by the environment the agent is being trained in)
@@ -26,7 +26,7 @@ dst
 | ------------- |:-------------:| -----:|
 | <img src="https://github.com/higepon/tensorflow_seq2seq_chatbot/wiki/images/rl_test_medium7/a.png" width="250">      | <img src="https://github.com/higepon/tensorflow_seq2seq_chatbot/wiki/images/rl_test_medium7/b.png" width="250"> | <img src="https://github.com/higepon/tensorflow_seq2seq_chatbot/wiki/images/rl_test_medium7/c.png" width="250"> |
 
-| sRL        |           |     |
+| RL        |           |     |
 | ------------- |:-------------:| -----:|
 | <img src="https://github.com/higepon/tensorflow_seq2seq_chatbot/wiki/images/rl_test_medium7/x.png" width="250">      | <img src="https://github.com/higepon/tensorflow_seq2seq_chatbot/wiki/images/rl_test_medium7/y.png" width="250"> | <img src="https://github.com/higepon/tensorflow_seq2seq_chatbot/wiki/images/rl_test_medium7/z.png" width="250"> |
 
