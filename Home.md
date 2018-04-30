@@ -2,19 +2,46 @@
 ### Links
 - [[Algorithm for Reinforcement Learning]]
 
-### Only show essential hparams
-- Log 1: what specific output am I working on right now?
-  - Currently we print all hparams, which includes eos_id which is not necessary.
-  - We should remove them.
-- Log 2: thinking out loud - e.g. hypotheses about the current problem, what to work on next
-  - Make a white list of items
-- Log 3: a record of currently ongoing runs along with a short reminder of what question each run is supposed to answer
-  - What to save. the hparams for comparison, and ipynb and related files.
-- Log 4: results of runs (TensorBoard graphs, any other significant observations), separated by type of run (e.g. by the environment the agent is being trained in)
+## See if RL works with medium model2
+### 1: What specific output am I working on right now?
+- Run RL multiple times and see if it's stable.
+### 2: Thinking out loud - e.g. hypotheses about the current problem, what to work on next, how can I verify
+- We saw great results in the past. We may need some luck to get it.
+- Let's run 10 and see if we'd see it again.
+- Note that we increase num_steps for base seq2seq, so that we know it converged.
+
+### 3: A record of currently ongoing runs along with a short reminder of what question each run is supposed to answer
+- run1:Trial 1
+  - Put answer here once it's done
+- run2: xxx
+- What to save. the hparams for comparison, and ipynb and related files.
+### 4: Results of runs (TensorBoard graphs, any other significant observations), separated by type of run (e.g. by the environment the agent is being trained in)
+#### run1
+- >hparams
+- mega.nz directory
+- graphs as table
 
 
 
-### See if RL works with medium model2
+
+
+## Log Template
+### 1: What specific output am I working on right now?
+- 
+### 2: Thinking out loud - e.g. hypotheses about the current problem, what to work on next, how can I verify
+
+### 3: A record of currently ongoing runs along with a short reminder of what question each run is supposed to answer
+- run1: xxx
+  - Put answer here once it's done
+- run2: xxx
+
+- What to save. the hparams for comparison, and ipynb and related files.
+### 4: Results of runs (TensorBoard graphs, any other significant observations), separated by type of run (e.g. by the environment the agent is being trained in)
+#### run1
+- >hparams
+- mega.nz directory
+- graphs
+
 
 
 ### ideas & concerns
@@ -22,12 +49,6 @@
 - limit iteration to see if the learning works.
 - save iterator state
 
-### log template
-- Log 1: what specific output am I working on right now?
-- Log 2: thinking out loud - e.g. hypotheses about the current problem, what to work on next
-- Log 3: a record of currently ongoing runs along with a short reminder of what question each run is supposed to answer
-  - What to save. the hparams for comparison, and ipynb and related files.
-- Log 4: results of runs (TensorBoard graphs, any other significant observations), separated by type of run (e.g. by the environment the agent is being trained in)
 
 
 ## History
