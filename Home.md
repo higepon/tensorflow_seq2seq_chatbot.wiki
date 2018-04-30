@@ -13,7 +13,8 @@
 #### 3: A record of currently ongoing runs along with a short reminder of what question each run is supposed to answer
 - run1: Trial 1
   - Looks promising, but there are some future work. 1. seq2seq should be trained longer until it coverges. 2.RL also should be trained longer, sot that actual avg_len goes up.
-- run2: xxx
+- run2: Trial 2
+  - Pretty similar to Trial 1, looks also promising.
 - What to save. the hparams for comparison, and ipynb and related files.
 #### 4: Results of runs (TensorBoard graphs, any other significant observations), separated by type of run (e.g. by the environment the agent is being trained in)
 ##### run1
