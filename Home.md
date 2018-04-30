@@ -60,6 +60,7 @@ dst: [('batch_size', 64), ('beam_width', 0), ('debug_verbose', False), ('decoder
 - Log 1: what specific output am I working on right now?
 - Log 2: thinking out loud - e.g. hypotheses about the current problem, what to work on next
 - Log 3: a record of currently ongoing runs along with a short reminder of what question each run is supposed to answer
+  - What to save. the hparams for comparison, and ipynb and related files.
 - Log 4: results of runs (TensorBoard graphs, any other significant observations), separated by type of run (e.g. by the environment the agent is being trained in)
 
 
