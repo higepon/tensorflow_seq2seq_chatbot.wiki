@@ -71,6 +71,7 @@ dst
 
 
 ### ideas & concerns
+- auto switch between master/sub
 - log policy entropy
 - limit iteration to see if the learning works.
 - save iterator state
