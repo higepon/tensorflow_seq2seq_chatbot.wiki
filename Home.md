@@ -15,6 +15,14 @@
   - Looks promising, but there are some future work. 1. seq2seq should be trained longer until it coverges. 2.RL also should be trained longer, sot that actual avg_len goes up.
 - run2: Trial 2
   - Pretty similar to Trial 1, looks also promising.
+- run3 and 4 : Trial 3 & 4
+  - avg_reply_len(s) are flat in the end, which means they caught in local optima.
+  - I wonder if we trained seq2seq too much and RL didn't have a way to move out from the local optima.
+- run 5 and 6: Trial 5 & 6
+  - objective: See what happen if we don't train seq2seq much.
+- run 7 and 8: Trial 7 & 8
+  - mimic run2, but traing RL longer to see if it goes up.
+
 - What to save. the hparams for comparison, and ipynb and related files.
 #### 4: Results of runs (TensorBoard graphs, any other significant observations), separated by type of run (e.g. by the environment the agent is being trained in)
 ##### run1
