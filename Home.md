@@ -2,21 +2,21 @@
 ### Links
 - [[Algorithm for Reinforcement Learning]]
 
-## See if RL works with medium model2
-### 1: What specific output am I working on right now?
+### See if RL works with medium model2
+#### 1: What specific output am I working on right now?
 - Run RL multiple times and see if it's stable.
-### 2: Thinking out loud - e.g. hypotheses about the current problem, what to work on next, how can I verify
+#### 2: Thinking out loud - e.g. hypotheses about the current problem, what to work on next, how can I verify
 - We saw great results in the past. We may need some luck to get it.
 - Let's run 10 and see if we'd see it again.
 - Note that we increase num_steps for base seq2seq, so that we know it converged.
 
-### 3: A record of currently ongoing runs along with a short reminder of what question each run is supposed to answer
+#### 3: A record of currently ongoing runs along with a short reminder of what question each run is supposed to answer
 - run1:Trial 1
   - Put answer here once it's done
 - run2: xxx
 - What to save. the hparams for comparison, and ipynb and related files.
-### 4: Results of runs (TensorBoard graphs, any other significant observations), separated by type of run (e.g. by the environment the agent is being trained in)
-#### run1
+#### 4: Results of runs (TensorBoard graphs, any other significant observations), separated by type of run (e.g. by the environment the agent is being trained in)
+##### run1
 - >hparams
 - mega.nz directory
 - graphs as table
