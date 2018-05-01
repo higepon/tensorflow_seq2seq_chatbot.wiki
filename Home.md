@@ -131,8 +131,13 @@ dst
 | ------------- |:-------------:| -----:|
 | <img src="https://github.com/higepon/tensorflow_seq2seq_chatbot/wiki/images/rl_test_medium13/x.png" width="250">      | <img src="https://github.com/higepon/tensorflow_seq2seq_chatbot/wiki/images/rl_test_medium13/y.png" width="250"> | <img src="https://github.com/higepon/tensorflow_seq2seq_chatbot/wiki/images/rl_test_medium13/z.png" width="250"> |
 
-#### run
-- > 
+#### run 8
+- > {'machine': 'client2', 'batch_size': 64, 'num_units': 512, 'num_layers': 2, 'vocab_size': 5000, 'embedding_size': 256, 'learning_rate': 0.5, 'learning_rate_decay': 0.99, 'use_attention': True, 'encoder_length': 30, 'decoder_length': 30, 'max_gradient_norm': 5.0, 'beam_width': 0, 'num_train_steps': 3120, 'model_path': 'model/tweet_large'}
+dst
+{'machine': 'client2', 'batch_size': 64, 'num_units': 512, 'num_layers': 2, 'vocab_size': 5000, 'embedding_size': 256, 'learning_rate': 0.1, 'learning_rate_decay': 0.99, 'use_attention': True, 'encoder_length': 30, 'decoder_length': 30, 'max_gradient_norm': 5.0, 'beam_width': 0, 'num_train_steps': 15600, 'model_path': 'model/tweet_large_rl'}
+- >今回もよろしくです。
+- >    [0]ほら(・ω・)ｽｯこの今日は💩なんだけど!! 
+- >    [1]ほら(・ω・)ｽｯこの今日は💩なんだけど(^_^;) 
 - 20180501rl_test_medium14
 
 | seq2seq        |           |     |
