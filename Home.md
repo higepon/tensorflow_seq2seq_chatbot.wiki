@@ -20,6 +20,7 @@
   - I wonder if we trained seq2seq too much and RL didn't have a way to move out from the local optima.
 - run 5 and 6: Trial 5 & 6
   - objective: See what happen if we don't train seq2seq much.
+  - didn't converge or issued any good responses.
 - run 7 and 8: Trial 7 & 8
   - mimic run2, but traing RL longer to see if it goes up.
 
