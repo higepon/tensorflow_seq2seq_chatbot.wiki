@@ -22,7 +22,11 @@
   - objective: See what happen if we don't train seq2seq much.
   - didn't converge or issued any good responses.
 - run 7 and 8: Trial 7 & 8
-  - mimic run2, but traing RL longer to see if it goes up.
+  - mimic run2, but training RL longer to see if it goes up.
+  - Similar to run 3 & 4, but slightly better.
+  - let's train less seq2seq and see how it goes.
+- run 9 and 10: Trial 9 & 10
+  - train less seq2seq
 
 - What to save. the hparams for comparison, and ipynb and related files.
 #### 4: Results of runs (TensorBoard graphs, any other significant observations), separated by type of run (e.g. by the environment the agent is being trained in)
