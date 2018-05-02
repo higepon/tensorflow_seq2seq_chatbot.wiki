@@ -27,6 +27,9 @@
   - let's train less seq2seq and see how it goes.
 - run 9 and 10: Trial 9 & 10
   - train less seq2seq
+  - didn't converge or reward didn't go up.
+  - I think RL training is slow and didn't have enough time.
+  - Let's have 4 times longer training
 
 - What to save. the hparams for comparison, and ipynb and related files.
 #### 4: Results of runs (TensorBoard graphs, any other significant observations), separated by type of run (e.g. by the environment the agent is being trained in)
