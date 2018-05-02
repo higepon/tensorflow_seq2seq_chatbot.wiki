@@ -12,5 +12,6 @@
 
 #### 3: A record of currently ongoing runs along with a short reminder of what question each run is supposed to answer
 - run1: Train seq2seq
+- run2: Train seq2seq
 
 #### 4: Results of runs (TensorBoard graphs, any other significant observations), separated by type of run (e.g. by the environment the agent is being trained in)
