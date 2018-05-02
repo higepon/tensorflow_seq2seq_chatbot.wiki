@@ -5,6 +5,8 @@
 ### See if RL works with medium model2
 #### 1: What specific output am I working on right now?
 - Run RL multiple times and see if it's stable.
+- __CONCLUSION__: I'm still not sure if it's working. Also not sure how I can validate it.
+  - Probably I should go back basic.
 #### 2: Thinking out loud - e.g. hypotheses about the current problem, what to work on next, how can I verify
 - We saw great results in the past. We may need some luck to get it.
 - Let's run 10 and see if we'd see it again.
