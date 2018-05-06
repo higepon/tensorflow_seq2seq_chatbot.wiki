@@ -4,11 +4,12 @@
 - We multiply loss value by reward, but what does it actually mean?
 - How should we initialize model based on policy
 ##### TO READ in this order
+1. [Deep Reinforcement Learning: Pong from Pixels](http://karpathy.github.io/2016/05/31/rl/)
 1. [Simple Reinforcement Learning with Tensorflow: Part 2 - Policy-based Agents](https://medium.com/@awjuliani/super-simple-reinforcement-learning-tutorial-part-2-ded33892c724)
 1. https://github.com/williamFalcon/DeepRLHacks
-2. http://joschu.net/docs/nuts-and-bolts.pdf
-3. https://www.alexirpan.com/2018/02/14/rl-hard.html
-4. https://blog.openai.com/deep-reinforcement-learning-from-human-preferences/
+1. http://joschu.net/docs/nuts-and-bolts.pdf
+1. https://www.alexirpan.com/2018/02/14/rl-hard.html
+1. https://blog.openai.com/deep-reinforcement-learning-from-human-preferences/
 
 #### 2: Thinking out loud - e.g. hypotheses about the current problem, what to work on next, how can I verify
 
