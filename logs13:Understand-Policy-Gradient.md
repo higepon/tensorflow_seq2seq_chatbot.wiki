@@ -1,6 +1,9 @@
 ### Understand Policy Gradient
 #### 1: What specific output am I working on right now?
-#### TO READ in this order
+- What is policy gradient?
+- We multiply loss value by reward, but what does it actually mean?
+- How should we initialize model based on policy
+##### TO READ in this order
 1. [Simple Reinforcement Learning with Tensorflow: Part 2 - Policy-based Agents](https://medium.com/@awjuliani/super-simple-reinforcement-learning-tutorial-part-2-ded33892c724)
 1. https://github.com/williamFalcon/DeepRLHacks
 2. http://joschu.net/docs/nuts-and-bolts.pdf
