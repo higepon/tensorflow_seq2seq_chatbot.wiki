@@ -5,6 +5,8 @@
 - How should we initialize model based on policy
 ##### TO READ in this order
 1. [Deep Reinforcement Learning: Pong from Pixels](http://karpathy.github.io/2016/05/31/rl/)
+   1. [Teaching](http://www0.cs.ucl.ac.uk/staff/d.silver/web/Teaching.html)
+   1. [John Schulman 2: Deep Reinforcement Learning - YouTube](https://www.youtube.com/watch?v=oPGVsoBonLM)
 1. [Simple Reinforcement Learning with Tensorflow: Part 2 - Policy-based Agents](https://medium.com/@awjuliani/super-simple-reinforcement-learning-tutorial-part-2-ded33892c724)
 1. https://github.com/williamFalcon/DeepRLHacks
 1. http://joschu.net/docs/nuts-and-bolts.pdf
