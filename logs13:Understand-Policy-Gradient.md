@@ -1,5 +1,11 @@
 ### Understand Policy Gradient
 #### 1: What specific output am I working on right now?
+#### TO READ in this order
+1. [Simple Reinforcement Learning with Tensorflow: Part 2 - Policy-based Agents](https://medium.com/@awjuliani/super-simple-reinforcement-learning-tutorial-part-2-ded33892c724)
+1. https://github.com/williamFalcon/DeepRLHacks
+2. http://joschu.net/docs/nuts-and-bolts.pdf
+3. https://www.alexirpan.com/2018/02/14/rl-hard.html
+4. https://blog.openai.com/deep-reinforcement-learning-from-human-preferences/
 
 #### 2: Thinking out loud - e.g. hypotheses about the current problem, what to work on next, how can I verify
 
