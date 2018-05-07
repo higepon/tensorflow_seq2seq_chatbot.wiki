@@ -13,6 +13,12 @@
 1. https://www.alexirpan.com/2018/02/14/rl-hard.html
 1. https://blog.openai.com/deep-reinforcement-learning-from-human-preferences/
 
+#### Questions to Answer
+- should reward be positive and negative?
+- should reward be normalized?
+- we are summing up reward and multiply but it doesn't make sense?
+  - each action(=each reply) should get reward?
+
 #### 2: Thinking out loud - e.g. hypotheses about the current problem, what to work on next, how can I verify
 
 
