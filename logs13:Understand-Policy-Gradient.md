@@ -19,6 +19,7 @@
 - should reward be normalized?
 - we are summing up reward and multiply but it doesn't make sense?
   - each action(=each reply) should get reward?
+- [Cross-entropy method - Wikipedia](https://en.wikipedia.org/wiki/Cross-entropy_method) Andrej said this is the first one we should do.
 - Make matching charts
   - Pong case: batch, reward, policy
   - seq2seq case: batch, reward, policy
