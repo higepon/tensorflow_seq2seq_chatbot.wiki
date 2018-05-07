@@ -1,5 +1,6 @@
 ### Run RL with Large Data
 #### 1: What specific output am I working on right now?
+- __THIS_IS_PENDING__, because I'm sure the implementation is wrong
 - Confirm if current code works well.
 - Train normal seq2seq to specific loss. And keep the model.
 - Train RL to specific loss. And compare them.
