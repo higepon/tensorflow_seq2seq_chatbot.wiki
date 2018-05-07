@@ -4,6 +4,7 @@
 - [[Log Template]]
 - [[logs12:Run RL with Large Data]] __in progress__
 - [[logs13:Understand Policy Gradient]] __in progress__
+- [[logs14:Normalize Reward]] __TODO__
 
 
 ### ideas & concerns
