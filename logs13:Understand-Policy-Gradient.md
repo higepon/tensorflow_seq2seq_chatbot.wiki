@@ -18,6 +18,9 @@
 - should reward be normalized?
 - we are summing up reward and multiply but it doesn't make sense?
   - each action(=each reply) should get reward?
+- Make matching charts
+  - Pong case: batch, reward, policy
+  - seq2seq case: batch, reward, policy
 
 #### 2: Thinking out loud - e.g. hypotheses about the current problem, what to work on next, how can I verify
 
