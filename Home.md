@@ -26,3 +26,4 @@
 - [[logs9:Fix msec data issue]]
 - [[logs10:See if RL works with medium model]]
 - [[logs11:See if RL works with medium model2]]
+- [[logs12:Train seq2seq with Large Data]]
