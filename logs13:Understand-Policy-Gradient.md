@@ -3,7 +3,7 @@
 - What is policy gradient?
 - We multiply loss value by reward, but what does it actually mean?
 - How should we initialize model based on policy
-- __Write blog about Policy Gradient__
+- __Write blog about Policy Gradient__ [blog link](http://d.hatena.ne.jp/higepon/20180508)
 ##### TO READ in this order
 1. __DONE__ [Deep Reinforcement Learning: Pong from Pixels](http://karpathy.github.io/2016/05/31/rl/)
    1. [Teaching](http://www0.cs.ucl.ac.uk/staff/d.silver/web/Teaching.html)
