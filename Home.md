@@ -3,7 +3,7 @@
 - [[Algorithm for Reinforcement Learning]]
 - [[Log Template]]
 - [[logs13:Understand Policy Gradient]] __in progress__
-- [[logs14:Normalize Reward]] __TODO__
+-  __TODO__
 
 
 ### ideas & concerns
@@ -26,3 +26,5 @@
 - [[logs10:See if RL works with medium model]]
 - [[logs11:See if RL works with medium model2]]
 - [[logs12:Train seq2seq with Large Data]]
+- [[logs13:Understand Policy Gradient]]
+- [[logs14:Normalize Reward]]
