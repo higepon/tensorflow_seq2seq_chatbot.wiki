@@ -3,7 +3,7 @@
 - [[Algorithm for Reinforcement Learning]]
 - [[Log Template]]
 - [[logs13:Understand Policy Gradient]] __in progress__
--  __TODO__
+
 
 
 ### ideas & concerns
