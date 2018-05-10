@@ -3,7 +3,7 @@
 - [[Algorithm for Reinforcement Learning]]
 - [[Log Template]]
 - [[logs13:Understand Policy Gradient]] __in progress__
-
+- [[logs15:See if new RL is working]] __in progress__
 
 
 ### ideas & concerns
