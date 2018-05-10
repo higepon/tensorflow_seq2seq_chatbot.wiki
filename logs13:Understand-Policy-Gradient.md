@@ -9,6 +9,7 @@
    1. [Teaching](http://www0.cs.ucl.ac.uk/staff/d.silver/web/Teaching.html)
       1. __DONE__ [RL Course by David Silver - Lecture 1: Introduction to Reinforcement Learning - YouTube](https://www.youtube.com/watch?v=2pWv7GOvuf0) 
    1. [John Schulman 2: Deep Reinforcement Learning - YouTube](https://www.youtube.com/watch?v=oPGVsoBonLM)
+1. __DONE__ [Policy gradients for reinforcement learning in TensorFlow (OpenAI gym CartPole environment)](https://gist.github.com/shanest/535acf4c62ee2a71da498281c2dfc4f4) __SHOULD REVISIT__
 1. [Simple Reinforcement Learning with Tensorflow: Part 2 - Policy-based Agents](https://medium.com/@awjuliani/super-simple-reinforcement-learning-tutorial-part-2-ded33892c724)
 1. https://github.com/williamFalcon/DeepRLHacks
 1. http://joschu.net/docs/nuts-and-bolts.pdf
