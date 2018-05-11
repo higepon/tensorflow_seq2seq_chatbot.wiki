@@ -11,7 +11,8 @@ Repeat some of the trials we did in [[logs11:See if RL works with medium model2]
   - Fixed 0 division when we are standardizing reward.
 - Fix some issue found in run3 and run4
   - fix graph title
-  - average reward is almost zer by definition, we should log it before normalize.
+  - average reward is almost zero by definition, we should log it before normalize.
+  - and run again.
 
 #### 4: Results of runs (TensorBoard graphs, any other significant observations), separated by type of run (e.g. by the environment the agent is being trained in)
 ##### run1
