@@ -8,7 +8,10 @@ Repeat some of the trials we did in [[logs11:See if RL works with medium model2]
 #### 3: A record of currently ongoing runs along with a short reminder of what question each run is supposed to answer
 - run1 & run2: basic run.
 - run3 & run4: basic run with nan fix
-  - Fixed 0 division when we are standardize reward.
+  - Fixed 0 division when we are standardizing reward.
+- Fix some issue found in run3 and run4
+  - fix graph title
+  - average reward is almost zer by definition, we should log it before normalize.
 
 #### 4: Results of runs (TensorBoard graphs, any other significant observations), separated by type of run (e.g. by the environment the agent is being trained in)
 ##### run1
