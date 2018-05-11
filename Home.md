@@ -7,7 +7,7 @@
 
 
 ### ideas & concerns
-- auto switch between master/sub
+- client id on the chart is broken.
 - log policy entropy
 - limit iteration to see if the learning works.
 - save iterator state
