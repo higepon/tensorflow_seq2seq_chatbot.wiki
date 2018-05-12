@@ -16,6 +16,8 @@ Repeat some of the trials we did in [[logs11:See if RL works with medium model2]
 - run5 & run 6: basic run with fixes above
   - In run5, all replies has 0 length, which is really weird. Investigating.
     - this is due to zero loss for zero length. So I changed the reward logic.
+- run7
+  - See what happen if we skip seq2seq training and set reward = 1 only if len = 3
 
 #### 4: Results of runs (TensorBoard graphs, any other significant observations), separated by type of run (e.g. by the environment the agent is being trained in)
 ##### run1
