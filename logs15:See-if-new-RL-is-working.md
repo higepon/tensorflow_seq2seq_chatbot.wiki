@@ -15,6 +15,7 @@ Repeat some of the trials we did in [[logs11:See if RL works with medium model2]
   - and run again.
 - run5 & run 6: basic run with fixes above
   - In run5, all replies has 0 length, which is really weird. Investigating.
+    - this is due to zero loss for zero length. So I changed the reward logic.
 
 #### 4: Results of runs (TensorBoard graphs, any other significant observations), separated by type of run (e.g. by the environment the agent is being trained in)
 ##### run1
