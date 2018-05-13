@@ -1,7 +1,7 @@
-|1: What specific output am I working on right now?|xyz |
-|1: What specific output am I working on right now?|xyz |
-|1: What specific output am I working on right now?|xyz |
-|1: What specific output am I working on right now?|xyz |
+| What specific output am I working on right now?| xyz |
+| What specific output am I working on right now?| xyz |
+| What specific output am I working on right now?| xyz |
+| What specific output am I working on right now?| xyz |
 
 
 
