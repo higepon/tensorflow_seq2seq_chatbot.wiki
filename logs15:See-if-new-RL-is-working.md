@@ -21,6 +21,8 @@ Repeat some of the trials we did in [[logs11:See if RL works with medium model2]
     - The agent didn't receive any reward, so it failed.
 - run8
   - Adjust run 7, so that the agent can get some reward.
+    - Agent should get reward if they don't have unk.
+    - didn't work, I think I'm not doing sampling???
 
 #### 4: Results of runs (TensorBoard graphs, any other significant observations), separated by type of run (e.g. by the environment the agent is being trained in)
 ##### run1
