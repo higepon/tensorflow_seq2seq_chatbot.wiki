@@ -1,26 +1,10 @@
-| What specific output am I working on right now?| xyz |
-| What specific output am I working on right now?| xyz |
-| What specific output am I working on right now?| xyz |
-| What specific output am I working on right now?| xyz |
-
-
-
-
-
-
-### 
-#### 1: What specific output am I working on right now?
-
-#### 2: Thinking out loud - e.g. hypotheses about the current problem, what to work on next, how can I verify
-
-
-#### 3: A record of currently ongoing runs along with a short reminder of what question each run is supposed to answer
-- run1: title
-
-#### 4: Results of runs (TensorBoard graphs, any other significant observations), separated by type of run (e.g. by the environment the agent is being trained in)
-##### run1
-- hparams >
-- mega.nz directory: 20180430rl_test_medium7
+| Log Type | Detail |
+| ---- | ---- |
+| 1: What specific output am I working on right now? | Seeing if RL works as expected. This is trial2 |
+| 2: Thinking out loud  <br>- hypotheses about the current problem<br>- what to work on next<br>- how can I verify | Seeing if RL works as expected. This is trial2 3: A record of currently ongoing runs along with a short reminder of what question each run is supposed to answer|
+| 3: A record of currently ongoing runs along with a short reminder of what question each run is supposed to answer | Seeing if RL works as expected. This is trial2 |
+| 4: Results of runs and conclusion| xxxx |
+| 5: mega.nz | |
 
 | seq2seq        |           |     |
 | ------------- |:-------------:| -----:|
@@ -29,4 +13,5 @@
 | RL        |           |     |
 | ------------- |:-------------:| -----:|
 | <img src="https://github.com/higepon/tensorflow_seq2seq_chatbot/wiki/images/rl_test_medium7/x.png" width="250">      | <img src="https://github.com/higepon/tensorflow_seq2seq_chatbot/wiki/images/rl_test_medium7/y.png" width="250"> | <img src="https://github.com/higepon/tensorflow_seq2seq_chatbot/wiki/images/rl_test_medium7/z.png" width="250"> |
+>hparam| {'machine': 'client2', 'batch_size': 64, 'num_units': 512, 'num_layers': 2, 'vocab_size': 5000, 'embedding_size': 256, 'learning_rate': 0.5, 'learning_rate_decay': 0.99, 'use_attention': True, 'encoder_length': 28, 'decoder_length': 28, 'max_gradient_norm': 5.0, 'beam_width': 0, 'num_train_steps': 1560, 'model_path': 'model/tweet_large'}dst{'machine': 'client2', 'batch_size': 64, 'num_units': 512, 'num_layers': 2, 'vocab_size': 5000, 'embedding_size': 256, 'learning_rate': 0.1, 'learning_rate_decay': 0.99, 'use_attention': True, 'encoder_length': 28, 'decoder_length': 28, 'max_gradient_norm': 5.0, 'beam_width': 0, 'num_train_steps': 1560, 'model_path': 'model/tweet_large_rl'}|
 
