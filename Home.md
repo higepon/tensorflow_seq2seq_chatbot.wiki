@@ -3,7 +3,8 @@
 - [[Algorithm for Reinforcement Learning]]
 - [[Log Template]]
 - [[logs13:Understand Policy Gradient]] __in progress__
-- [[logs15:See if new RL is working]] __in progress__
+- [[logs16:RL test shorter reply is better]] __in progress__
+
 
 
 ### ideas & concerns
@@ -28,3 +29,4 @@
 - [[logs12:Train seq2seq with Large Data]]
 - [[logs13:Understand Policy Gradient]]
 - [[logs14:Normalize Reward]]
+- [[logs15:See if new RL is working]]
