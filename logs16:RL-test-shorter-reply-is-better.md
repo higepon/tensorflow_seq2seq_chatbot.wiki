@@ -3,8 +3,9 @@
 | 1: What specific output am I working on right now? | Main purpose is seeing if RL works as expected. This should be reproducible. |
 | 2: Thinking out loud  <br>- hypotheses about the current problem<br>- what to work on next<br>- how can I verify | If average len goes down and it's reproducible, we can conclude RL is working. |
 | 3: A record of currently ongoing runs along with a short reminder of what question each run is supposed to answer | Did avg len go down? If not, why do you think it didn't |
-| 4: Results of runs and conclusion| Next step idea, training it more on seq2seq, best reward for len == 2|
-| 5: mega.nz | |
+| 4: Results of runs and conclusion| Yes! it quickly converged to len == 1. |
+| 5: Next steps| - (1) change this to len == 2 (most reward) to see if this is reproducible. (2) train seq2seq then see if this converge|
+| 6: mega.nz | |
 
 
 | RL        |           |     |
