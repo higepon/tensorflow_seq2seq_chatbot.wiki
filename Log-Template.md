@@ -1,10 +1,11 @@
 | Log Type | Detail |
 | ---- | ---- |
-| 1: What specific output am I working on right now? | Seeing if RL works as expected. This is trial2 |
-| 2: Thinking out loud  <br>- hypotheses about the current problem<br>- what to work on next<br>- how can I verify | Seeing if RL works as expected. This is trial2 3: A record of currently ongoing runs along with a short reminder of what question each run is supposed to answer|
-| 3: A record of currently ongoing runs along with a short reminder of what question each run is supposed to answer | Seeing if RL works as expected. This is trial2 |
-| 4: Results of runs and conclusion| xxxx |
-| 5: mega.nz | |
+| 1: What specific output am I working on right now? |  |
+| 2: Thinking out loud  <br>- hypotheses about the current problem<br>- what to work on next<br>- how can I verify |  |
+| 3: A record of currently ongoing runs along with a short reminder of what question each run is supposed to answer |  |
+| 4: Results of runs and conclusion|  |
+| 5: Next steps| |
+| 6: mega.nz |  |
 
 | seq2seq        |           |     |
 | ------------- |:-------------:| -----:|
