@@ -3,7 +3,8 @@
 - [[Algorithm for Reinforcement Learning]]
 - [[Log Template]]
 - [[logs13:Understand Policy Gradient]] __in progress__
-- [[logs17:RL test len equals 2 is the best]]__in progress__
+- [[logs17:RL test len equals 2 is the best]] __in progress__
+- [[logs18:RL test train seq2seq first]] __in progress__
 
 - 
 
