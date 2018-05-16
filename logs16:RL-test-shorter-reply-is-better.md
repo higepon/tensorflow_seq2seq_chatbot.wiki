@@ -5,7 +5,7 @@
 | 3: A record of currently ongoing runs along with a short reminder of what question each run is supposed to answer | Did avg len go down? If not, why do you think it didn't |
 | 4: Results of runs and conclusion| Yes! it quickly converged to len == 1. |
 | 5: Next steps| - (1) change this to len == 2 (most reward) to see if this is reproducible. (2) train seq2seq then see if this converge|
-| 6: mega.nz | |
+| 6: mega.nz | 20180516_test_medium25 |
 
 
 | RL        |           |     |
