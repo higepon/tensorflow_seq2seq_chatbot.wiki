@@ -3,9 +3,7 @@
 - [[Algorithm for Reinforcement Learning]]
 - [[Log Template]]
 - [[logs13:Understand Policy Gradient]] __in progress__
-
-
-- 
+- [[logs19: Random negative reward to avoid 0 loss]] __in progress__
 
 
 ### ideas & concerns
