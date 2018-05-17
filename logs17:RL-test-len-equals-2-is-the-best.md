@@ -3,8 +3,8 @@
 | 1: What specific output am I working on right now? | Follow up on [[logs16:RL test shorter reply is better]]. See if RL is working. |
 | 2: Thinking out loud  <br>- hypotheses about the current problem<br>- what to work on next<br>- how can I verify | Run this and see if it converges avg_len == 2 |
 | 3: A record of currently ongoing runs along with a short reminder of what question each run is supposed to answer | should |
-| 4: Results of runs and conclusion| 💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩ますますます！！！！💩💩💩 |
-| 5: Next steps| |
+| 4: Results of runs and conclusion| It got reward=-1 for all input and leads 0 standardized reward. So the training didn't go anywhere. 💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩ますますます！！！！💩💩💩 |
+| 5: Next steps| I think -1 reward is really bad. It should be a bit random. |
 | 6: mega.nz | rl_test_20180517111211 |
 
 
