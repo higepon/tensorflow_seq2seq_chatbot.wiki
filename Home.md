@@ -3,8 +3,10 @@
 - [[Algorithm for Reinforcement Learning]]
 - [[Log Template]]
 - [[logs13:Understand Policy Gradient]] __in progress__
-- [[logs16:RL test shorter reply is better]] __in progress__
+- [[logs17:RL test len equals 2 is the best]] __in progress__
+- [[logs18:RL test train seq2seq first]] __in progress__
 
+- 
 
 
 ### ideas & concerns
@@ -30,3 +32,4 @@
 - [[logs13:Understand Policy Gradient]]
 - [[logs14:Normalize Reward]]
 - [[logs15:See if new RL is working]]
+- [[logs16:RL test shorter reply is better]] 
