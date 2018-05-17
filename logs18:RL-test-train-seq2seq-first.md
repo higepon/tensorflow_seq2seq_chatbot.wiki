@@ -3,8 +3,8 @@
 | 1: What specific output am I working on right now? | In 16, RL seemed working. If it starts from scratch. In this experiment. We test if it can converge even if it's trained in seq2seq first. This will ensure most likely reply + best len appears in the result.|
 | 2: Thinking out loud  <br>- hypotheses about the current problem<br>- what to work on next<br>- how can I verify | If it converges len == 2 with a reasonable reply, it's working. |
 | 3: A record of currently ongoing runs along with a short reminder of what question each run is supposed to answer |  |
-| 4: Results of runs and conclusion|  |
-| 5: Next steps| |
+| 4: Results of runs and conclusion| same as [[logs17:RL test len equals 2 is the best]], it got stuck with all -1  reward  |
+| 5: Next steps| see if kind random negative reward makes it better. |
 | 6: mega.nz | rl_test_20180517111949 |
 
 | seq2seq        |           |     |
