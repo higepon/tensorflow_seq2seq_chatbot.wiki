@@ -4,7 +4,7 @@
 | 2: Thinking out loud  <br>- hypotheses about the current problem<br>- what to work on next<br>- how can I verify | The -1 reward is coming from all the initial y, which is always len=max_len, what if we return 0.9, 0.8, 0.7 randomly for that condition. |
 | 3: A record of currently ongoing runs along with a short reminder of what question each run is supposed to answer |  |
 | 4: Results of runs and conclusion| It didn't work because rewards [0.9, 0.8, 0.7] ends up [1, 0, -1], which doesn't make sense, considering they are all zero len situation. |
-| 5: Next steps| |
+| 5: Next steps| - why loss is 10^-3?<br>-Find better way to avoid 0 loss |
 | 6: mega.nz | rl_test_20180518090110 |
 
 
