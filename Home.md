@@ -2,8 +2,10 @@
 ### Links
 - [[Algorithm for Reinforcement Learning]]
 - [[Log Template]]
-- [[logs13:Understand Policy Gradient]] __in progress__
-- [[logs19: Random negative reward to avoid 0 loss]] __in progress__
+#### IN PROGRESS
+- [[logs13:Understand Policy Gradient]] 
+- [[logs20: why loss in graph is smaller than actual value]]
+- [[logs21: Fix 0 rewards when standardized]]
 
 
 ### ideas & concerns
@@ -32,3 +34,4 @@
 - [[logs16:RL test shorter reply is better]] 
 - [[logs17:RL test len equals 2 is the best]]
 - [[logs18:RL test train seq2seq first]]
+- [[logs19: Random negative reward to avoid 0 loss]]
