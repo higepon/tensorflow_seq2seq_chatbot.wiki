@@ -1,9 +1,9 @@
 | Log Type | Detail |
 | ---- | ---- |
-| 1: What specific output am I working on right now? |  |
-| 2: Thinking out loud  <br>- hypotheses about the current problem<br>- what to work on next<br>- how can I verify |  |
+| 1: What specific output am I working on right now? | In the previous setup, rewards can become [-1, ..., -1], which ends up standardized rewards [0.0, ..., 0.0]. This makes the training meaning less. I want to improve it. |
+| 2: Thinking out loud  <br>- hypotheses about the current problem<br>- what to work on next<br>- how can I verify | The -1 reward is coming from all the initial y, which is always len=max_len, what if we return 0.9, 0.8, 0.7 randomly for that condition. |
 | 3: A record of currently ongoing runs along with a short reminder of what question each run is supposed to answer |  |
-| 4: Results of runs and conclusion|  |
+| 4: Results of runs and conclusion| It didn't work because rewards [0.9, 0.8, 0.7] ends up [1, 0, -1], which doesn't make sense, considering they are all zero len situation. |
 | 5: Next steps| |
 | 6: mega.nz | rl_test_20180518090110 |
 
