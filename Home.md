@@ -4,7 +4,7 @@
 - [[Log Template]]
 #### IN PROGRESS
 - [[logs13:Understand Policy Gradient]] 
-- logs20: Make a list of how we implement RL for seq2seq
+- [[logs20: Make a list of how we implement RL for seq2seq]]
 
 
 ### ideas & concerns
