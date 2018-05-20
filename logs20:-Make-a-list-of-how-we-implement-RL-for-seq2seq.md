@@ -7,3 +7,7 @@
 | 5: Next steps| |
 | 6: mega.nz | N/A |
 
+<img src="https://github.com/higepon/tensorflow_seq2seq_chatbot/wiki/images/rl_images/a.png" width="1000">
+<img src="https://github.com/higepon/tensorflow_seq2seq_chatbot/wiki/images/rl_images/b.png" width="1000">
+<img src="https://github.com/higepon/tensorflow_seq2seq_chatbot/wiki/images/rl_images/c.png" width="1000">
+<img src="https://github.com/higepon/tensorflow_seq2seq_chatbot/wiki/images/rl_images/d.png" width="1000">
