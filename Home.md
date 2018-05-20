@@ -4,8 +4,7 @@
 - [[Log Template]]
 #### IN PROGRESS
 - [[logs13:Understand Policy Gradient]] 
-- [[logs20: why loss in graph is smaller than actual value]]
-- [[logs21: Fix 0 rewards when standardized]]
+- logs20: Make a list of how we implement RL for seq2seq
 
 
 ### ideas & concerns
