@@ -7,6 +7,10 @@
 | 5: Next steps| |
 | 6: mega.nz | N/A |
 
+- Train Op needs trainable_variable in the traing graph.
+- Train Op requires logits (from sampling) to do backprop
+- So we need to port sample to model not infer model.
+
 <img src="https://github.com/higepon/tensorflow_seq2seq_chatbot/wiki/images/rl_images/a.png" width="1000">
 <img src="https://github.com/higepon/tensorflow_seq2seq_chatbot/wiki/images/rl_images/b.png" width="1000">
 <img src="https://github.com/higepon/tensorflow_seq2seq_chatbot/wiki/images/rl_images/c.png" width="1000">
