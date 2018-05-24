@@ -11,6 +11,16 @@
 - Train Op requires logits (from sampling) to do backprop
 - So we need to port sample to model not infer model.
 
+### How to test RL in small
+- Connect all and see if it's not failing. (with reward == 1)
+- Modify 
+- test small
+  - Initial training with normal seq2seq
+- test medium
+- Clean up all old code?
+
+
+
 <img src="https://github.com/higepon/tensorflow_seq2seq_chatbot/wiki/images/rl_images/a.png" width="1000">
 <img src="https://github.com/higepon/tensorflow_seq2seq_chatbot/wiki/images/rl_images/b.png" width="1000">
 <img src="https://github.com/higepon/tensorflow_seq2seq_chatbot/wiki/images/rl_images/c.png" width="1000">
