@@ -1,7 +1,5 @@
 ### Steps to make small RL work
-- Change reward from all 1 to length.
-- Support loss graph
-- Support avg_len graph
-- Support validation input (to see if they are length two)
-- Remove all rl methods.
+- sampled len matrix for each sample call.
+- # of len == 3 sample per batch
+- Remove old rl methods.
 - Rename new one to rewards.
