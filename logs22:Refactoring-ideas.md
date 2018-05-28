@@ -1,2 +1,5 @@
 - Fix an issue where remove_generated is necessary.
 - Running auth twice stuck.
+- Remove train_with_reward
+- All tests pass.
+- Rename train_with_reward2 to train_with_reward
