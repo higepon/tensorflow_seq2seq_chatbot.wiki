@@ -3,3 +3,4 @@
 - Remove train_with_reward
 - All tests pass.
 - Rename train_with_reward2 to train_with_reward
+- Cleanup rl optimizer part.
