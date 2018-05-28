@@ -1,1 +1,2 @@
 - Fix an issue where remove_generated is necessary.
+- Running auth twice stuck.
