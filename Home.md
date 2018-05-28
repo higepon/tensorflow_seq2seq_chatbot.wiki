@@ -4,9 +4,8 @@
 - [[Log Template]]
 #### IN PROGRESS
 - [[logs13:Understand Policy Gradient]] 
-- logs20: Make a list of how we implement RL for seq2seq
-
-
+- [[logs21: Steps to make small RL work]]
+- [[logs22:Refactoring ideas]]
 ### ideas & concerns
 - client id on the chart is broken.
 - log policy entropy
@@ -34,3 +33,4 @@
 - [[logs17:RL test len equals 2 is the best]]
 - [[logs18:RL test train seq2seq first]]
 - [[logs19: Random negative reward to avoid 0 loss]]
+- [[logs20: Make a list of how we implement RL for seq2seq]]
