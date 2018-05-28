@@ -5,7 +5,7 @@
 #### IN PROGRESS
 - [[logs13:Understand Policy Gradient]] 
 - [[logs21: Steps to make small RL work]]
-
+- [[logs22:Refactoring ideas]]
 ### ideas & concerns
 - client id on the chart is broken.
 - log policy entropy
