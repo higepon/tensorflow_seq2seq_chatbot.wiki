@@ -8,7 +8,7 @@
 | 6: mega.nz |  |
 
 | ------------- |:-------------:| -----:|
-| <img src="https://github.com/higepon/tensorflow_seq2seq_chatbot/wiki/images/rl_test_20180528032840/a.png" 
+| <img src="https://github.com/higepon/tensorflow_seq2seq_chatbot/wiki/images/rl_test_20180528032840/a.png"> 
 
 
 
