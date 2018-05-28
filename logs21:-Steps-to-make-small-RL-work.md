@@ -2,7 +2,7 @@
 | ---- | ---- |
 | 1: What specific output am I working on right now? | See if this small set of RL is working. |
 | 2: Thinking out loud  <br>- hypotheses about the current problem<br>- what to work on next<br>- how can I verify | - Reward 1.0 when len == 8 or len == 0 otherwise reward -1.0 |
-| 3: A record of currently ongoing runs along with a short reminder of what question each run is supposed to answer | Run1 & Run2<br>Run 3 give -1.0 for len = 1 |
+| 3: A record of currently ongoing runs along with a short reminder of what question each run is supposed to answer | Run1 & Run2<br>Run 3 give -1.0 for len = 1-<br> Run 4 and Run5 longer training.|
 | 4: Results of runs and conclusion| Run1 Eventually converge to produce len == 1<br>Run2 Converge differently but still looks good.<br>Run 3 showing it might converge if train longer. |
 | 5: Next steps| |
 | 6: mega.nz |  |
