@@ -7,4 +7,4 @@
 - Refactoring train_rl_new and run it every Mode == test
 - Save and restore in the train_rl
 - Test save and restore
-- 
+- See if pre-training and explore works.
