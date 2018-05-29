@@ -1,7 +1,10 @@
-- Fix an issue where remove_generated is necessary.
-- Running auth twice stuck.
-- done: Remove train_with_reward
-- All tests pass.
-- done: Rename train_with_reward2 to train_with_reward
-- done: Cleanup rl optimizer part.
+- ~~Fix an issue where remove_generated is necessary.~~
+- ~~Running auth twice stuck.~~
+- ~~Remove train_with_reward~~
+- ~~All tests pass.~~
+- ~~Rename train_with_reward2 to train_with_reward~~
+- ~~Cleanup rl optimizer part.~~
 - Refactoring train_rl_new and run it every Mode == test
+- Save and restore in the train_rl
+- Test save and restore
+- 
