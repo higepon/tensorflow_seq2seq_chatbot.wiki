@@ -1,7 +1,7 @@
 - Fix an issue where remove_generated is necessary.
 - Running auth twice stuck.
-- Remove train_with_reward
+- done: Remove train_with_reward
 - All tests pass.
-- Rename train_with_reward2 to train_with_reward
-- Cleanup rl optimizer part.
+- done: Rename train_with_reward2 to train_with_reward
+- done: Cleanup rl optimizer part.
 - Refactoring train_rl_new and run it every Mode == test
