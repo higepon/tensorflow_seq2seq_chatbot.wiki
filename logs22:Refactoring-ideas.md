@@ -8,3 +8,5 @@
 - Save and restore in the train_rl
 - Test save and restore
 - See if pre-training and explore works.
+- Identify the root cause of 6700 steps halt
+  - Logging delta time per step
