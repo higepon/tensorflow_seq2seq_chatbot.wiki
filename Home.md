@@ -4,6 +4,7 @@
 - [[Log Template]]
 #### IN PROGRESS
 - [[Logs23:Train large seq2seq]]
+- [[Logs24: Run RL on large seq2seq]]
 
 ### ideas & concerns
 - client id on the chart is broken.
