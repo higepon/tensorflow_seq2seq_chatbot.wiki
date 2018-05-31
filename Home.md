@@ -3,9 +3,7 @@
 - [[Algorithm for Reinforcement Learning]]
 - [[Log Template]]
 #### IN PROGRESS
-- [[logs13:Understand Policy Gradient]] 
-- [[logs21: Steps to make small RL work]]
-- [[logs22:Refactoring ideas]]
+
 ### ideas & concerns
 - client id on the chart is broken.
 - log policy entropy
@@ -27,6 +25,7 @@
 - [[logs11:See if RL works with medium model2]]
 - [[logs12:Train seq2seq with Large Data]]
 - [[logs13:Understand Policy Gradient]]
+- [[logs13:Understand Policy Gradient]] 
 - [[logs14:Normalize Reward]]
 - [[logs15:See if new RL is working]]
 - [[logs16:RL test shorter reply is better]] 
@@ -34,3 +33,5 @@
 - [[logs18:RL test train seq2seq first]]
 - [[logs19: Random negative reward to avoid 0 loss]]
 - [[logs20: Make a list of how we implement RL for seq2seq]]
+- [[logs21: Steps to make small RL work]]
+- [[logs22:Refactoring ideas]]
