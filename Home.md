@@ -3,6 +3,7 @@
 - [[Algorithm for Reinforcement Learning]]
 - [[Log Template]]
 #### IN PROGRESS
+- [[Logs23:Train large seq2seq]]
 
 ### ideas & concerns
 - client id on the chart is broken.
