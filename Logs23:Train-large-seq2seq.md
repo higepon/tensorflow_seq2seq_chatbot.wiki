@@ -1,8 +1,8 @@
 | Log Type | Detail |
 | ---- | ---- |
-| 1: What specific output am I working on right now? |  |
-| 2: Thinking out loud  <br>- hypotheses about the current problem<br>- what to work on next<br>- how can I verify |  |
-| 3: A record of currently ongoing runs along with a short reminder of what question each run is supposed to answer |  |
+| 1: What specific output am I working on right now? | Train large seq2seq as pre-train model. |
+| 2: Thinking out loud  <br>- hypotheses about the current problem<br>- what to work on next<br>- how can I verify | Replies for validation tweets should look reasonable. |
+| 3: A record of currently ongoing runs along with a short reminder of what question each run is supposed to answer | running the training. |
 | 4: Results of runs and conclusion|  |
 | 5: Next steps| |
 | 6: mega.nz |  |
