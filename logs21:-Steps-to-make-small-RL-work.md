@@ -54,3 +54,7 @@
 >{'machine': 'client1', 'batch_size': 16, 'num_units': 256, 'num_layers': 2, 'vocab_size': 34, 'embedding_size': 40, 'learning_rate': 0.1, 'learning_rate_decay': 0.99, 'use_attention': True, 'encoder_length': 8, 'decoder_length': 8, 'max_gradient_norm': 5.0, 'beam_width': 2, 'num_train_steps': 5000, 'model_path': 'model/tweet_small'}
 
 
+#### Run 4
+<img src="https://github.com/higepon/tensorflow_seq2seq_chatbot/wiki/images/rl_test_20180530230317/a.png" width="250"> 
+
+
