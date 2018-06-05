@@ -3,8 +3,7 @@
 - [[Algorithm for Reinforcement Learning]]
 - [[Log Template]]
 #### IN PROGRESS
-- [[Logs23:Train large seq2seq]]
-- [[Logs24: Run RL on large seq2seq]]
+- [[Logs25:Fix sample helper]]
 
 ### ideas & concerns
 - client id on the chart is broken.
@@ -37,3 +36,5 @@
 - [[logs20: Make a list of how we implement RL for seq2seq]]
 - [[logs21: Steps to make small RL work]]
 - [[logs22:Refactoring ideas]]
+- [[Logs23:Train large seq2seq]]
+- [[Logs24: Run RL on large seq2seq]]
