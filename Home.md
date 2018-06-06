@@ -3,8 +3,7 @@
 - [[Algorithm for Reinforcement Learning]]
 - [[Log Template]]
 #### IN PROGRESS
-- [[Logs27: Reverted RL test for small tweets]]
-- [[Logs28: Mutual Information]]
+- [[Logs27: Mutual Information]]
 
 
 ### ideas & concerns
