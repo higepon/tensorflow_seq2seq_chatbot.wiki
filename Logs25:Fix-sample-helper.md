@@ -6,3 +6,4 @@ In the previous iteration, it turns out that sample helper is wrongly set up. I 
   - Attention wrapper state zero is not being shared, which I should fix.
     - wrap with variable_scope and see if there are still 2 Loung attention there
     - If they do, mark them reuse.
+- done.
