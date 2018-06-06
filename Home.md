@@ -3,6 +3,7 @@
 - [[Algorithm for Reinforcement Learning]]
 - [[Log Template]]
 #### IN PROGRESS
+- [[Logs27: Reverted RL test for small tweets]]
 
 
 ### ideas & concerns
