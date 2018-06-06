@@ -7,6 +7,11 @@
 | 5: Next steps| |
 | 6: mega.nz |  |
 
+### Run 1
+- 20180606083224_rl_test
+- Reward eventually went up.
+- dull responses (__and good responses__) disappeard!
+
 | seq2seq        |           |     |
 | ------------- |:-------------:| -----:|
 | <img src="https://github.com/higepon/tensorflow_seq2seq_chatbot/wiki/images/rl_test_medium7/a.png" width="250">      | <img src="https://github.com/higepon/tensorflow_seq2seq_chatbot/wiki/images/rl_test_medium7/b.png" width="250"> | <img src="https://github.com/higepon/tensorflow_seq2seq_chatbot/wiki/images/rl_test_medium7/c.png" width="250"> |
