@@ -11,6 +11,8 @@
 - 20180606083224_rl_test
 - Reward eventually went up.
 - dull responses (__and good responses__) disappeard!
+Final result example.
+> おはようございます。寒いですね。->ーー[EOS][EOS]
 
 | seq2seq        |           |     |
 | ------------- |:-------------:| -----:|
