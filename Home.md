@@ -3,6 +3,7 @@
 - [[Algorithm for Reinforcement Learning]]
 - [[Log Template]]
 #### IN PROGRESS
+- [[Logs26: Confirm dull response work for small tweets]]
 - [[Logs27: Reverted RL test for small tweets]]
 
 
