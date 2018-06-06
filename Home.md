@@ -3,7 +3,7 @@
 - [[Algorithm for Reinforcement Learning]]
 - [[Log Template]]
 #### IN PROGRESS
-- [[Logs25:Fix sample helper]]
+
 
 ### ideas & concerns
 - client id on the chart is broken.
@@ -38,3 +38,4 @@
 - [[logs22:Refactoring ideas]]
 - [[Logs23:Train large seq2seq]]
 - [[Logs24: Run RL on large seq2seq]]
+- [[Logs25:Fix sample helper]]
