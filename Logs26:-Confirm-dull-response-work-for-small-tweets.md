@@ -21,4 +21,4 @@ Final result example.
 Final result example.
 > 今回もよろしくです。[PAD][PAD][PAD]->ーーーーーーーー
 
-| <img src="https://github.com/higepon/tensorflow_seq2seq_chatbot/wiki/images/ images/rl_test20180618/reward1.png" width="250">      | <img src="https://github.com/higepon/tensorflow_seq2seq_chatbot/wiki/images/ images/rl_test20180618/reward2.png" width="250"> |
+| <img src="https://github.com/higepon/tensorflow_seq2seq_chatbot/wiki/images/rl_test20180618/reward1.png" width="250">      | <img src="https://github.com/higepon/tensorflow_seq2seq_chatbot/wiki/images/rl_test20180618/reward2.png" width="250"> |
