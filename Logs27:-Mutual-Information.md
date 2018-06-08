@@ -14,3 +14,6 @@
 - Start always with small model.
 - Have backward seq2seq training in place.
 - Find old implementation of mutual information.
+
+### MI steps
+- Build MI model, this is happening when decoding best N results and mutual information.
