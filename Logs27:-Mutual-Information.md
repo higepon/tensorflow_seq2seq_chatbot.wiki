@@ -1,7 +1,9 @@
 ## Steps
 - Wait ... we'll have to use conversations.db finally? because we need p_seq2seq(a| pi, qi)
 - Fully understand MI
-  - Read the original paper
+  - Read the original paper 
+    - Read the original original paper
+      - we did not train a joint model (log p(T|S)−λ log p(T)), but instead trained maximum likelihood models, and used the MMI criterion only during testing.
     - P_MI is trained by caliculating MI between source and target.
     - P_RL is trained by RL agents (so that they can get dialogue history)?
     - Let's check the existing implmentation.
