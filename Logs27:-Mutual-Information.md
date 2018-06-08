@@ -1,4 +1,5 @@
 ## Steps
+- Make it possible that beam coexists with infer
 <img src="https://github.com/higepon/tensorflow_seq2seq_chatbot/wiki/images/rl_plan.jpg?hoge" width="700">
 - Wait ... we'll have to use conversations.db finally? because we need p_seq2seq(a| pi, qi)
 - Fully understand MI
