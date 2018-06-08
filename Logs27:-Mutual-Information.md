@@ -4,6 +4,7 @@
   - Read the original paper
     - P_MI is trained by caliculating MI between source and target.
     - P_RL is trained by RL agents (so that they can get dialogue history)?
+    - Let's check the existing implmentation.
   - Understand where pi, qi comes from in the training
     - pi let's eat curry
     - qi How about kokoichi
