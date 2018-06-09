@@ -1,6 +1,9 @@
 ## Steps
 - __done__ Make it possible that beam coexists with infer
 - Have beam_logits.
+- Refactoring
+  - extract attention method.
+  - Unify the model class?
 - Confirm beam_logits is same size as logits and same values.
 - for one beam search result get indices
 - Fetch logprob from the indices
