@@ -1,5 +1,5 @@
 ## Steps
-- Make it possible that beam coexists with infer
+- __done__ Make it possible that beam coexists with infer
 - Have beam_logits.
 - Confirm beam_logits is same size as logits and same values.
 - for one beam search result get indices
