@@ -1,5 +1,7 @@
 ## Steps
 - __done__ Make it possible that beam coexists with infer
+- Return infer_logis when beam search
+- Get logits for predicted_id
 - Have beam_logits.
 - Refactoring
   - extract attention method.
