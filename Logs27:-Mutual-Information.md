@@ -16,6 +16,7 @@
        - beam_replies: [batch_size, decoder_length, beam_width]
        - logits: [batch_size, decoder_length, vocab_size]
    1. Calc reward
+       - Given: p_i, q_i, a[beam_index] (from beam_search)
        - ``1/N_a * logP_seq2seq(a|p_i, q_i)``
           - __NOTE__: Don't use logP_rl here.
           - model_seq2seq.get_logits(p_i + q_i)
