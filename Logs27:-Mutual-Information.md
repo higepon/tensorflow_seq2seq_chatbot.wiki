@@ -3,9 +3,12 @@
    - p_i: Let's have curry for lunch.
    - q_i: Maybe Coco ichi?
    - p_i+1: Sounds good.
-1. Train seq2se
+1. Train seq2seq
    - X: concat(p_i, q_i)
    - Y: p_i+1
+1. Train seq2seq_backward
+   - X: p_i+1
+   - Y: q_i
 # OLD
 ## Steps
 - __done__ Make it possible that beam coexists with infer
