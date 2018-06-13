@@ -33,6 +33,7 @@
                 - Get logits [batch_size, decoder_length]
                   - Do it # of beam_width times.
    1. Get log_prob: [batch_size, decoder_length, beam_width]
+      - We already have this.
 # OLD
 ## Steps
 - __done__ Make it possible that beam coexists with infer
