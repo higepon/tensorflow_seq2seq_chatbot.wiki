@@ -1,4 +1,13 @@
 ## Steps
+1. Training data set
+  - p_i: Let's have curry for lunch.
+  - q_i: Maybe Coco ichi?
+  - p_i+1: Sounds good.
+1. Train seq2se
+  - X: concat(p_i, q_i)
+  - Y: p_i+1
+# OLD
+## Steps
 - __done__ Make it possible that beam coexists with infer
 - Return infer_logis when beam search
 - Get logits for predicted_id
