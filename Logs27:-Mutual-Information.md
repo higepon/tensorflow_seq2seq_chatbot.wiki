@@ -16,7 +16,7 @@
        - logits: [batch_size, decoder_length, vocab_size]
    1. Calc reward
        - ``1/N_a * logP_seq2seq(a|p_i, q_i)``
-       - 
+       - ``1/N_qi * logP_backward(qi|a)``
    1. Get log_prob: [batch_size, decoder_length, beam_width]
 # OLD
 ## Steps
