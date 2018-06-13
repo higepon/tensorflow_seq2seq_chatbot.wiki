@@ -1,14 +1,19 @@
 ## Steps
 1. Training data set
-   - p_i: Let's have curry for lunch.
-   - q_i: Maybe Coco ichi?
-   - p_i+1: Sounds good.
+   - p_i: "Let's have curry for lunch."
+   - q_i: "Maybe Coco ichi?"
+   - p_i+1: "Sounds good."
 1. Train seq2seq
    - X: concat(p_i, q_i)
    - Y: p_i+1
 1. Train seq2seq_backward
    - X: p_i+1
    - Y: q_i
+1. RL Training
+   1. Beam Search
+       - X: concat(p_i, q_i) [batch_size, decoder_length]
+       - beam_replies: [batch_size, decoder_length, beam_width]
+       - logits: [batch_size, decoder_length, vocab_size]
 # OLD
 ## Steps
 - __done__ Make it possible that beam coexists with infer
