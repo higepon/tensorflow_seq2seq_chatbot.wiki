@@ -12,6 +12,7 @@
 1. RL Training
    1. Beam Search
        - X: concat(p_i, q_i) [batch_size, decoder_length]
+           - __Note__: q_i should be accessible as iterator as well, as we need this when calculating reward.
        - beam_replies: [batch_size, decoder_length, beam_width]
        - logits: [batch_size, decoder_length, vocab_size]
    1. Calc reward
@@ -23,7 +24,8 @@
                 - Get logits [batch_size, decoder_length, vocab_size] for [batch_size, decoder_length]
                 - Then calcualte and loop it over all beam candidates
        - ``1/N_qi * logP_backward(qi|a)``
-          - 
+          - model_backward.get_logits(a[i]) for i in range(beam_width)
+             - For 1 data: 
    1. Get log_prob: [batch_size, decoder_length, beam_width]
 # OLD
 ## Steps
