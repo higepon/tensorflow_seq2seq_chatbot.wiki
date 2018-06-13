@@ -14,6 +14,8 @@
        - X: concat(p_i, q_i) [batch_size, decoder_length]
        - beam_replies: [batch_size, decoder_length, beam_width]
        - logits: [batch_size, decoder_length, vocab_size]
+   1. Calc reward
+   1. Get log_prob: [batch_size, decoder_length, beam_width]
 # OLD
 ## Steps
 - __done__ Make it possible that beam coexists with infer
