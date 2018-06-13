@@ -18,6 +18,7 @@
    1. Calc reward
        - Given: p_i, q_i, a[beam_index] (from beam_search)
        - ``1/N_a * logP_seq2seq(a|p_i, q_i)``
+          - shape: [batch_size, beam_size]
           - __NOTE__: Don't use logP_rl here.
           - model_seq2seq.get_logits(p_i + q_i)
              - For 1 data:float value
@@ -25,6 +26,7 @@
                 - Get logits [batch_size, decoder_length, vocab_size] for [batch_size, decoder_length]
                 - Then calcualte and loop it over all beam candidates
        - ``1/N_qi * logP_backward(qi|a)``
+          - shape: [batch_size, beam_size]
           - model_backward.get_logits(a) for i in range(beam_width)
              - For 1 data: 1 float value.
              - For batch data:
