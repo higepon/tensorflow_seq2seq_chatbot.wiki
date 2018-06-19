@@ -1,3 +1,8 @@
+## Prepare small dataset to verify this.
+Requirements
+- one pair less mutual information
+- one pair more mutual information
+
 ## Steps
 1. Training data set
    - p_i: "Let's have curry for lunch."
