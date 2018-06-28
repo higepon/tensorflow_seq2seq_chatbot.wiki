@@ -4,6 +4,7 @@
 - [[Log Template]]
 #### IN PROGRESS
 - [[Logs27: Mutual Information]]
+- [[Logs28: Mutual Information Observe]]
 
 
 ### ideas & concerns
