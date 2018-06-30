@@ -9,7 +9,7 @@ To start RL learning with sampled data, we should make sure samples coming from 
 - save
 - Show normal infer as well
 
-softmax_temp=0.00
+softmax_temp=0.00001
 - おはよ〜"((∩´︶`∩))"こんな早い時間に起きるなんて、わあ！なんという奇跡💩今日も1日だらだらだらだらしたいなあと
   -    [i] : おはあり！ は、お休みだよ！ は、お休みだから！ はないから！ は 
   -    [s]: おはあり！ は、お休みだよ！ は、お休みだから！ はないから！ は 
