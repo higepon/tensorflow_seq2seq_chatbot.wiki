@@ -5,6 +5,7 @@
 #### IN PROGRESS
 
 
+- [[logs30:Show sampled reply for large data]]
 ### ideas & concerns
 - client id on the chart is broken.
 - log policy entropy
