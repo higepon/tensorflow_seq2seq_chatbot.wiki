@@ -3,8 +3,6 @@
 - [[Algorithm for Reinforcement Learning]]
 - [[Log Template]]
 #### IN PROGRESS
-- [[Logs27: Mutual Information]]
-- [[Logs28: Mutual Information Observe]]
 
 
 ### ideas & concerns
@@ -42,3 +40,6 @@
 - [[Logs24: Run RL on large seq2seq]]
 - [[Logs25:Fix sample helper]]
 - [[Logs26: Confirm dull response work for small tweets]]
+- [[Logs27: Mutual Information]]
+- [[Logs28: Mutual Information Observe]]
+- [[Logs29: Wrap up Mutual Information Beam]]
