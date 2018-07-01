@@ -7,6 +7,7 @@
 
 - [[logs30:Show sampled reply for large data]]
 - [[logs31:Get logits and log_prob]]
+- [[logs32:Values to watch for RL]]
 ### ideas & concerns
 - client id on the chart is broken.
 - log policy entropy
