@@ -1,4 +1,5 @@
 ## Questions to answer
+- Why is the first greedy results are different between seq2seq and RL. They should be the same.
 - Should we change the temperature?
 - How quickly it learns something?
 - Should we standardize reward?
