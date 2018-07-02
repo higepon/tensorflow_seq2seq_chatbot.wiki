@@ -1,7 +1,5 @@
 ## Prepare small dataset to verify this.
-Requirements
-- one pair less mutual information
-- one pair more mutual information
+- Run with large data. Train the seq2seq and backward intensivley.
 
 ## Steps
 1. Training data set
