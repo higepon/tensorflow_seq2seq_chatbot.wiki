@@ -13,12 +13,15 @@ In the middle, there were actually good results.
 >    [RL greedy] : いえいえ(*^^*)よろしくお願いします🙇                      -2.77 => 
 >    [RL sample]: いえいえ(*^^*)よろしくお願いします🙇                      -6.82 => (-20.74) <= -13.92
 
-| seq2seq        |           |     |
-| ------------- |:-------------:| -----:|
-| <img src="https://github.com/higepon/tensorflow_seq2seq_chatbot/wiki/images/rl_test_medium7/a.png" width="250">      | <img src="https://github.com/higepon/tensorflow_seq2seq_chatbot/wiki/images/rl_test_medium7/b.png" width="250"> | <img src="https://github.com/higepon/tensorflow_seq2seq_chatbot/wiki/images/rl_test_medium7/c.png" width="250"> |
+But later it showed short results.
+> なのにもう汚いお勉強、えらいな！[PAD][PAD][PAD][PAD][PAD][PAD][PAD][PAD][PAD][PAD][PAD][PAD][PAD][PAD][PAD][PAD][PAD][PAD][PAD]
+>    [seq2] : ありがとう！！！！！！！！！！！！！！！！！！！！！！！！！！  -0.23 => (-19.05) <= -18.82
+>    [RL greedy] : 痛かっゆこ  -5.23 => 
+>    [RL sample]: エアコン   -7.77 => (-17.96) <= -10.19
 
-| RL        |           |     |
-| ------------- |:-------------:| -----:|
-| <img src="https://github.com/higepon/tensorflow_seq2seq_chatbot/wiki/images/rl_test_medium7/x.png" width="250">      | <img src="https://github.com/higepon/tensorflow_seq2seq_chatbot/wiki/images/rl_test_medium7/y.png" width="250"> | <img src="https://github.com/higepon/tensorflow_seq2seq_chatbot/wiki/images/rl_test_medium7/z.png" width="250"> |
->hparam| {'machine': 'client2', 'batch_size': 64, 'num_units': 512, 'num_layers': 2, 'vocab_size': 5000, 'embedding_size': 256, 'learning_rate': 0.5, 'learning_rate_decay': 0.99, 'use_attention': True, 'encoder_length': 28, 'decoder_length': 28, 'max_gradient_norm': 5.0, 'beam_width': 0, 'num_train_steps': 1560, 'model_path': 'model/tweet_large'}dst{'machine': 'client2', 'batch_size': 64, 'num_units': 512, 'num_layers': 2, 'vocab_size': 5000, 'embedding_size': 256, 'learning_rate': 0.1, 'learning_rate_decay': 0.99, 'use_attention': True, 'encoder_length': 28, 'decoder_length': 28, 'max_gradient_norm': 5.0, 'beam_width': 0, 'num_train_steps': 1560, 'model_path': 'model/tweet_large_rl'}|
-
+In the end, it's not even human readable and reward is very low.
+>PS4とモンハンで計5万はやばいセットのやつ？[PAD][PAD][PAD][PAD][PAD][PAD][PAD][PAD][PAD][PAD][PAD][PAD][PAD][PAD]
+>    [seq2] : 💩の💩のやつ    💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩  -2.55 => (-8.05) <= -5.50
+>    [RL greedy] : 一室ジャポニカ`|||)`|||)⊂)⊂)⊂)⊂)⊂)｀|||)｀|||)｀|||)｀|||)｀|||)｀|||)｀|||)｀|||)｀|||)｀|||)｀|||)｀|||)｀|||)｀|||)｀|||)｀|||)｀|||)｀|||)｀|||) -1.41 => 
+>    [RL sample]: アサデス山中湖`|||)`|||)⊂)⊂)⊂)⊂)⊂)｀|||)｀|||)｀|||)｀|||)｀|||)｀|||)｀|||)｀|||)｀|||)｀|||)｀|||)｀|||)｀|||)｀|||)｀|||)｀|||)｀|||)｀|||)｀|||) -13.26 => (-20.16) <= -6.90
+reward_qi size= 64 28
