@@ -7,6 +7,12 @@
 | 5: Next steps| |
 | 6: mega.nz |  |
 
+In the middle, there were actually good results.
+>ありがとうございます🙇🏻‍♀️💓こちらこそありがとうございます❇︎これからよろしくお願いします(*^^*)[PAD][PAD][PAD][PAD][PAD][PAD][PAD][PAD][PAD]
+>    [seq2] : こちら♡です！！！！！！！！！！！！！！！！！！！！！！！！  -0.43 => (-16.16) <= -15.73
+>    [RL greedy] : いえいえ(*^^*)よろしくお願いします🙇                      -2.77 => 
+>    [RL sample]: いえいえ(*^^*)よろしくお願いします🙇                      -6.82 => (-20.74) <= -13.92
+
 | seq2seq        |           |     |
 | ------------- |:-------------:| -----:|
 | <img src="https://github.com/higepon/tensorflow_seq2seq_chatbot/wiki/images/rl_test_medium7/a.png" width="250">      | <img src="https://github.com/higepon/tensorflow_seq2seq_chatbot/wiki/images/rl_test_medium7/b.png" width="250"> | <img src="https://github.com/higepon/tensorflow_seq2seq_chatbot/wiki/images/rl_test_medium7/c.png" width="250"> |
