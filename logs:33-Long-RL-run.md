@@ -5,7 +5,7 @@
 | 3: A record of currently ongoing runs along with a short reminder of what question each run is supposed to answer | - did reward goes up<br>-does the answer look okay? |
 | 4: Results of runs and conclusion| -reward was flat didn't go up<br>- |
 | 5: Next steps| |
-| 6: mega.nz |  |
+| 6: mega.nz | 20180709140004_rl_test |
 
 In the middle, there were actually good results.
 >ありがとうございます🙇🏻‍♀️💓こちらこそありがとうございます❇︎これからよろしくお願いします(*^^*)[PAD][PAD][PAD][PAD][PAD][PAD][PAD][PAD][PAD]
