@@ -3,6 +3,7 @@
 - [[Algorithm for Reinforcement Learning]]
 - [[Log Template]]
 #### IN PROGRESS
+- [[logs34:KL penalty]]
 
 
 
