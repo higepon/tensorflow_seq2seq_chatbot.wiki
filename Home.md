@@ -3,11 +3,11 @@
 - [[Algorithm for Reinforcement Learning]]
 - [[Log Template]]
 #### IN PROGRESS
+- [[logs34:KL penalty]]
+- [[logs35:RL finally works]]
 
 
-- [[logs30:Show sampled reply for large data]]
-- [[logs31:Get logits and log_prob]]
-- [[logs32:Values to watch for RL]]
+
 ### ideas & concerns
 - client id on the chart is broken.
 - log policy entropy
@@ -46,3 +46,7 @@
 - [[Logs27: Mutual Information]]
 - [[Logs28: Mutual Information Observe]]
 - [[Logs29: Wrap up Mutual Information Beam]]
+- [[logs30:Show sampled reply for large data]]
+- [[logs31:Get logits and log_prob]]
+- [[logs32:Values to watch for RL]]
+- [[logs:33 Long RL run]]
