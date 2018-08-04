@@ -4,6 +4,7 @@
 - [[Log Template]]
 #### IN PROGRESS
 - [[logs34:KL penalty]]
+- [[logs35:RL finally works]]
 
 
 
